@@ -10,7 +10,8 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <title>Eunice Koid | Designing a Wastewater Treatment Plant for Cooling Water Use in the Maputo Thermal Power Plant</title>
+    <title>Eunice Koid | Designing a Wastewater Treatment Plant for Cooling Water Use in the Maputo Thermal Power Plant
+    </title>
 
     <meta name="author" content="Eunice Koid" />
     <meta name="description" content="" />
@@ -134,31 +135,53 @@
     </header>
 
     <div class="fixedNavigation">
-        <a href="#projectoverview">Project Overview</a>
-
+        <a href="#sec1">1. Executive Summary</a>
         <br />
         <br />
-        <a href="#problem">Engineering Problem, Effluent Targets, and Methods</a>
-
-        <br />
-        <br />
-        <a href="#results">Results</a>
+        <a href="#sec2">2. Introduction</a>
         <div class="submenu">
-            <a href="#basecase">1. Base Case Evaluation and Optimization</a><br>
-            <a href="#sidestream">2. Sidestream Partial Nitritation–Deammonification</a><br>
+            <a href="#sec2-1">2.1 Background and Objective</a><br>
+            <a href="#sec2-2">2.2 Problem and Review of Available Data</a><br>
+            <a href="#sec2-3">2.3 Approach</a><br>
         </div>
         <br />
-        <a href="#discussion">Discussion</a>
+        <a href="#sec3">3. Potential Treatment Technologies and Scenarios</a>
+        <div class="submenu">
+            <a href="#sec3-1">3.1 Wastewater Treatment Needs</a><br>
+            <a href="#sec3-2">3.2 Possible Treatment Technologies</a><br>
+        </div>
+        <br />
+        <a href="#sec4">4. Detailed Design</a>
+        <div class="submenu">
+            <a href="#sec4-1">4.1 Activated Sludge</a><br>
+            <a href="#sec4-2">4.2 Rapid Sand Filter</a><br>
+            <a href="#sec4-3">4.3 Electrodialysis</a><br>
+            <a href="#sec4-4">4.4 Hydraulic Line Profile</a><br>
+        </div>
+        <br />
+        <a href="#sec5">5. Cost Estimation</a>
         <br />
         <br />
-        <a href="#conclusion">Conclusion</a>
+        <a href="#sec6">6. Additional Considerations</a>
+        <div class="submenu">
+            <a href="#sec6-1">6.1 Operations and Maintenance Considerations</a><br>
+            <a href="#sec6-2">6.2 Sustainability</a><br>
+        </div>
+        <br />
+        <a href="#sec7">7. Recommendations and Conclusion</a>
         <br />
         <br />
         <a href="#references">References</a>
         <br />
         <br />
         <a href="#appendix">Appendix</a>
-
+        <div class="submenu">
+            <a href="#app-a1">A.1 Activated Sludge Calculations and Figures</a><br>
+            <a href="#app-a2">A.2 Lime Dosage Calculations</a><br>
+            <a href="#app-a3">A.3 Rapid Sand Filter Calculations</a><br>
+            <a href="#app-a4">A.4 Electrodialysis</a><br>
+            <a href="#app-a5">A.5 Hydraulic Line Profile</a><br>
+        </div>
     </div>
 
     <!-- Content -->
@@ -167,38 +190,686 @@
         <div class="post">
 
             <header class="post-header">
-                <h1 class="post-title">Designing a Wastewater Treatment Plant for Cooling Water Use in the Maputo Thermal Power Plant</h1>
+                <h1 class="post-title">Designing a Wastewater Treatment Plant for Cooling Water Use in the Maputo
+                    Thermal Power Plant</h1>
                 <p class="post-description"></p>
             </header>
             Graduate Environmental Engineering Project
             </br>
             </br>
-            <b>Technical areas:</b> Wastewater treatment, 
+            <b>Technical areas:</b> Wastewater treatment,
             <hr>
 
 
             <article>
+                <h1 id="title">Designing a Wastewater Treatment Plant for Cooling Water Use in the Maputo Thermal Power
+                    Plant</h1>
+                <p>
+                    <strong>Client and Owner:</strong> Electricidade de Moçambique &bull; <strong>Institution:</strong>
+                    TU Delft
+                    (Course CIE5702 Conceptual Process Design)
+                </p>
+                <p>
+                    <em>Disclaimer: This report was prepared by students as part of a course requirement. While
+                        considerable
+                        effort has been put into the project, it is not the work of a licensed engineer and has not
+                        undergone the
+                        extensive verification that is common in the profession. The information, data, conclusions, and
+                        content of
+                        this report should not be relied on or utilized without thorough, independent testing and
+                        verification.
+                        University faculty members may have been associated with this project as advisors, sponsors, or
+                        course
+                        instructors, but as such they are not responsible for the accuracy of results or
+                        conclusion.</em>
+                </p>
 
-                <h2 id="projectoverview">Project Overview</h2>
+                <h2 id="sec1">1. Executive Summary</h2>
+                <p>
+                    This report is for the CIE5702 Conceptual Process Design course at TU Delft aimed at helping
+                    students
+                    consider the needs of a customer while applying scientific, engineering principles to address their
+                    problems.
+                    The main objective of this report is to design a wastewater treatment for cooling tower water for
+                    use in the
+                    Maputo Thermal Power Plant. To achieve this main objective, the quality of the influent water and
+                    cooling
+                    water requirements were given. Where there was no available data, assumptions were made based on
+                    best
+                    standard practice, supervisor advice, and literature. The approach taken in this project is as
+                    follows: (1)
+                    Identify wastewater treatment needs, (2) Explore possible treatment technologies, (3) Develop
+                    possible
+                    treatment scenarios and select the most optimal design, (4) Calculate sizing and treatment design,
+                    and (5)
+                    Perform cost estimation.
+                </p>
+                <p>
+                    Ultimately, the chosen scenario included an activated sludge system to reduce COD and BOD, coagulant
+                    and
+                    rapid sand filter to remove TSS, and an electrodialysis unit to remove TDS and salinity.
+                    Additionally, lime
+                    dosage is included to increase the pH. The activated sludge system includes an aeration tank,
+                    clarifier, and
+                    sludge drying bed with sizing dimensions of 4.00 m &times; 5.00 m &times; 5.00 m, 2.26 m diameter
+                    &times;
+                    5.00 m height, and 2.36 m &times; 1.58 m &times; 25.00 cm, respectively. The rapid sand filter has
+                    dimensions
+                    of 4.10 m &times; 3.16 m &times; 1.28 m and includes a filter bed, manifold, laterals, washwater
+                    gutter,
+                    clear water storage tank, and air compressor unit. The washwater gutter, clear water storage tank,
+                    and air
+                    compressor unit have volumes of 7.65 L, 86.30 m<sup>3</sup>, and 10 L, respectively. The
+                    electrodialysis
+                    unit has dimensions of 0.50 m &times; 0.50 m &times; 0.50 mm with two stacks and an intake pump with
+                    pressure of 0.43 bars. These designs were calculated based on a 30 m<sup>3</sup>/hour design
+                    capacity and
+                    a 1.5&times; factor for redundancy.
+                </p>
+                <p>
+                    This design achieves the cooling water requirements, with a removal efficiency of 71.4%, 86.1%,
+                    96.1%, and
+                    99.3% for TDS, BOD, COD, and TSS, respectively. As most of the hydraulics of the plant is
+                    gravity-powered,
+                    this design was created to be lean and simple to fit the context of Maputo.
+                </p>
+                <p>
+                    The total capital expenditure (CAPEX) estimation for this design is &euro;476,248.27. The
+                    operational
+                    expenditure (OPEX) was estimated to be &euro;350,742.05 per year. The total cost per cubic meter of
+                    water
+                    was estimated to be &euro;8.79. These costs do not take into account the cost of personnel, waste
+                    disposal,
+                    electricity, or transport costs.
+                </p>
+                <p>
+                    Operational and maintenance considerations were also suggested in this report for each treatment
+                    technology. In general, periodic monitoring of the flow rate and proper dosing of chemicals and
+                    oxygen is
+                    recommended to ensure they are functioning at the designed capacity. Moreover, cleaning of the
+                    sludge drying
+                    bed and backwashing of the rapid sand filter must be done. The electrodialysis stacks must be rinsed
+                    to
+                    prevent clogging, and the membranes should be checked to see if replacement is needed. Yet, a full
+                    life
+                    cycle analysis is recommended after this report to understand the sustainability of the overall
+                    plant and
+                    find opportunities for nutrient recovery, optimization, and waste minimization.
+                </p>
+                <p>
+                    In sum, this report outlines the proposed design to treat wastewater to be used for cooling water in
+                    Maputo.
+                    The design calculations were done based on limited information; therefore, a pilot test is highly
+                    recommended
+                    to ensure that the wastewater treatment plant built meets the requirements for cooling water. This
+                    report is
+                    intended to be a starting point to narrow down treatment options and design; while these are tested,
+                    further studies and testing should be conducted.
+                </p>
 
-               
+                <h2 id="sec2">2. Introduction</h2>
 
-                <h2 id="problem">Engineering Problem, Effluent Targets, and Methods</h2>
+                <h4 id="sec2-1">2.1 Background and Objective</h4>
+                <p>
+                    As part of the CIE5702 Conceptual Process Design course at Delft University of Technology (TU
+                    Delft), a
+                    wastewater treatment plant was designed for the Maputo Thermal Power Plant. The objective of the
+                    course is
+                    to help students &ldquo;think like an engineer,&rdquo; considering the needs of the customer while
+                    applying
+                    scientific principles to address their problems. For the Maputo case, treatment steps, process
+                    drawings, and
+                    cost calculations were outlined for the treatment of wastewater to use as cooling water for the
+                    thermal
+                    plant. Therefore, the main objective of this design project is to design wastewater treatment for
+                    the cooling
+                    water to use in the Maputo Thermal Power Plant.
+                </p>
+                <p>
+                    To achieve the main objective, the quality of the effluent of the wastewater treatment plant was
+                    considered
+                    to propose treatment options to improve the quality required for cooling water. These treatment
+                    options were
+                    evaluated to identify the best treatment design. The following criteria were considered for the
+                    design: (1)
+                    Capacity of the wastewater; (2) Redundancy and robustness; (3) Maintenance; (4) Costs, including
+                    investment
+                    and operating cost; and (5) Sustainability. Then, drawings were created including block schemes,
+                    hydraulic
+                    line schemes, main water flow, and top view.
+                </p>
 
-                
-
-
-
-                <h2 id="results">Results</h2>
-                <h4 id="basecase">1. Base Case Evaluation and Optimization</h4>
-                
+                <h4 id="sec2-2">2.2 Problem and Review of Available Data</h4>
+                <p>
+                    The Maputo Thermal Power Plant is owned by Electricidade de Moçambique. Sumitomo Corporation and IHI
+                    Corporation are the negotiator and supplier, respectively. The thermal power plant is a gas-fired
+                    combined
+                    cycle power plant with a capacity of 110 megawatts (MW). There are two 40 MW aero-derivative LM60000
+                    gas
+                    turbines within the plant. The thermal power plant is cooled by ECO-TAC air-cooled heat exchangers.
+                    The
+                    amount of cooling water required is 18 cubic meters per hour, though the wastewater treatment is
+                    designed
+                    for 30 cubic meters per hour for additional redundancy and robustness.
+                </p>
+                <p>
+                    The water quality of the influent and effluent of the wastewater is outlined in Figure 1 which was
+                    given in
+                    the case description.
+                </p>
 
                 <table style="margin: 0 auto; border-collapse: collapse;">
                     <caption style="text-align: center; caption-side: top; margin-bottom: 8px;">
-                        <em>Table 1. Base case influent characteristics.</em>
+                        <em>Figure 1. Influent and effluent wastewater quality at the Maputo plant.</em>
                     </caption>
                     <thead>
                         <tr>
+                            <th scope="col" style="text-align: left; padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                Parameter</th>
+                            <th scope="col" style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                Influent Range</th>
+                            <th scope="col" style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                Effluent Range</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">COD</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">80&ndash;110
+                                mg O<sub>2</sub>/L</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">70&ndash;246
+                                mg O<sub>2</sub>/L</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">BOD</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">45&ndash;67 mg
+                                O<sub>2</sub>/L</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">5&ndash;38 mg
+                                O<sub>2</sub>/L</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">pH</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                6.10&ndash;7.50</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                6.65&ndash;6.75</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Nitrogen</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">53&ndash;89 mg
+                                N/L</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">64&ndash;92 mg
+                                N/L</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Phosphorus</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">19&ndash;33 mg
+                                P/L</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">5&ndash;32 mg
+                                P/L</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Total suspended solids</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">260&ndash;540
+                                mg/L</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">20&ndash;50
+                                mg/L</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Total dissolved solids</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">450&ndash;700
+                                mg/L</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">725&ndash;875
+                                mg/L</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Total hardness</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">74 mg
+                                CaCO<sub>3</sub>/L</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">75&ndash;85 mg
+                                CaCO<sub>3</sub>/L</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <p>
+                    However, after consultation with our supervisor, the water quality values were adjusted to more
+                    reasonable
+                    values for a sewage effluent as it is likely that the values received by the Maputo plant were
+                    inaccurate.
+                    Some of the parameter values used in the design of the wastewater treatment plant were therefore
+                    reduced by
+                    a factor of 10 to 24.6 mg/L, 3.8 mg/L, 9.2 mg/L, and 3.2 mg/L for COD, BOD, nitrogen, and
+                    phosphorus,
+                    respectively. The cooling water quality requirements for the Maputo Thermal Power Plant are detailed
+                    in
+                    Figure 2 which was also given in the case description. These parameters were the target of the
+                    treatment
+                    design.
+                </p>
+
+                <table style="margin: 0 auto; border-collapse: collapse;">
+                    <caption style="text-align: center; caption-side: top; margin-bottom: 8px;">
+                        <em>Figure 2. Cooling water quality requirements for the Maputo Thermal Power Plant (*Assumed
+                            Values).</em>
+                    </caption>
+                    <thead>
+                        <tr>
+                            <th scope="col" style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">#
+                            </th>
+                            <th scope="col" style="text-align: left; padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                Parameter</th>
+                            <th scope="col" style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                Unit</th>
+                            <th scope="col" style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                Value</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">1</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">pH (at 25&deg;C)</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">&mdash;</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">7.73</td>
+                        </tr>
+                        <tr>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">2</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Conductivity (at 25&deg;C)</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">&mu;S/cm</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">523</td>
+                        </tr>
+                        <tr>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">3</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Total Dissolved Solids (TDS)</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">mg/L</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">371</td>
+                        </tr>
+                        <tr>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">4</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Total Suspended Solids (TSS)*</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">mg/L</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">10</td>
+                        </tr>
+                        <tr>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">5</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Total Hardness</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">mg/L as
+                                CaCO<sub>3</sub></td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">136</td>
+                        </tr>
+                        <tr>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">6</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Calcium</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">mg/L</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">23.25</td>
+                        </tr>
+                        <tr>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">7</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Magnesium</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">mg/L</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">19.03</td>
+                        </tr>
+                        <tr>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">8</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Sodium*</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">mg/L</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">58.78</td>
+                        </tr>
+                        <tr>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">9</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Bicarbonate</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">mg/L</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">173.3</td>
+                        </tr>
+                        <tr>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">10</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Chloride [Chlorine]</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">mg/L</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">85.79</td>
+                        </tr>
+                        <tr>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">11</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Silica*</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">mg/L</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">11</td>
+                        </tr>
+                        <tr>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">12</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Carbon Dioxide</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">mg/L</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">5.2</td>
+                        </tr>
+                        <tr>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">13</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Turbidity</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">NTU</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">3.09</td>
+                        </tr>
+                        <tr>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">14</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Organic Matter</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">mg/L</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">2.24</td>
+                        </tr>
+                        <tr>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">15</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Alkalinity</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">mg/L as
+                                CaCO<sub>3</sub></td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">142</td>
+                        </tr>
+                        <tr>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">16</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Temperature*</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">&deg;C</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">20&ndash;33
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h4 id="sec2-3">2.3 Approach</h4>
+                <p>
+                    To design the appropriate wastewater treatment for this case, the following approach was taken:
+                </p>
+                <ol>
+                    <li>Identify wastewater treatment needs</li>
+                    <li>Explore possible treatment technologies to address wastewater treatment needs</li>
+                    <li>Develop possible treatment scenarios and select the most optimal design</li>
+                    <li>Calculate sizing and treatment capacity while creating design drawings</li>
+                    <li>Perform cost estimation</li>
+                </ol>
+                <p>
+                    Throughout the whole design process, weekly meetings with the supervisor, Bas Heijman, were held to
+                    ensure
+                    the needs of the client are met.
+                </p>
+
+                <h2 id="sec3">3. Potential Treatment Technologies and Scenarios</h2>
+                <p>
+                    Based on the cooling water quality requirements of the Maputo Thermal Power Plant, potential
+                    treatment
+                    technologies were researched in literature and industry expert documents. A comparative analysis was
+                    done to
+                    identify the advantages and disadvantages of the treatment technologies. From these options,
+                    potential
+                    scenarios for the wastewater treatment were developed and assessed so that the optimal design could
+                    be
+                    selected.
+                </p>
+
+                <h4 id="sec3-1">3.1 Wastewater Treatment Needs</h4>
+                <p>
+                    Based on the data given, the wastewater treatment must address three areas of water quality issues:
+                    COD/BOD
+                    removal, TSS removal, and TDS/salinity removal. To ensure robustness and for a conservative
+                    calculation, the
+                    upper ranges of the influent data were considered in the design calculations. As shown in Figure 1,
+                    the COD
+                    and BOD levels of the wastewater effluents were around 70&ndash;246 mg O<sub>2</sub>/L and
+                    5&ndash;38 mg
+                    O<sub>2</sub>/L, respectively. Thus, the COD/BOD removal, called the basic treatment in this report,
+                    must
+                    significantly reduce the levels of organic matter to around 2.24 mg/L (see Figure 2). For the basic
+                    treatment, primary treatment was not included, as there were no indications of inorganic suspended
+                    solids
+                    in the influent (Jasim, 2020). The TSS and salinity needed to be reduced by a factor of 5 and 3.5,
+                    respectively.
+                </p>
+
+                <h4 id="sec3-2">3.2 Possible Treatment Technologies</h4>
+                <p>
+                    Based on the wastewater treatment needs identified in the foregoing section, the treatment
+                    technologies
+                    outlined in Table 1 were investigated. Figure 3 shows the four candidate scenarios formed by
+                    potential
+                    treatment options:
+                </p>
+                <ul>
+                    <li><strong>Scenario 1:</strong> Activated Sludge &rarr; Coagulation / Sedimentation &rarr; Ion
+                        Exchange</li>
+                    <li><strong>Scenario 2:</strong> Activated Sludge &rarr; Coagulation / Sedimentation &rarr;
+                        Electrodialysis</li>
+                    <li><strong>Scenario 3:</strong> Activated Sludge &rarr; Coagulant + Rapid Sand Filter &rarr; Ion
+                        Exchange</li>
+                    <li><strong>Scenario 4 (Chosen Design):</strong> Activated Sludge &rarr; Coagulant + Rapid Sand
+                        Filter &rarr; Electrodialysis</li>
+                </ul>
+                <p>
+                    Of the basic treatment options, the activated sludge treatment was chosen over the Nereda system.
+                    According
+                    to Eckenfelder (1998) and Janssen et al. (2002), activated sludge systems address organic carbon
+                    removal,
+                    biological removal of phosphorus, and removal of different forms of nitrogen which are needed to
+                    meet
+                    Maputo&rsquo;s cooling water requirements. Also, the space occupied by activated sludge systems is
+                    considerably less than Nereda, which is quite appropriate for the design as a smaller size would
+                    mean less
+                    costs (Islam et al., 2013). Aerobic granular sludge (Nereda) was not chosen as it is a comparatively
+                    more
+                    complex and larger system which is not suitable for establishing a small-scale plant in Maputo.
+                </p>
+                <p>
+                    Of the pH regulation treatments, lime dosing was selected as it requires less dosing than caustic
+                    soda;
+                    the lower chemical dosage means less interference to the system (Nurul Hanira et al., 2015). Also,
+                    caustic
+                    soda may be corrosive to pumps, making operations and maintenance more complex.
+                </p>
+                <p>
+                    For TSS removal, a rapid sand filter was chosen. The TSS removal efficiency of a rapid sand filter
+                    can be
+                    more than 80%, which is sufficient for this case (Emis Vito, 2020c). Moreover, the rapid sand filter
+                    requires much less operator knowledge than the other options and can more or less run on its own
+                    with
+                    periodic backwashing required. Ultrafiltration is harder to implement in the context of Maputo, and
+                    it is
+                    more expensive and complex. Moreover, the rapid sand filter will help to reduce clogging before the
+                    TDS
+                    and salinity removal treatment.
+                </p>
+                <p>
+                    To remove TDS and salinity, electrodialysis was chosen as the best technology as it has high removal
+                    efficiency for ionized components, including salts (Separations Processes, n.d.). Though ion
+                    exchange could
+                    be feasible, it might have removed too few ions to meet cooling water requirements; to reach the
+                    level of
+                    removal needed, a very large reactor would be needed which is undesirable for Maputo. A mixed bed
+                    ion
+                    exchange would have been needed, which is a much more complex system. Additionally, electrodialysis
+                    has
+                    low fouling and a longer membrane life. Reverse osmosis was not considered as it is a highly
+                    vulnerable
+                    system with high costs and a high potential for bio-fouling (Shams et al., 2010).
+                </p>
+
+                <table style="margin: 0 auto; border-collapse: collapse;">
+                    <caption style="text-align: center; caption-side: top; margin-bottom: 8px;">
+                        <em>Table 1. Comparison of possible treatment technologies considered for this design.</em>
+                    </caption>
+                    <thead>
+                        <tr>
+                            <th scope="col" style="text-align: left; padding: 6px 14px; border: 1px solid #e5e7eb;">Type
+                            </th>
+                            <th scope="col" style="text-align: left; padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                Technology</th>
+                            <th scope="col" style="text-align: left; padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                Advantages</th>
+                            <th scope="col" style="text-align: left; padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                Disadvantages</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Basic treatment</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Activated Sludge</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                Low head loss and low odor (Sautya, 2018); effective at removing pathogens
+                                (Pallares-Vega et al.,
+                                2021); easy to install and low cost (Metcalf et al., 2014); requires little space
+                                (Chemtech
+                                International, 2020); efficient process yielding high-quality effluent (Chemtech
+                                International, 2020).
+                            </td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                Requires operator monitoring (Chemtech International, 2020); needs aeration and
+                                recycling of sludge
+                                (Chemtech International, 2020); less tolerable to large storm surges.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Basic treatment</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Aerobic Granular Sludge (Nereda)
+                            </td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                Sustainable and cost-effective; high biomass retention; simultaneously removes
+                                nutrients; fast and
+                                high settleability (Royal HaskoningDHV, 2020).
+                            </td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                Highly complex processes and infrastructure; tough to implement at a smaller scale.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">pH Regulation</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Lime dosage Ca(OH)<sub>2</sub>
+                            </td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                Marginal improvement in NH<sub>3</sub>-N (Abdullahi et al., 2012); improves alkalinity
+                                and
+                                enhances denitrification (Nurul Hanira et al., 2015); less dosage required than caustic
+                                soda
+                                (Nurul Hanira et al., 2015).
+                            </td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                Mixing lime can be time consuming (Automated Water &amp; Effluent Ltd., n.d.); pumps
+                                combined
+                                with regulators increase complexity.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">pH Regulation</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Caustic soda dosage (NaOH)</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                Easily soluble and readily available (Zinkan Enterprises, 2021); suitable for small
+                                applications.
+                            </td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                Corrosive to pumps when concentrations are high; very expensive (Nurul Hanira et al.,
+                                2015).
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">TSS removal</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Coagulation / Pre-sedimentation
+                            </td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                Settles fine colloid particles; reduces settling time; functions across wide pH and
+                                temperature
+                                ranges (International Water Association, 2021); high efficiency and low cost (Ramiz,
+                                2020).
+                            </td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                Requires additional chemical dosing and maintenance of the sedimentation tank (Ramiz,
+                                2020).
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">TSS removal</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Ultra/Nanofiltration</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                Provides effluent with potential reuse (Emis Vito, 2020b); no additional chemicals
+                                needed.
+                            </td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                Cannot remove dissolved salts (Biotech Water Researchers, 2019); requires maintenance
+                                and
+                                declogging.
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">TSS removal</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Rapid Sand Filtration</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                Simple, portable, and flexible (Bruni &amp; Spuhler, 2020); easy to automate; low energy
+                                consumption and relatively cheap (Emis Vito, 2020c).
+                            </td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                Cleaning is needed due to polluted water and clogging of filters (Emis Vito, 2020c).
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">TDS/Salinity Removal</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Ion exchange</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                Selective to reuse of certain metals; works on simple principles (Emis Vito, 2020a).
+                            </td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                Limited capacity requiring regular cleaning and maintenance; organic matter and colloids
+                                are not
+                                removed; easily polluted, reducing exchange capacity and increasing costs (Emis Vito,
+                                2020a).
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">TDS/Salinity Removal</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Electrodialysis</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                Low operating pressure required; effectively removes ionized components at low energy
+                                consumption (Chehayeb et al., 2017); high membrane life; more nutrient recovery
+                                (Separations
+                                Processes, n.d.).
+                            </td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                Maintaining optimum conditions is difficult (Climate Policy Watcher, 2021); careful
+                                selection of
+                                membrane and stack materials is required for feed compatibility (Lenntech, n.d.).
+                            </td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">TDS/Salinity Removal</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Nanofiltration (multivalent ions)
+                            </td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                No additional chemicals needed; effective for softening and removing multivalent ions
+                                from hard
+                                water (Biotech Water Researchers, 2019).
+                            </td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                Cannot remove monovalent dissolved elements; sensitive to chlorine and clogging; higher
+                                cost
+                                and higher energy consumption than ultrafiltration (0.3&ndash;1 kWh/m<sup>3</sup>) (Emis
+                                Vito,
+                                2020b).
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h2 id="sec4">4. Detailed Design</h2>
+                <p>
+                    Based on the chosen scenario outlined in the aforementioned section, the detailed design (Figures
+                    4&ndash;7)
+                    was created. Figure 4 summarizes the sizing dimensions of all treatment units, while Figure 7
+                    summarizes the
+                    product water quality and removal efficiency. Nitrogen and phosphorus removal efficiencies were the
+                    lowest
+                    (15.33% and 47.81%, respectively); however, since no requirements were given for these elements in
+                    the
+                    problem description, they were not treated further. All remaining parameters meet the cooling water
+                    requirements.
+                </p>
+
+                <table style="margin: 0 auto; border-collapse: collapse;">
+                    <caption style="text-align: center; caption-side: top; margin-bottom: 8px;">
+                        <em>Figure 4. Sizing dimensions of the wastewater treatment design.</em>
+                    </caption>
+                    <thead>
+                        <tr>
+                            <th scope="col" style="text-align: left; padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                System</th>
+                            <th scope="col" style="text-align: left; padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                Sub-unit</th>
                             <th scope="col" style="text-align: left; padding: 6px 14px; border: 1px solid #e5e7eb;">
                                 Parameter</th>
                             <th scope="col" style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">
@@ -207,85 +878,58 @@
                     </thead>
                     <tbody>
                         <tr>
-                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Influent flow</td>
-                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">24,000
-                                m<sup>3</sup>/day</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Activated Sludge</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Aeration Tank</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Length &times; Width &times;
+                                Height (Volume)</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">4.00 m &times;
+                                5.00 m &times; 5.00 m (100.00 m<sup>3</sup>)</td>
                         </tr>
                         <tr>
-                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Chemical oxygen demand (COD)</td>
-                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">580 mg/L</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Activated Sludge</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Clarifier</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Height / Diameter / Top Area /
+                                Volume</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">5.00 m / 2.26
+                                m / 4.00 m<sup>2</sup> / 20.00 m<sup>3</sup></td>
                         </tr>
                         <tr>
-                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Nominal total nitrogen
-                                (N<sub>tot</sub>)</td>
-                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">45.0 mg N/L
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Activated Sludge</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Sludge Drying Bed</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Length &times; Width &times; Depth
+                                (Volume)</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">2.36 m &times;
+                                1.58 m &times; 25.00 cm (0.93 m<sup>3</sup>)</td>
+                        </tr>
+                        <tr>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Rapid Sand Filter</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Total (with redundancy)</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Length &times; Width &times; Depth
                             </td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">4.10 m &times;
+                                3.16 m &times; 1.28 m</td>
                         </tr>
                         <tr>
-                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Total phosphorus (TP)</td>
-                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">8.0 mg/L</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Rapid Sand Filter</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Filter Bed</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Length &times; Width &times; Depth
+                                (Volume)</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">2.73 m &times;
+                                2.10 m &times; 60.00 cm (5.18 m<sup>3</sup>)</td>
                         </tr>
                         <tr>
-                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Inorganic suspended solids (ISS)
-                            </td>
-                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">45.0 mg/L</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Rapid Sand Filter</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Manifold &amp; Laterals</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Manifold Dia. / Laterals / Holes
+                                per lateral / Lateral Dia.</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">25.00 cm / 8 /
+                                11 / 6.10 cm</td>
                         </tr>
                         <tr>
-                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Volatile suspended solids (VSS)
-                            </td>
-                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">259.3 mg/L
-                            </td>
-                        </tr>
-                        <tr>
-                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Total suspended solids (TSS)</td>
-                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">304.3 mg/L
-                            </td>
-                        </tr>
-                        <tr>
-                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">pH</td>
-                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">7.3</td>
-                        </tr>
-                        <tr>
-                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Alkalinity</td>
-                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">6.0 mmol/L
-                            </td>
-                        </tr>
-                        <tr>
-                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Calcium</td>
-                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">160.0 mg/L
-                            </td>
-                        </tr>
-                        <tr>
-                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Magnesium</td>
-                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">25.0 mg/L</td>
-                        </tr>
-                        <tr>
-                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Dissolved oxygen (DO)</td>
-                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">0 mg/L</td>
-                        </tr>
-                    </tbody>
-                </table>
-                
-                </p>
-                <h2 id="discussion">Discussion</h2>
-                
-
-                <h2 id="conclusion">Conclusion</h2>
-                
-                <h2 id="references">References</h2>
-
-                <p style="margin-left: 1.5em; text-indent: -1.5em;">
-                    Bilyk, K., Taylor, R., Pitt, P., & Wankmuller, D. (2012). Process and Economic Benefits of
-                    Sidestream Treatment. <em>Proceedings of the Water Environment Federation, 2012(2)</em>, 889-906.
-                    doi:10.2175/193864712811694280
-                </p>
-
-
-
-                <h2 id="appendix">Appendix</h2>
-                
-
-            </article>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Rapid Sand Filter</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Washwater Gutter</td>
+                            <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Length &times; Width &times; Depth
+                                (Volume)</td>
         </div>
     </div>
 
