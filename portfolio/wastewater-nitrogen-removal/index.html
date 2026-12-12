@@ -263,7 +263,7 @@
 
                     <img class="img-fluid z-dept-1" src="images/fig1.png" alt="fig1.png" />
                 <div class="caption">
-                    <em>Figure 1: Base case configuration without optimization or sidestream treatment.</em>
+                    <em>Figure 1. Base case configuration without optimization or sidestream treatment.</em>
                 </div>
 
                 <p>Raw influent wastewater first passes through the primary settler to remove suspended solids before
@@ -528,7 +528,7 @@
 
                     <img class="img-fluid z-dept-1" src="images/fig2.png" alt="fig2.png" />
                 <div class="caption">
-                    <em>Figure 2: Modeled effluent total nitrogen and ammonia nitrogen concentrations before (top) and
+                    <em>Figure 2. Modeled effluent total nitrogen and ammonia nitrogen concentrations before (top) and
                         after (bottom) base case optimization.</em>
                 </div>
 
@@ -620,12 +620,30 @@
 
 
                 <p><em><b>Partial Nitritation</b></em><br>
-                    Unlike conventional nitrification, partial nitritation aims to oxidize ammonium to nitrite while
-                    limiting the subsequent nitrite oxidation to nitrate. This requires operating conditions that
-                    preferentially favor ammonia-oxidizing bacteria over nitrite-oxidizing bacteria. In the modeled
-                    sidestream reactor,
-                    operating conditions were adjusted to favor AOB activity through controlled dissolved oxygen
-                    concentrations, high temperature, and pH management.
+                    Unlike conventional nitrification, partial nitritation aims to oxidize a portion of the incoming
+                    ammonium to nitrite while limiting the subsequent oxidation of nitrite to nitrate. The simplified
+                    stoichiometric reaction for ammonium oxidation by ammonia-oxidizing bacteria (AOB) is as follows:
+                </p>
+                <p>
+
+                    \[
+                    \mathrm{NH_4^+ + 1.5O_2 \rightarrow NO_2^- + 2H^+ + H_2O}
+                    \]
+                </p>
+                <p>
+
+
+                    As indicated by the aforementioned equation, ammonium oxidation consumes oxygen and produces
+                    hydrogen ions, resulting
+                    in alkalinity consumption and a potential decrease in pH. Alkalinity supplementation may therefore
+                    be necessary to maintain favorable conditions for biological activity.
+                </p>
+                <p>
+                    Successful partial nitritation requires operating conditions that preferentially favor
+                    ammonia-oxidizing bacteria (AOB) over nitrite-oxidizing bacteria (NOB). In the modeled sidestream
+                    reactor, operating conditions were adjusted through controlled dissolved oxygen concentrations,
+                    elevated temperature, and alkalinity supplementation to promote nitrite accumulation for the
+                    subsequent anammox reaction.
                 </p>
                 <p>
                     The nitritation reactor was operated at a temperature of 30°C to promote favorable microbial
@@ -823,7 +841,8 @@
                     concentration remained above the target of 10 mg N/L. One potential explanation for the limited
                     total nitrogen removal is nitrite inhibition of anammox activity. Although nitrite is an essential
                     substrate for the anammox reaction, excessive nitrite concentrations may inhibit microbial activity
-                    and reduce nitrogen removal efficiency (Hulle et al., 2010). Further investigation would be required
+                    and reduce nitrogen removal efficiency (Van Hulle et al., 2010). Further investigation would be
+                    required
                     to determine whether nitrite inhibition, substrate imbalance, or other operational factors
                     contributed to the elevated residual nitrogen concentrations.
                 </p>
@@ -967,8 +986,8 @@
                 </p>
 
                 <p>
-                    Dedicated sidestream treatment offers the advantage of treating a relatively concentrated nitrogen
-                    stream independently of the mainstream biological treatment process. By reducing the nitrogen load
+                    Dedicated sidestream treatment allows a concentrated nitrogen-rich stream to be treated separately
+                    from the mainstream biological treatment process. By reducing the nitrogen load
                     recycled from sludge processing, sidestream treatment may improve the ability of the existing
                     infrastructure to accommodate variable nitrogen loading without requiring substantial expansion of
                     the mainstream biological reactors.
@@ -977,17 +996,17 @@
                     alternative nitrogen removal technologies, particularly nitritation–denitritation. As only a portion
                     of the incoming ammonium must be oxidized to nitrite, partial nitritation–deammonification has a
                     lower theoretical oxygen demand. Furthermore, the autotrophic nature of the anammox process
-                    eliminates the requirement for an external organic carbon source for anaerobic ammonium oxidation.
+                    eliminates the need for external organic carbon to support the anammox reaction.
                 </p>
 
                 <p>However, these potential advantages must be balanced against the operational sensitivity of anammox
                     bacteria, particularly with respect to nitrite inhibition, substrate availability, dissolved oxygen,
-                    pH, temperature, and biomass retention. Maintaining favorable operating conditions may introduce
-                    additional requirements for chemical dosing, process monitoring, temperature control, and
+                    pH, temperature, and biomass retention. Maintaining favorable operating conditions may require
+                    additional chemical dosing, process monitoring, temperature control, and
                     operational expertise.</p>
 
                 <p>Although partial nitritation–deammonification presents potential advantages in aeration and external
-                    carbon requirements, neither the energy savings nor the economic benefits were quantified in this
+                    carbon requirements, the potential energy savings and economic benefits were not quantified in this
                     study. Technology selection would ultimately require a comprehensive assessment of treatment
                     performance, process reliability, chemical consumption, energy demand, capital expenditure, and
                     long-term operating costs.</p>
@@ -1009,6 +1028,12 @@
                     performance would be necessary before translating the selected operating conditions into full-scale
                     design or operational recommendations.
                 </p>
+                <p>In addition, sensitivity of the simulation results to microbial kinetic and stoichiometric parameters
+                    was not
+                    systematically evaluated. Parameters governing microbial growth, substrate utilization, decay, and
+                    inhibition may influence predicted treatment performance, particularly for the anammox process.
+                    Sensitivity analysis and calibration against experimental or full-scale operational data would help
+                    establish the reliability and applicability of the model predictions.</p>
                 <p>
                     Future investigations could focus on the following areas:
                 <ul>
@@ -1057,18 +1082,18 @@
                     nitrogen removal and effluent stability, supporting the development of a treatment configuration
                     capable of reliably achieving the specified effluent quality targets while minimizing resource
                     consumption and infrastructure requirements.</p>
+
                 <h2 id="conclusion">Conclusion</h2>
                 <p>This study evaluated operational optimization and dedicated sidestream partial
                     nitritation–deammonification as strategies for enhancing biological nitrogen removal in a wastewater
                     treatment plant with a design flow of 24,000 m³/day.
                 </p>
                 <p>
-                    Iterative optimization of the existing mainstream biological treatment process demonstrated that
-                    substantial improvements in effluent nitrogen concentrations could be achieved without expanding the
-                    existing treatment infrastructure. Reducing the waste sludge flow from 700 to 450 m³/day was
-                    identified as the most favorable operational adjustment among the evaluated configurations,
-                    contributing to an 89.1% reduction in effluent ammonia concentration and a 32.8% reduction
-                    in effluent total nitrogen concentration compared to the base case.
+                    Iterative optimization of the mainstream biological treatment process demonstrated that substantial
+                    improvements in effluent quality could be achieved without expanding the existing biological
+                    reactors. Reducing the waste sludge flow from 700 to 450 m³/day was identified as the preferred
+                    operational adjustment among the evaluated scenarios, reducing reported effluent ammonia and total
+                    nitrogen concentrations by 89.1% and 32.8%, respectively.
                 </p>
                 <p>
                     The subsequent implementation of sidestream partial nitritation–deammonification further improved
@@ -1078,23 +1103,23 @@
                     reduction in reported effluent total nitrogen concentration.
                 </p>
                 <p>
-                    The optimized sidestream configuration maintained effluent ammonia and COD concentrations below
-                    their respective targets at all recorded hourly time steps throughout the five-day dynamic
-                    simulation. However, the total nitrogen target of 10 mg N/L was not achieved, indicating the need
-                    for further process optimization.
+                    The subsequent implementation of sidestream partial nitritation–deammonification further improved
+                    nitrogen removal and reduced effluent fluctuations under dynamic loading conditions. Relative to the
+                    original base case, the combined operational optimization and sidestream treatment reduced reported
+                    effluent ammonia and total nitrogen concentrations by 93.3% and 37.9%, respectively. Although the
+                    selected configuration maintained ammonia and COD concentrations below their specified targets at
+                    all recorded hourly time steps, further optimization is required to achieve the total nitrogen
+                    target.
                 </p>
                 <p>
-                    Beyond its nitrogen removal capabilities, partial nitritation–deammonification presents potential
-                    operational advantages through reduced theoretical oxygen demand and the absence of an external
-                    organic carbon requirement for the anammox reaction. Nevertheless, further investigation of process
-                    stability, microbial activity, operating conditions, and economic feasibility would be necessary to
-                    establish its suitability for full-scale implementation.
-                </p>
-                <p>
-                    Overall, this study demonstrates the application of dynamic process modeling as an engineering tool
-                    for evaluating wastewater treatment configurations, identifying favorable operating conditions, and
-                    assessing the trade-offs between effluent quality, process stability, infrastructure requirements,
-                    and operational efficiency.
+                    Partial nitritation–deammonification presents potential operational advantages through reduced
+                    theoretical oxygen demand and the absence of an external organic carbon requirement for the anammox
+                    reaction. However, further investigation of long-term process stability, microbial activity,
+                    operating conditions, and economic feasibility is necessary to establish its suitability for
+                    full-scale implementation. Overall, this study demonstrates the application of dynamic process
+                    modeling as an engineering tool for evaluating wastewater treatment configurations, optimizing
+                    operating parameters, and assessing trade-offs between effluent quality, process stability, and
+                    resource efficiency.
                 </p>
 
 
@@ -1108,7 +1133,8 @@
 
 
                 <p style="margin-left: 1.5em; text-indent: -1.5em;">
-                    Hulle, S. W., Vandeweyer, H. J., Meesschaert, B. D., Vanrolleghem, P. A., Dejans, P., & Dumoulin, A.
+                    Van Hulle, S. W., Vandeweyer, H. J., Meesschaert, B. D., Vanrolleghem, P. A., Dejans, P., &
+                    Dumoulin, A.
                     (2010). Engineering aspects and practical application of autotrophic nitrogen removal from nitrogen
                     rich streams. <em>Chemical Engineering Journal, 162(1)</em>, 1-20. doi:10.1016/j.cej.2010.05.037
                 </p>
@@ -1119,15 +1145,17 @@
                     process.
 
                     Effluent concentrations are reported in mg N/L for nitrogen species and mg/L for COD. These values
-                    are the final time-step concentrations in the simulation used for comparative evaluation rather than
-                    representative time-averaged effluent concentrations. The underlined values are ones found to yield
-                    the best effluent result.
+                    correspond to the final time-step concentrations in the simulation used for comparative evaluation
+                    rather than
+                    representative time-averaged effluent concentrations. Underlined values indicate the preferred
+                    operating conditions identified at each stage of optimization.
                 </p>
                 <p>
                 <table style="margin: 0 auto; border-collapse: collapse;">
                     <caption style="text-align: center; caption-side: top; margin-bottom: 8px;">
                         <strong>Table A1. Initial internal recycle ratio optimization.</strong><br>
-                        DO = 2 mg/L; waste sludge flow = 700 m<sup>3</sup>/day.
+                        DO = 2 mg/L; waste sludge flow = 700 m<sup>3</sup>/day. <em>(Note: Dashes represent unreported
+                            values, rather than a concentration of zero.)</em>
                     </caption>
                     <thead>
                         <tr>
@@ -1218,7 +1246,7 @@
                     <thead>
                         <tr>
                             <th scope="col" style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">
-                                Waste flow (m<sup>3</sup>/day)</th>
+                                Waste sludge flow (m<sup>3</sup>/day)</th>
                             <th scope="col" style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">
                                 NH<sub>4</sub>-N</th>
                             <th scope="col" style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">
@@ -1444,7 +1472,10 @@
                 <p>
                 <table style="margin: 0 auto; border-collapse: collapse;">
                     <caption style="text-align: center; caption-side: top; margin-bottom: 8px;">
-                        <strong>Table A5. Initial sidestream alkalinity dosing optimization.</strong>
+                        <strong>Table A5. Initial sidestream alkalinity dosing optimization. </strong> <em>(Note: The
+                            reported dosing concentration is retained from the original simulation records. The exact
+                            chemical reagent and alkalinity-equivalent concentration could not be independently
+                            verified.)</em>
                     </caption>
                     <thead>
                         <tr>
