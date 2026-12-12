@@ -1290,20 +1290,35 @@
                 </p>
                 <h4 id="sec4-3">4.3 Electrodialysis</h4>
                 <p>
-                    Designed assuming NaCl salinity, 0.06 m<sup>3</sup>/hr per diluate/concentrate stream (Heidekamp,
-                    2013),
-                    and a 0.5 TDS-to-conductivity ratio (Tomas, 2020), influent conductivity is 1,750 &mu;S/cm and
-                    target
-                    effluent conductivity is 500 &mu;S/cm. Across two stacks (500 cell pairs/stack, 0.25 m<sup>2</sup>
-                    area,
-                    0.50 mm thickness, flow velocity 0.067 m/s), each stack removes 625 &mu;S/cm (5.00 mmol/L NaCl, or
-                    0.083 mmol/s) at 8.00 A and 32.01 A/m<sup>2</sup> current density (below the 40.00 A/m<sup>2</sup>
-                    limiting
-                    current density). At 60 V safe operating voltage (Němeček et al., n.d.), system resistance is 7.50
-                    &Omega;
-                    and power is 480.17 W. Concentrate recycle is 80% (552.34 m<sup>3</sup>/day) and brine blowdown is
-                    20%
-                    (138.08 m<sup>3</sup>/day).
+                    To design the electrodialysis treatment, it was assumed that only sodium chloride contributes to the
+                    salinity of the
+                    influent water, though in reality other ions like calcium and sulphate may also contribute to
+                    conductivity. Moreover,
+                    it was assumed that the flow rate of the diluate and concentrate streams was 0.06 m3/hr. (Heidekamp,
+                    2013).
+                    Using the design capacity of 30 m3/hr., the number of cell pairs per stack were determined to be
+                    500. Assuming
+                    an area of 0.25 m2 per stack with a thickness of 0.50 mm as common for commercial stacks, the
+                    velocity of water
+                    in the stack is 0.067 m/s (Heidekamp, 2013; Hattenbach and Kneifel, 1986). A TDS-to-Conductivity
+                    ratio of 0.5
+                    was used, as also advised by the supervisor (Tomas, Liz, 2020). With this ratio, the conductivity of
+                    the influent
+                    water was determined to be 1750 µS/cm. This means that to reach an effluent conductivity of 500
+                    µS/cm, a total
+                    removal of 1250 µS/cm is needed, 625 µS/cm per stack over two stacks; this is equivalent to 10
+                    mmol/L of sodium
+                    chloride as dictated by the calibration curves in Figure 17, which is 5 mmol/L removal per stack
+                    (Heidekamp, 2013).
+                </p>
+                <p>
+                    Using the salt removal, the current needed for each stack was determined to be 8.00 amps. Using the
+                    cali-
+                    bration curves in Figure 17, the limiting current density is 40 amps/m2. The applied current density
+                    is 32.01
+                    amps/m2 which is below the limiting current density, so operationally, the design is adequate.
+                    Figure 11 shows
+                    the summary of the properties in each stack
                 </p>
 
                 <table style="margin: 0 auto; border-collapse: collapse;">
@@ -1368,31 +1383,93 @@
                     </tbody>
                 </table>
 
+                <p>It was assumed that 80% of the flow in the electrodialysis system is recycled in the concentrate
+                    stream; therefore,
+                    20% of the flow gets discharged as brine. The recycled concentrate stream and brine flow were
+                    calculated to
+                    be 552.34 m3/day and 138.08 m3/day, respectively. According to Nˇemeˇcek et al. (n.d.), the safe
+                    voltage for an
+                    electrodialysis system is 60 volts. This yields a resistance of 7.50 ohms through the system, which
+                    is 480.17 watts
+                    of power. Figure 12 shows the illustrative cross section of the electrodialysis unit.</p>
+                <img class="img-fluid z-dept-1" src="images/fig12.png" alt="fig12.png" />
+                <div class="caption">
+                    <em>Figure 12. Illustrative cross section of the electrodialysis unit. Note that this is not drawn
+                        to scale and is purely for illustrative purposes.</em>
+                </div>
+
+
                 <h4 id="sec4-4">4.4 Hydraulic Line Profile</h4>
                 <p>
-                    Using the BBA Pumps calculator (BBA Pumps, n.d.) for a 20 mm diameter HDPE pipe of 0.15 m length and
-                    0.5 m discharge head, total pipe head loss is 0.65 m and required pump pressure is 0.43 bars (4.40
-                    mwc).
-                    The plant operates largely by gravity flow, with this single pump installed prior to electrodialysis
-                    to
-                    overcome hydraulic resistance.
+                    The hydraulic line profile in Figure 13 shows the head at different points in the treatment line.
+                    <img class="img-fluid z-dept-1" src="images/fig13.png" alt="fig13.png" />
+                <div class="caption">
+                    <em>Figure 13. Hydraulic line profile.</em>
+                </div>
                 </p>
+                <p>To design the pump needed to overcome the resistance in the water, the BBA Pumps calculator was used,
+                    assuming
+                    an HDPE pipe would be used; this is shown in Figure 18 (BBA Pumps, n.d.). BBA Pumps is a leading
+                    Dutch
+                    manufacturer of pumps and piping (BBA Pumps, n.d.). Assuming a pipe diameter of 20 mm and a pipe
+                    length of
+                    0.15 m, the required pump pressure was determined to be 0.43 bars. This also takes into account the
+                    inflow rate
+                    and the discharge head of 0.5 m. The total pipe head loss is therefore 0.65 m. The design is
+                    intended to be largely
+                    powered by gravity with the exception of the pump before the electrodialysis to overcome resistance
+                    in the water.</p>
 
                 <h2 id="sec5">5. Cost Estimation</h2>
-                <p>
-                    Cost estimation was performed using the <em>Kosten Standaard</em> by Royal HaskoningDHV (benchmarked
-                    at
-                    100&times; design flow and divided by 50 rather than 100 to reflect reduced economies of scale),
-                    combined
-                    with literature values for the rapid sand filter (Organization of American States, 1997; OPEX
-                    estimated at
-                    25% of CAPEX) and electrodialysis components (Nayar et al., 2015; USBR, 2018; Vineyard et al.,
-                    2020), using
-                    a conversion rate of 1.16 USD/EUR (XE.com, 2021). Clarifier and sludge drying bed capital costs were
-                    not
-                    available in the tool, and personnel, waste disposal, electricity, and transport costs are excluded.
+                <p>The cost estimation was conducted using the Kosten Standaard by Royal HaskoningDHV. This cost
+                    calculator was
+                    created in partnership with other water companies in The Netherlands. It estimates the investment
+                    and operating
+                    cost of each treatment step. This is an effective tool to use to get a benchmark of costs; however,
+                    it was developed
+                    mainly for drinking water systems and is based on costs in The Netherlands. This has to be kept in
+                    mind, as the
+                    costs may differ in Maputo and not all the cost estimations are available in the tool. Moreover, it
+                    is designed for
+                    large installations; the design for this case is much smaller than the cost calculator’s range of
+                    sizes. Typically, large
+                    treatment plants are much cheaper per cubic meter of water to treat because of economies of scale
+                    that can be
+                    leveraged compared to smaller installations.
+                    <img class="img-fluid z-dept-1" src="images/fig14.png" alt="fig14.png" />
+                <div class="caption">
+                    <em>Figure 14. Cost estimation at 100x design flow capacity (Royal HaskoningDHV).</em>
+                </div>
                 </p>
-
+                <p>
+                    Figure 14 shows the cost estimation based on the treatment steps available in the cost calculator
+                    tool. As shown,
+                    the capacity for the treatment was inputted at 100 times the actual capacity of this study’s
+                    proposed design. This
+                    is to benchmark the costs as accurately as possible based on the capabilities of the tool. Then,
+                    these costs were
+                    divided by a factor of 50 instead of 100 to take into account the lack of economies of scale for
+                    smaller installations.
+                </p>
+                <p>
+                    To estimate the cost of the rapid sand filter, literature and commercial sites were reviewed.
+                    According to
+                    Organization of American States (1997), the cost of construction for a rapid sand filter of about 13
+                    square meter is USD$200,000, approximately †172,857.11. The operations cost was estimated to be 25%
+                    of the construction cost
+                    (Organization of American States, 1997), yielding a OPEX of †43,214.28 per year. Based on our flow
+                    capacity of 30
+                    m3/hr, the cost per cubic meter of water is †0.82. Note that all conversions from USD to EURO were
+                    calculated
+                    from XE.com (2021).
+                </p>
+                <p>
+                    The cost of the electrodialysis unit was estimated based on data from a study in India by Nayar et
+                    al. (2015) and
+                    from an electrodialysis study by the United States Bureau of Reclamation, USBR (2018). The cost
+                    estimation for
+                    the electrodialysis unit is shown in Table 2.
+                </p>
                 <table style="margin: 0 auto; border-collapse: collapse;">
                     <caption style="text-align: center; caption-side: top; margin-bottom: 8px;">
                         <em>Table 2. Cost estimation for the electrodialysis unit (USD to EUR conversion 1.16:1, XE.com,
