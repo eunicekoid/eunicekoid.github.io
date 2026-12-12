@@ -214,8 +214,8 @@
                     nitrogen loading on the original biological treatment system, leading to elevated and fluctuating
                     effluent nitrogen concentrations.</p>
                 <p>This project investigated whether operational optimization of the mainstream process could be
-                    supplemented by a dedicated sidestream treatment to meet effluent targets without expanding or
-                    modifying the existing biological reactors.
+                    supplemented by a dedicated sidestream treatment system to meet effluent targets without increasing
+                    the number or volume of the existing mainstream biological reactors.
                 </p>
                 <p>
                     The following effluent quality targets were established:
@@ -227,7 +227,7 @@
                 </p>
 
                 <p>
-                    To achieve those targets, the following methodology was employed:
+                    To evaluate strategies for achieving these targets, the following methodology was employed:
                 <ol>
                     <li><b>Base case evaluation and optimization:</b> Five-day dynamic simulations were performed under
                         constant influent COD and variable influent nitrogen loading conditions to iteratively optimize
@@ -267,7 +267,7 @@
                     <em>Figure 1. Base case configuration without optimization or sidestream treatment.</em>
                 </div>
 
-                <p>Raw influent wastewater first passes through the primary settler to remove suspended solids before
+                <p>Raw wastewater first passes through the primary settler to remove suspended solids before
                     reaching
                     the biological reactors. Reactors 1, 2, and 3 are anoxic reactors that facilitate denitrification,
                     the
@@ -292,7 +292,8 @@
                 <p>Nitrogen-rich reject water from the dewatering and digestion processes is routed back to Reactor 1,
                     increasing the nutrient loading on the biological treatment process. Under this configuration,
                     effluent
-                    nitrogen concentrations exceeded the specified effluent target due to intermittent dewatering
+                    nitrogen concentrations exceeded the specified nitrogen effluent target due to intermittent
+                    dewatering
                     operations contributing to peaks in nitrogen loading (Bilyk et al., 2012).</p>
 
                 <p>The influent characteristics used in the BioWin model are summarized in Table 1.
@@ -400,7 +401,8 @@
                     hydraulic conditions, and the potential introduction of dissolved oxygen into the anoxic
                     environment.
 
-                    The initial optimization evaluated S/M ratios ranging from 1 to 4. At a waste sludge flow of 700
+                    The initial optimization evaluated S/M ratios ranging from 1 to 4. At a waste sludge flow rate of
+                    700
                     m³/day and an aerobic DO setpoint of 2 mg/L, an S/M ratio of 2.5 produced the lowest effluent total
                     nitrogen concentration among the evaluated scenarios.
                 </p>
@@ -445,7 +447,7 @@
                     400 m³/day improved ammonium removal but increased total nitrogen concentrations.
 
                     Therefore, a waste sludge flow of 450 m³/day was selected as the preferred operating
-                    condition among evaluated scenarios.</p>
+                    condition among the evaluated scenarios.</p>
 
                 <p><em><b>Secondary Clarifier and Reactor Configuration</b></em><br>
                     Additional simulations evaluated adjustments to the secondary clarifier underflow-to-overflow (U/O)
@@ -553,7 +555,7 @@
                     <tbody>
                         <tr>
                             <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Total nitrogen (mg N/L)</td>
-                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">18.80</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">18.78</td>
                             <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">12.63</td>
                             <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">&lt;10</td>
                         </tr>
@@ -590,7 +592,8 @@
                 </p>
 
                 <p>Despite these improvements, the optimized configuration failed to achieve the specified ammonia and
-                    total nitrogen targets. Additionally, the accumulation of effluent nitrite indicated that improved
+                    total nitrogen targets. Additionally, the accumulation of nitrite in the effluent indicated that
+                    improved
                     ammonium oxidation alone was insufficient to achieve the specified total nitrogen target.
                     These results demonstrated the limitations of operational optimization under the existing treatment
                     configuration and established the basis for implementing dedicated sidestream nitrogen removal.</p>
@@ -638,14 +641,14 @@
                     be necessary to maintain favorable conditions for biological activity.
                 </p>
                 <p>
-                    Successful partial nitritation requires operating conditions that preferentially favor
+                    Successful partial nitritation requires operating conditions that favor
                     ammonia-oxidizing bacteria (AOB) over nitrite-oxidizing bacteria (NOB). In the modeled sidestream
                     reactor, operating conditions were adjusted through controlled dissolved oxygen concentrations,
                     elevated temperature, and alkalinity supplementation to promote nitrite accumulation for the
                     subsequent anammox reaction.
                 </p>
                 <p>
-                    The nitritation reactor was operated at a temperature of 30°C to promote favorable microbial
+                    The nitritation reactor was operated at 30°C to promote favorable microbial
                     selection under the modeled conditions. Because ammonium oxidation produces acidity and consumes
                     alkalinity, an alkalinity dosing stream was introduced to maintain suitable pH conditions and
                     support nitritation.
@@ -654,8 +657,8 @@
                     Nitrite produced in the nitritation reactor was subsequently directed to the deammonification
                     reactor, where anaerobic ammonium-oxidizing (anammox) bacteria utilize ammonium as an electron donor
                     and nitrite as an electron acceptor to produce predominantly dinitrogen gas. The stoichiometric
-                    reaction, accounting for nitrate production and biomass synthesis, is presented below (Strous et
-                    al., 1998).
+                    reaction, which accounts for nitrate production and biomass synthesis, is presented below (Strous et
+                    al., 1998):
                 </p>
                 <p>
 
@@ -681,8 +684,8 @@
                 <p>
                     The deammonification reactor was operated under anoxic conditions to minimize oxygen inhibition of
                     anammox activity. A dedicated clarifier separated biomass from the sidestream effluent, allowing
-                    settled solids to be recycled to the deammonification reactor. Maintaining adequate biomass
-                    retention is particularly important given the relatively slow growth rate of anammox bacteria.
+                    settled solids to be recycled to the deammonification reactor. Adequate biomass retention is
+                    particularly important given the relatively slow growth rate of anammox bacteria.
                 </p>
                 <p><em><b>Sidestream Optimization</b></em><br>
                     The initial sidestream configuration is presented in Figure A1 in the Appendix. Optimization focused
@@ -708,12 +711,12 @@
                 <p>
                 <p><em><b>Flow Distribution and Biomass Retention</b></em><br>
 
-                    Based on the stoichiometric relationships presented in partial nitritation and deammonification
-                    reactions, approximately 57% of the
+                    Based on the stoichiometric relationships of the partial nitritation and deammonification reactions,
+                    approximately 57% of the
                     incoming ammonium must theoretically be oxidized to nitrite (shown as f<sub>nitritation</sub>
                     below),
-                    while the remaining 43% must remain
-                    available for anaerobic ammonium oxidation. This theoretical distribution is derived from the
+                    while the remaining 43% must be available for anaerobic ammonium oxidation. This theoretical
+                    distribution is derived from the
                     anammox reaction's nitrite-to-ammonium molar requirement of 1.32:1, assuming complete ammonium
                     conversion to nitrite in the nitritation stage and no competing biological reactions. Maintaining an
                     appropriate substrate balance is therefore important for maximizing nitrogen removal while
@@ -852,7 +855,7 @@
                             <th scope="col" style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">
                                 Target</th>
                             <th scope="col" style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">
-                                Target achieved by sidestream</th>
+                                Target achieved in final configuration</th>
                         </tr>
                     </thead>
                     <tbody>
@@ -982,7 +985,7 @@
                 <p>One potential explanation for the limited total nitrogen removal is the inhibition of anammox
                     activity by elevated nitrite concentrations. Although nitrite is an essential substrate for
                     anaerobic ammonium oxidation, excessive concentrations may inhibit anammox bacteria and reduce
-                    nitrogen removal efficiency. Other contributing factors include an
+                    nitrogen removal efficiency. Other potential contributing factors include an
                     imbalance in ammonium and nitrite availability, insufficient anammox biomass retention, or
                     suboptimal alkalinity and pH conditions. Further investigation would be necessary to establish the
                     relative influence of these factors.</p>
@@ -1014,7 +1017,7 @@
                     Third, operating parameters were evaluated through iterative simulations. As biological treatment
                     processes are governed by complex interactions between operating conditions and microbial activity,
                     the selected configuration represents the most favorable operating conditions identified among the
-                    evaluated scenarios rather than an established global optimum. A systematic multivariable
+                    evaluated scenarios rather than an demonstrated global optimum. A systematic multivariable
                     optimization approach could identify combinations of operating parameters that provide
                     further improvements in effluent quality.
                 </p>
@@ -1078,7 +1081,8 @@
                     performance would be necessary before translating the selected operating conditions into full-scale
                     design or operational recommendations.
                 </p>
-                <p>In addition, sensitivity of the simulation results to microbial kinetic and stoichiometric parameters
+                <p>In addition, the sensitivity of the simulation results to microbial kinetic and stoichiometric
+                    parameters
                     was not
                     systematically evaluated. Parameters governing microbial growth, substrate utilization, decay, and
                     inhibition may influence predicted treatment performance, particularly for the anammox process.
@@ -1114,8 +1118,8 @@
                         through systematic sensitivity analysis and multivariable optimization to identify operating
                         conditions that balance nitrogen removal, effluent stability, energy demand, and chemical
                         consumption.</li>
-                    <li><strong>Extended dynamic simulation and model validation:</strong> Conduct longer simulation
-                        periods incorporating variations in influent nitrogen, COD, flow, and temperature. Where
+                    <li><strong>Extended dynamic simulation and model validation:</strong> Conduct longer simulations
+                        incorporating variations in influent nitrogen, COD, flow, and temperature. Where
                         available, use experimental or full-scale operational data to calibrate and validate model
                         predictions.</li>
                     <li><strong>Additional nitrogen removal:</strong> Investigate further mainstream process
@@ -1146,7 +1150,7 @@
                     operational adjustment among the evaluated scenarios, reducing effluent ammonia and total
                     nitrogen concentrations by 89.1% and 32.8%, respectively.
                 </p>
-        
+
                 <p>
                     The subsequent implementation of sidestream partial nitritation–deammonification further improved
                     nitrogen removal and reduced effluent fluctuations under dynamic loading conditions. Relative to the
@@ -1195,8 +1199,8 @@
                     The following tables document the iterative optimization of the mainstream biological treatment
                     process.
 
-                    Effluent concentrations are in mg N/L for nitrogen species and mg/L for COD. These values
-                    correspond to the final time-step concentrations in the simulation used for comparative evaluation
+                    Effluent concentrations are in mg N/L for nitrogen species and mg/L for COD. These values represent
+                    the final time-step concentrations of each simulation and were used for comparative evaluation
                     rather than
                     representative time-averaged effluent concentrations. Underlined values indicate the preferred
                     operating conditions identified at each stage of optimization.
@@ -1205,8 +1209,7 @@
                 <table style="margin: 0 auto; border-collapse: collapse;">
                     <caption style="text-align: center; caption-side: top; margin-bottom: 8px;">
                         <strong>Table A1. Initial internal recycle ratio optimization.</strong><br>
-                        DO = 2 mg/L; waste sludge flow = 700 m<sup>3</sup>/day. <em>(Note: Dashes represent unreported
-                            values, rather than a concentration of zero.)</em>
+                        DO = 2 mg/L; waste sludge flow = 700 m<sup>3</sup>/day. <em>(Note: Dashes indicate unreported values rather than zero concentrations.)</em>
                     </caption>
                     <thead>
                         <tr>
@@ -1229,7 +1232,7 @@
                     <tbody>
                         <tr>
                             <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">1.0</td>
-                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">10.00</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">10.04</td>
                             <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">0.10</td>
                             <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">6.53</td>
                             <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">18.78</td>
@@ -1249,7 +1252,7 @@
                             <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">9.71</td>
                             <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">0.06</td>
                             <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">4.35</td>
-                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">16.20</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">16.21</td>
                             <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">41.51</td>
                         </tr>
                         <tr>
@@ -1314,7 +1317,7 @@
                     <tbody>
                         <tr>
                             <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">700</td>
-                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">9.73</td>
+                            <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">9.71</td>
                             <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">0.06</td>
                             <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">4.35</td>
                             <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">16.21</td>
@@ -1633,8 +1636,8 @@
 
                 <table style="margin: 0 auto; border-collapse: collapse;">
                     <caption style="text-align: center; caption-side: top; margin-bottom: 8px;">
-                        <em>Table A7. Stepwise and overall heterotrophic denitrification reactions using influent COD
-                            (\(\text{CH}_2\text{O}\)) as the carbon source (reducing oxidized nitrogen
+                        <em>Table A7. Stepwise and overall heterotrophic denitrification reactions using influent organic matter
+                            (represented by \(\text{CH}_2\text{O}\)) as the carbon source (reducing oxidized nitrogen
                             \(\text{NO}_3^-
                             \rightarrow \text{NO}_2^- \rightarrow \text{N}_2\)).</em>
                     </caption>
