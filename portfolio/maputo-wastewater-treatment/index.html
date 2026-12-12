@@ -2059,13 +2059,124 @@
                 </div>
                 </p>
                 <p>
-                    <strong>Sludge Drying Bed Equations (1)&ndash;(5):</strong><br>
-                    Surface Area = (0.68 kg/day / 0.274 kg/(m<sup>2</sup>&middot;day)) &times; 1.5 = 3.72
-                    m<sup>2</sup><br>
-                    Surface Loading Rate = 3.72 m<sup>2</sup> / 29.58 m<sup>3</sup>/day = 7.95 m/day<br>
-                    Total Volume = 25.00 cm &times; 3.72 m<sup>2</sup> = 0.93 m<sup>3</sup><br>
-                    Width = &radic;(3.72 m<sup>2</sup> / 1.5) = 1.58 m<br>
-                    Length = 1.5 &times; 1.58 m = 2.36 m
+                <div
+                    style="display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 14px 0;">
+                    <div style="flex: 1; text-align: center;">
+                        Surface Area =
+                        <span
+                            style="display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; margin: 0 4px;">
+                            <span
+                                style="border-bottom: 1px solid currentColor; padding: 0 4px 2px 4px;"><em>VSS</em></span>
+                            <span style="padding: 2px 4px 0 4px;">Sludge loading rate</span>
+                        </span>
+                        &times; Redundancy =
+                        <span
+                            style="display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; margin: 0 4px;">
+                            <span style="border-bottom: 1px solid currentColor; padding: 0 4px 2px 4px;">
+                                0.68
+                                <span
+                                    style="display: inline-flex; flex-direction: column; vertical-align: middle; font-size: 0.78em; text-align: center; margin-left: 2px;">
+                                    <span style="border-bottom: 1px solid currentColor; padding: 0 2px;">kg</span>
+                                    <span style="padding-top: 1px;">day</span>
+                                </span>
+                            </span>
+                            <span style="padding: 2px 4px 0 4px;">
+                                0.274
+                                <span
+                                    style="display: inline-flex; flex-direction: column; vertical-align: middle; font-size: 0.78em; text-align: center; margin-left: 2px;">
+                                    <span style="border-bottom: 1px solid currentColor; padding: 0 2px;">kg</span>
+                                    <span style="padding-top: 1px;">m<sup>2</sup>&middot;day</span>
+                                </span>
+                            </span>
+                        </span>
+                        &times; 1.5 = 3.72 m<sup>2</sup>
+                    </div>
+                    <span style="white-space: nowrap;">(1)</span>
+                </div>
+
+                <div
+                    style="display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 14px 0;">
+                    <div style="flex: 1; text-align: center;">
+                        Surface loading rate =
+                        <span
+                            style="display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; margin: 0 4px;">
+                            <span style="border-bottom: 1px solid currentColor; padding: 0 4px 2px 4px;">Surface
+                                area</span>
+                            <span style="padding: 2px 4px 0 4px;"><em>Q</em><sub>sludge</sub></span>
+                        </span>
+                        =
+                        <span
+                            style="display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center; margin: 0 4px;">
+                            <span style="border-bottom: 1px solid currentColor; padding: 0 4px 2px 4px;">3.72
+                                m<sup>2</sup></span>
+                            <span style="padding: 2px 4px 0 4px;">
+                                29.58
+                                <span
+                                    style="display: inline-flex; flex-direction: column; vertical-align: middle; font-size: 0.78em; text-align: center; margin-left: 2px;">
+                                    <span
+                                        style="border-bottom: 1px solid currentColor; padding: 0 2px;">m<sup>3</sup></span>
+                                    <span style="padding-top: 1px;">day</span>
+                                </span>
+                            </span>
+                        </span>
+                        = 7.95 m/day
+                    </div>
+                    <span style="white-space: nowrap;">(2)</span>
+                </div>
+
+                <div
+                    style="display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 14px 0;">
+                    <div style="flex: 1; text-align: center;">
+                        Total volume = Depth &times; Surface Area = 25.00 cm &times; 3.72 m<sup>2</sup> = 0.93
+                        m<sup>3</sup>
+                    </div>
+                    <span style="white-space: nowrap;">(3)</span>
+                </div>
+
+                <div
+                    style="display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 14px 0;">
+                    <div style="flex: 1; text-align: center;">
+                        Width =
+                        <span
+                            style="display: inline-flex; align-items: stretch; vertical-align: middle; margin: 0 2px;">
+                            <span
+                                style="font-size: 1.45em; line-height: 1; align-self: flex-end; padding-right: 1px;">&radic;</span>
+                            <span style="border-top: 1px solid currentColor; padding: 3px 4px 0 2px;">
+                                <span
+                                    style="display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center;">
+                                    <span style="border-bottom: 1px solid currentColor; padding: 0 4px 2px 4px;">Surface
+                                        Area</span>
+                                    <span style="padding: 2px 4px 0 4px;">Length-to-width Ratio</span>
+                                </span>
+                            </span>
+                        </span>
+                        =
+                        <span
+                            style="display: inline-flex; align-items: stretch; vertical-align: middle; margin: 0 2px;">
+                            <span
+                                style="font-size: 1.45em; line-height: 1; align-self: flex-end; padding-right: 1px;">&radic;</span>
+                            <span style="border-top: 1px solid currentColor; padding: 3px 4px 0 2px;">
+                                <span
+                                    style="display: inline-flex; flex-direction: column; vertical-align: middle; text-align: center;">
+                                    <span style="border-bottom: 1px solid currentColor; padding: 0 4px 2px 4px;">3.72
+                                        m<sup>2</sup></span>
+                                    <span style="padding: 2px 4px 0 4px;">1.5</span>
+                                </span>
+                            </span>
+                        </span>
+                        = 1.58 m
+                    </div>
+                    <span style="white-space: nowrap;">(4)</span>
+                </div>
+
+                <div
+                    style="display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 14px 0;">
+                    <div style="flex: 1; text-align: center;">
+                        Length = Length-to-width ratio &times; Width = 1.5 &times; 1.58 m = 2.36 m
+                    </div>
+                    <span style="white-space: nowrap;">(5)</span>
+                </div>
+                ```[cite: 27]
                 </p>
 
                 <h4 id="app-a2">A.2 Lime Dosage Calculations</h4>
