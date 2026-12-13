@@ -2170,9 +2170,8 @@
 
                 <h2 id="appendix">Appendix</h2>
 
-                <h2 id="appendix-a-engineering-calculations-and-original-model-outputs">Appendix A — Engineering
-                    Calculations and Design Basis</h2>
-                <p>This appendix documents the derivation of every equipment sizing parameter presented in Figure 4. The
+
+                <p>This appendix documents the derivation of every equipment sizing parameter presented in Figure X. The
                     original BioWin outputs are retained as the biological process design basis. Dimensions and
                     operating duties calculated independently of BioWin are preliminary engineering estimates. Values
                     are rounded for presentation only; calculations use unrounded intermediate results wherever
@@ -2181,66 +2180,77 @@
                     area; V = volume; L, W and H = length, width and depth; D = internal diameter; v = velocity. All
                     dimensional quantities are converted to consistent SI units before substitution. A selected design
                     margin of 1.5 provides reserve capacity, not independent operational redundancy.</p>
-                <h3 id="a-1-activated-sludge-calculations-and-figures">A.1 Activated Sludge Calculations and Figures
-                </h3>
-                <h4 id="a-1-1-aeration-tank">A.1.1 Aeration tank</h4>
+
+                <h4 id="app-a1">A.1 Activated Sludge Calculations and Figures</h4>
+
+
+                <strong>Aeration tank</strong>
                 <p>The aeration tank dimensions are retained from the original biological process configuration. The
                     dimensions are model design inputs, not quantities independently derived from kinetic equations.
                     BioWin 6.0 was used with the adopted wastewater characteristics and default model parameters.</p>
-                 <img class="img-fluid z-dept-1" src="images/fig15.png" alt="fig15.png" />
+                <img class="img-fluid z-dept-1" src="images/fig15.png" alt="fig15.png" />
                 <div class="caption">
                     <em>Figure 15. BioWin aeration tank model results.</em>
                 </div>
-                
-                
-                </figure>
+
                 <div class="table-scroll">
-                    <table>
+                    <table style="margin: 0 auto; border-collapse: collapse;">
                         <thead>
                             <tr>
-                                <th scope="col">Parameter</th>
-                                <th scope="col">Adopted value</th>
-                                <th scope="col">Basis</th>
+                                <th scope="col" style="text-align: left; padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                    Parameter</th>
+                                <th scope="col"
+                                    style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">Adopted
+                                    value</th>
+                                <th scope="col" style="text-align: left; padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                    Basis</th>
                             </tr>
                         </thead>
                         <tbody>
                             <tr>
-                                <td>Length</td>
-                                <td>4.00 m</td>
-                                <td>Original model geometry</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Length</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">4.00 m
+                                </td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Original model geometry</td>
                             </tr>
                             <tr>
-                                <td>Width</td>
-                                <td>5.00 m</td>
-                                <td>Original model geometry</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Width</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">5.00 m
+                                </td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Original model geometry</td>
                             </tr>
                             <tr>
-                                <td>Height</td>
-                                <td>5.00 m</td>
-                                <td>Original model geometry</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Height</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">5.00 m
+                                </td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Original model geometry</td>
                             </tr>
                             <tr>
-                                <td>Nominal influent flow</td>
-                                <td>720 m³/day</td>
-                                <td>30 m³/h × 24 h/day</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Nominal influent flow</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">720
+                                    m<sup>3</sup>/day</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">30 m<sup>3</sup>/h &times; 24
+                                    h/day</td>
                             </tr>
                             <tr>
-                                <td>Return activated sludge (RAS)</td>
-                                <td>70.42 m³/day</td>
-                                <td>Original flow balance</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Return activated sludge (RAS)
+                                </td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">70.42
+                                    m<sup>3</sup>/day</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Original flow balance</td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
                 <div class="calc-step">
-                    <h5>Step 1 — Tank volume</h5>
+                    <u>Step 1: Tank volume</u>
                     <p>Calculate the rectangular tank plan area.</p>
                     <div class="equation">A = L × W = 4.00 × 5.00 = 20.00 m²</div>
                     <p>Multiply by the modeled liquid depth.</p>
                     <div class="equation">V = A × H = 20.00 × 5.00 = <strong>100.00 m³</strong></div>
                 </div>
                 <div class="calc-step">
-                    <h5>Step 2 — Check nominal hydraulic retention time (HRT)</h5>
+                    <u>Step 2: Check nominal hydraulic retention time (HRT)</u>
                     <p>Total flow including the retained RAS stream:</p>
                     <div class="equation">Q<sub>tank</sub> = 720 + 70.42 = 790.42 m³/day</div>
                     <p>Calculate nominal HRT on the combined-flow basis.</p>
@@ -2251,71 +2261,90 @@
                 <p class="calc-note"><strong>Design qualification:</strong> The 3.04 h combined-flow estimate is
                     consistent with the approximately 3.0 h shown in BioWin. No biological kinetic, oxygen transfer or
                     tank geometry optimization is repeated here.</p>
-                <h4 id="a-1-2-secondary-clarifier">A.1.2 Secondary clarifier</h4>
+
+                <strong>A.1.2 Secondary clarifier</strong>
                 <img class="img-fluid z-dept-1" src="images/fig16.png" alt="fig16.png" />
                 <div class="caption">
-                    <em>Figure 16. BioWin clarifier design.</em>
+                    <em>Figure 16. BioWin clarifier results for the simulated 4 m<sup>2</sup> surface area. The proposed
+                        45 m<sup>2</sup> clarifier and its independently calculated loading rates are presented
+                        below.</em>
                 </div>
                 <div class="table-scroll">
-                    <table>
+                    <table style="margin: 0 auto; border-collapse: collapse;">
                         <thead>
                             <tr>
-                                <th scope="col">Parameter</th>
-                                <th scope="col">Value</th>
-                                <th scope="col">Basis</th>
+                                <th scope="col" style="text-align: left; padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                    Parameter</th>
+                                <th scope="col"
+                                    style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">Value</th>
+                                <th scope="col" style="text-align: left; padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                    Basis</th>
                             </tr>
                         </thead>
                         <tbody>
                             <tr>
-                                <td>Plant design flow</td>
-                                <td>720 m³/day</td>
-                                <td>Nominal</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Plant design flow</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">720
+                                    m<sup>3</sup>/day</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Nominal</td>
                             </tr>
                             <tr>
-                                <td>Waste activated sludge (WAS)</td>
-                                <td>29.58 m³/day</td>
-                                <td>Original BioWin flow basis</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Waste activated sludge (WAS)
+                                </td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">29.58
+                                    m<sup>3</sup>/day</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Original BioWin flow basis
+                                </td>
                             </tr>
                             <tr>
-                                <td>Clarifier underflow</td>
-                                <td>100.00 m³/day</td>
-                                <td>Original BioWin</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Clarifier underflow</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">100.00
+                                    m<sup>3</sup>/day</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Original BioWin</td>
                             </tr>
                             <tr>
-                                <td>Simulated surface area</td>
-                                <td>4.00 m²</td>
-                                <td>Original model geometry</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Simulated surface area</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">4.00
+                                    m<sup>2</sup></td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Original model geometry</td>
                             </tr>
                             <tr>
-                                <td>Simulated SOR</td>
-                                <td>172.61 m³/(m²·day)</td>
-                                <td>Original BioWin</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Simulated SOR</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">172.61
+                                    m<sup>3</sup>/(m<sup>2</sup>&middot;day)</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Original BioWin</td>
                             </tr>
                             <tr>
-                                <td>Simulated SLR</td>
-                                <td>30.37 kg/(m²·day)</td>
-                                <td>Original BioWin</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Simulated SLR</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">30.37
+                                    kg/(m<sup>2</sup>&middot;day)</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Original BioWin</td>
                             </tr>
                             <tr>
-                                <td>Allowable SOR</td>
-                                <td>16 m/day</td>
-                                <td>Selected nominal sizing criterion</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Allowable SOR</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">16 m/day
+                                </td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Selected nominal sizing
+                                    criterion</td>
                             </tr>
                             <tr>
-                                <td>Allowable SLR</td>
-                                <td>50 kg/(m²·day)</td>
-                                <td>Selected nominal sizing criterion</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Allowable SLR</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">50
+                                    kg/(m<sup>2</sup>&middot;day)</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Selected nominal sizing
+                                    criterion</td>
                             </tr>
                             <tr>
-                                <td>Clarifier liquid depth</td>
-                                <td>5.00 m</td>
-                                <td>Retained model depth</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Clarifier liquid depth</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">5.00 m
+                                </td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Retained model depth</td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
                 <div class="calc-step">
-                    <h5>Step 1 — Establish the flow and solids basis</h5>
+                    <u>Step 1: Establish the flow and solids basis</u>
                     <p>Return activated sludge equals the underflow minus waste sludge.</p>
                     <div class="equation">Q<sub>RAS</sub> = 100.00 − 29.58 = 70.42 m³/day</div>
                     <p>Calculate clarifier feed.</p>
@@ -2327,7 +2356,7 @@
                         121.48 kg/day</div>
                 </div>
                 <div class="calc-step">
-                    <h5>Step 2 — Determine the required surface area</h5>
+                    <u>Step 2: Determine the required surface area</u>
                     <p>Use the full nominal plant flow for the hydraulic sizing criterion.</p>
                     <div class="equation">A<sub>hydraulic</sub> = 720 / 16 = 45.00 m²</div>
                     <p>Calculate the area required by solids loading.</p>
@@ -2336,7 +2365,7 @@
                     <div class="equation">A<sub>design</sub> = max(45.00, 2.4296) = <strong>45.00 m²</strong></div>
                 </div>
                 <div class="calc-step">
-                    <h5>Step 3 — Determine diameter, depth and cylindrical volume</h5>
+                    <u>Step 3: Determine diameter, depth and cylindrical volume</u>
                     <p>For a circular clarifier, A = πD²/4. Rearrange to determine the diameter.</p>
                     <div class="equation">D = √(4A/π) = √(4 × 45.00/π) = 7.5694 m ≈ <strong>7.57 m</strong></div>
                     <p>Retain the modeled 5.00 m depth.</p>
@@ -2345,7 +2374,7 @@
                     <div class="equation">V = A × H = 45.00 × 5.00 = <strong>225.00 m³</strong></div>
                 </div>
                 <div class="calc-step">
-                    <h5>Step 4 — Check the proposed loading rates</h5>
+                    <h5>Step 4: Check the proposed loading rates</h5>
                     <p>Use the original effluent flow and the proposed area.</p>
                     <div class="equation">SOR = 690.42 / 45.00 = 15.34 m/day</div>
                     <p>Use the solids mass derived from the original model.</p>
@@ -2360,43 +2389,53 @@
                     effective volume require further design verification. See Washington State Department of Ecology
                     (2008) for the general sizing methodology; the selected numerical loading criteria are project
                     assumptions.</p>
-                <h4 id="a-1-3-sludge-drying-beds">A.1.3 Sludge drying beds</h4>
+                <strong>Sludge drying beds</strong>
                 <div class="table-scroll">
-                    <table>
+                    <table style="margin: 0 auto; border-collapse: collapse;">
                         <thead>
                             <tr>
-                                <th scope="col">Input</th>
-                                <th scope="col">Value</th>
+                                <th scope="col" style="text-align: left; padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                    Input</th>
+                                <th scope="col"
+                                    style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">Value</th>
                             </tr>
                         </thead>
                         <tbody>
                             <tr>
-                                <td>Waste sludge flow</td>
-                                <td>29.58 m³/day</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Waste sludge flow</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">29.58
+                                    m<sup>3</sup>/day</td>
                             </tr>
                             <tr>
-                                <td>Underflow TSS concentration (BioWin)</td>
-                                <td>1,212.54 mg/L</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Underflow TSS concentration
+                                    (BioWin)</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">1,212.54
+                                    mg/L</td>
                             </tr>
                             <tr>
-                                <td>Allowable dry solids loading</td>
-                                <td>100 kg/(m²·year)</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Allowable dry solids loading
+                                </td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">100
+                                    kg/(m<sup>2</sup>&middot;year)</td>
                             </tr>
                             <tr>
-                                <td>Sludge application depth</td>
-                                <td>0.25 m</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Sludge application depth</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">0.25 m
+                                </td>
                             </tr>
                             <tr>
-                                <td>Assumed batch cycle</td>
-                                <td>15 days</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Assumed batch cycle</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">15 days
+                                </td>
                             </tr>
                             <tr>
-                                <td>Design margin</td>
-                                <td>1.5</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Design margin</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">1.5</td>
                             </tr>
                             <tr>
-                                <td>Equivalent length-to-width ratio</td>
-                                <td>1.5</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Equivalent length-to-width
+                                    ratio</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">1.5</td>
                             </tr>
                         </tbody>
                     </table>
@@ -2551,7 +2590,8 @@
                         37.0465 g/eq</div>
                     <p>Convert the required alkalinity increase to a pure calcium hydroxide dose.</p>
                     <div class="equation">Dose = 0.000317563 eq/L × 37.0465 g/eq × 1,000 mg/g = 11.7646 mg/L ≈
-                        <strong>11.76 mg/L</strong></div>
+                        <strong>11.76 mg/L</strong>
+                    </div>
                 </div>
                 <div class="calc-step">
                     <h5>Step 6 — Calculate hourly lime consumption</h5>
@@ -2559,7 +2599,8 @@
                     <div class="equation">Q = 690.42 / 24 = 28.7675 m³/h = 28,767.5 L/h</div>
                     <p>Multiply by the dose.</p>
                     <div class="equation">ṁ = 11.7646159 × 28,767.5 = 338,438.59 mg/h = 338.4386 g/h = 0.33844 kg/h ≈
-                        <strong>0.34 kg/h</strong></div>
+                        <strong>0.34 kg/h</strong>
+                    </div>
                     <p>For the annual chemical estimate:</p>
                     <div class="equation">M<sub>day</sub> = 0.3384386 × 24 = 8.1225 kg/day<br>M<sub>year</sub> =
                         0.3384386 × 8,760 = 2,964.72 kg/year</div>
@@ -2749,7 +2790,8 @@
                         10<br>N<sub>laterals</sub> = 2 × 10 = <strong>20</strong></div>
                     <p>Distribute the required holes equally and round upward.</p>
                     <div class="equation">N<sub>holes/lateral</sub> = ceil(140/20) =
-                        <strong>7</strong><br>N<sub>installed holes</sub> = 20 × 7 = <strong>140</strong></div>
+                        <strong>7</strong><br>N<sub>installed holes</sub> = 20 × 7 = <strong>140</strong>
+                    </div>
                 </div>
                 <div class="calc-step">
                     <h5>Step 3 — Calculate lateral internal diameter</h5>
@@ -2987,7 +3029,8 @@
                     <p>Retain two stages with 500 cell pairs each and recalculate the diluate flow per channel from the
                         revised nominal product flow.</p>
                     <div class="equation">N<sub>stages</sub> = <strong>2</strong>; N<sub>pairs per stage</sub> =
-                        <strong>500</strong><br>Q<sub>channel</sub> = 24/500 = 0.048 m³/h</div>
+                        <strong>500</strong><br>Q<sub>channel</sub> = 24/500 = 0.048 m³/h
+                    </div>
                 </div>
                 <div class="calc-step">
                     <h5>Step 2 — Determine salt removal per stage</h5>
@@ -3004,7 +3047,8 @@
                     <div class="equation">I = zFQ<sub>d</sub>ΔC/(Nη)</div>
                     <p>Substitute the values; both stages have the same assumed concentration reduction.</p>
                     <div class="equation">I = (1 × 96,485.33 × 6.66667 × 0.00534709)/(500 × 0.90) = 7.64320 A ≈
-                        <strong>7.64 A per stack</strong></div>
+                        <strong>7.64 A per stack</strong>
+                    </div>
                 </div>
                 <h4 id="a-4-3-active-membrane-dimensions">A.4.3 Active membrane dimensions and channel thickness</h4>
                 <img class="img-fluid z-dept-1" src="images/fig17.png" alt="fig17.png" />
@@ -3348,15 +3392,7 @@
                     separately from calculated outputs. Original BioWin screenshots are preserved; no revised biological
                     simulation, supplier equipment validation or detailed hydraulic model has been performed.</p>
 
-                <h4 id="app-a1">A.1 Activated Sludge Calculations and Figures</h4>
-                <p>
-                    <strong>Aeration Tank</strong><br>
-                   
-                </p>
-                <p>
-                    <strong>Clarifier</strong><br>
-                    
-                </p>
+
                 <p>
                     <strong>Sludge Drying Bed</strong><br>
                 <table style="width: 100%; border-collapse: collapse; border: none; margin: 14px 0;">
@@ -3535,7 +3571,7 @@
                     <strong>Equations </strong><br>
 
                 </p>
-                
+
 
                 <h4 id="app-a5">A.5 Hydraulic Line Profile</h4>
                 <p>
