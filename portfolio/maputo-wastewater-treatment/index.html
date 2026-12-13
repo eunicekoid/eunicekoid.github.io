@@ -1155,7 +1155,7 @@
                         </tbody>
                     </table>
                 </div>
-
+            </br></br>
                 <p>Although the original simulation predicts a low secondary effluent TSS concentration, and the
                     selected TDS and conductivity targets are lower than the corresponding case values, full compliance
                     with the cooling water requirements cannot be established. Individual ion concentrations, hardness,
@@ -1277,7 +1277,9 @@
                     </table>
                     <p class="note" style="max-width: 720px; margin: 8px auto 0; text-align: left;">
                         <sup>1</sup> Concentration reduction based on the original biological treatment modeling
-                        results. <sup>2</sup> Preliminary treatment design target, subject to verification. &mdash;
+                        results. <br>
+                        <sup>2</sup> Preliminary treatment design target, subject to verification. <br>
+                        &mdash;
                         indicates that the parameter was not independently quantified at the respective treatment stage
                         or is not applicable.
                     </p>
@@ -1287,34 +1289,7 @@
 
                 <h4 id="sec4-1">4.1 Activated Sludge</h4>
 
-                <!-- <p>The activated sludge system was designed using the Biowin software. The configuration in Biowin is
-                    shown in
-                    the Biowin screenshot in Figure 8. Based on the influent quality parameters given in this problem
-                    description, it
-                    was determined that only aeration is needed to remove the low amount of nitrogen, phosphorus, COD,
-                    and BOD.
-                    Without given kinetic parameters as part of the available data, it was assumed that the default
-                    Biowin kinetic and
-                    stoichiometric parameters applies to this case. The sizing of each of the units were optimized by
-                    reducing the size
-                    to as small as possible without compromising removal quality. The final design of the aeration tank
-                    was therefore
-                    4.00 m x 5.00 m x 5.00 m with a total volume of 100.00 m3. The final design of the clarifier is a
-                    height of 5.00
-                    m, diameter of 2.26 m, and total volume of 20.00 m3. With this design, the activated sludge system
-                    was able to
-                    achieve 15.3%, 47.8%, 99.3%, 96.1%, and 86.1% removal of nitrogen, phosphorus, TSS, COD, and BOD,
-                    respectively.</p>
 
-                <p>
-                    The influent water quality was inputted in Biowin as specified in Section 2.2. Additionally, the
-                    magnesium
-                    and calcium influent concentration was assumed to be 0.50 mmol/L and 0.30 mmol/L, respectively, as
-                    this is
-                    typical for treated sewage water. These values were verified with the supervisor and were also
-                    inputted in Biowin
-                    as part of the raw influent water quality.
-                </p> -->
 
                 <p>The activated sludge system was evaluated using BioWin 6.0. The simulated configuration comprises an
                     aerobic tank, secondary clarifier, return activated sludge (RAS) stream, and waste sludge stream, as
@@ -1330,21 +1305,124 @@
                         clarifier; these outputs provide the preliminary design basis for downstream sizing.</em>
                 </div>
 
+                <p>The original model predicts concentration reductions of 96.1% for COD, 99.3% for TSS, 15.3% for
+                    nitrogen and 47.8% for phosphorus. The predicted carbonaceous BOD concentration is 0.53 mg/L;
+                    comparison with the assumed influent BOD concentration of 3.8 mg/L yields an apparent 86.1%
+                    reduction, conditional on the analytical definitions being comparable. The model reports 6.07 mg/L
+                    ammonia-N and negligible nitrate and nitrite at the displayed precision. Additional nutrient removal
+                    was not specifically designed because the case did not define cooling water nitrogen or phosphorus
+                    targets.
 
-                <p>The aeration tank has a hydraulic retention time (HRT) of 3.00 hours, with a dissolved oxygen gas
-                    concentration
-                    of 2.00 mg/L. The air flow rate was therefore 0.72 m3 per hour at 20C and 1 atm, which was assumed
-                    as these
-                    parameters were Biowin defaults and they were not specified in the problem description. A total of
-                    5.13 W/m3 is
-                    needed for the aeration tank, 5.00 W/m3 for mechanical mixing and 0.13 W/m3 for air flow.</p>
+                </p>
+                <p>Calcium and magnesium inputs were assumed in the model. The saved model state indicates approximately
+                    20.0 mg/L calcium and 7.3 mg/L magnesium (approximately 0.50 and 0.30 mmol/L, respectively), while
+                    the documented input description lists these molar values in the reverse order. The discrepancy
+                    requires verification against the native model or input records. Neither set is a measured site
+                    concentration or evidence of final hardness compliance.
 
+                </p>
+                <strong>Aeration Tank</strong>
 
-                <p>The clarifier has a surface overflow rate of 172.61 m/day, and a solids loading rate of 30.37 kg/(m2
-                    day).
-                    It was assumed, as default in Biowin, that the underflow of the clarifier was 100.00 m3/day. Of this
-                    flow, 29.58
-                    m3/day flows to sludge. The sludge contains 0.68 kg/day of VSS and 35.86 kg/day of TSS.</p>
+                <p>The original aeration tank dimensions of 4.00 m × 5.00 m × 5.00 m, corresponding to 100 m³, are
+                    retained. The BioWin screenshot in Appendix A.1.1 reports an element hydraulic retention time (HRT)
+                    of 3.0 h, dissolved oxygen concentration of 2.00 mg/L, and air flow rate of 0.72 m³/h at the
+                    reported reference conditions of 20 °C and 1 atm. The reported power dissipation is 5.00 W/m³ for
+                    mechanical mixing and 0.13 W/m³ for air flow, as displayed in Figure 15; these displayed values are
+                    not used as verified equipment electrical power ratings. The nominal HRT based on the original total
+                    feed including RAS is approximately 3.04 h, consistent with the displayed HRT.
+
+                </p>
+                <p>The model reports a mixed liquor suspended solids concentration of 154 mg/L and volatile suspended
+                    solids of approximately 3 mg/L. These unusually low values warrant verification of influent
+                    characterization, biomass retention, solids wasting, and model parameters. The aeration rate and
+                    volume are retained as original simulation outputs and dimensions, not independently verified
+                    biological process design duties. Actual aeration equipment selection requires assessment of oxygen
+                    demand, transfer efficiency, sludge age, temperature, and operational variability.
+
+                </p>
+                <strong>Secondary Clarifier</strong>
+                <p>The original BioWin clarifier had a surface area of 4.00 m², diameter of 2.26 m, and assumed depth of
+                    5.00 m, giving an approximate volume of 20.00 m³. Figure 16 reports a secondary effluent flow of
+                    690.42 m³/day, surface overflow rate (SOR) of 172.61 m/day, and solids loading rate (SLR) of 30.37
+                    kg/m²/day. The original underflow is 100 m³/day, divided into 70.42 m³/day RAS and 29.58 m³/day
+                    waste sludge.
+
+                </p>
+
+                <p>An independent hydraulic and solids loading assessment was performed using selected nominal design
+                    criteria of 16 m/day SOR and 50 kg/m²/day SLR. These are preliminary engineering design assumptions,
+                    informed by design guidance and the original calculation basis, rather than applicable regulatory
+                    limits for Mozambique. The nominal plant design flow of 720 m³/day requires a hydraulic surface area
+                    of 45.00 m². The incoming solids mass inferred from the original BioWin SLR is 121.48 kg/day,
+                    requiring only 2.43 m² at the selected SLR. Hydraulic loading therefore governs the preliminary
+                    clarifier dimensions.
+
+                </p>
+
+                <div class="table-scroll">
+                    <table style="margin: 0 auto; border-collapse: collapse;">
+                        <caption style="text-align: center; caption-side: top; margin-bottom: 8px;">
+                            <em>Table 7. Revised conceptual sizing of secondary clarifier.</em>
+                        </caption>
+                        <thead>
+                            <tr>
+                                <th scope="col" style="text-align: left; padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                    Parameter</th>
+                                <th scope="col"
+                                    style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">Simulated
+                                    BioWin configuration</th>
+                                <th scope="col"
+                                    style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">Revised
+                                    conceptual sizing</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Surface area</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">4.00
+                                    m<sup>2</sup></td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">45.00
+                                    m<sup>2</sup></td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Diameter</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">2.26 m
+                                </td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">7.57 m
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Assumed depth</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">5.00 m
+                                </td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">5.00 m
+                                </td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Approximate cylindrical volume
+                                </td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">20.00
+                                    m<sup>3</sup></td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">225.00
+                                    m<sup>3</sup></td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">SOR</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">172.61
+                                    m/day</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">15.34
+                                    m/day (estimated)</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">SLR</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">30.37
+                                    kg/m<sup>2</sup>/day</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">2.70
+                                    kg/m<sup>2</sup>/day (estimated)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
 
                 <p>To design the sludge drying bed, it was assumed that the depth would be 25.00 cm with a drying period
                     of 15 days according to best practice as there needs to be sufficient time and shallowness for
