@@ -151,7 +151,7 @@
             <a href="#sec3-2">3.2 Possible Treatment Technologies</a><br>
         </div>
         <br />
-        <a href="#sec4">4. Detailed Design</a>
+        <a href="#sec4">4. Conceptual Process Design and Equipment Sizing</a>
         <div class="submenu">
             <a href="#sec4-1">4.1 Activated Sludge</a><br>
             <a href="#sec4-2">4.2 Rapid Sand Filter</a><br>
@@ -299,34 +299,27 @@
 
                 <h4 id="sec2-1">2.1 Background and Objective</h4>
                 <p>
-                    As part of the CIE5702 Conceptual Process Design course at Delft University of Technology (TU
-                    Delft), a
-                    wastewater treatment plant was designed for the Maputo Thermal Power Plant. The objective of the
-                    course is
-                    to help students &ldquo;think like an engineer,&rdquo; considering the needs of the customer while
-                    applying
-                    scientific principles to address their problems. For the Maputo case, treatment steps, process
-                    drawings, and
-                    cost calculations were outlined for the treatment of wastewater to use as cooling water for the
-                    thermal
-                    plant. Therefore, the main objective of this design project is to design wastewater treatment for
-                    the cooling
-                    water to use in the Maputo Thermal Power Plant.
+                    The objective of this study was to develop a conceptual treatment system for the reuse of municipal
+                    wastewater effluent as industrial cooling water at the Maputo Thermal Power Plant in Mozambique. The
+                    study
+                    considered the characteristics of the available wastewater, the cooling water quality requirements,
+                    and the
+                    practical constraints associated with the proposed installation.
                 </p>
                 <p>
-                    To achieve the main objective, the quality of the effluent of the wastewater treatment plant was
-                    considered
-                    to propose treatment options to improve the quality required for cooling water. These treatment
-                    options were
-                    evaluated to identify the best treatment design. The following criteria were considered for the
-                    design: (1)
-                    Capacity of the wastewater; (2) Redundancy and robustness; (3) Maintenance; (4) Costs, including
-                    investment
-                    and operating cost; and (5) Sustainability. Then, drawings were created including block schemes,
-                    hydraulic
-                    line schemes, main water flow, and top view.
+                    Treatment alternatives were assessed in terms of treatment capacity, redundancy and robustness,
+                    reliability,
+                    operational complexity, maintenance requirements, capital and operating costs, and sustainability.
+                    The
+                    preferred configuration was developed through biological process modeling, preliminary equipment
+                    sizing, water
+                    and dissolved solids balances, chemical dosing calculations, hydraulic assessments, and process
+                    drawings. The
+                    design prioritizes gravity-fed flow where practicable, while recognizing that backwashing, aeration,
+                    chemical
+                    dosing, and electrodialysis require mechanical or electrical equipment.
                 </p>
-
+                <!-- EDIT -->
                 <h4 id="sec2-2">2.2 Problem and Review of Available Data</h4>
                 <p>
                     The Maputo Thermal Power Plant is owned by Electricidade de Moçambique. Sumitomo Corporation and IHI
@@ -562,52 +555,78 @@
 
                 <h4 id="sec2-3">2.3 Approach</h4>
                 <p>
-                    To design the appropriate wastewater treatment for this case, the following approach was taken:
+                    The below staged conceptual design approach was followed in this project:
                 </p>
                 <ol>
-                    <li>Identify wastewater treatment needs</li>
-                    <li>Explore possible treatment technologies to address wastewater treatment needs</li>
-                    <li>Develop possible treatment scenarios and select the most optimal design</li>
-                    <li>Calculate sizing and treatment capacity while creating design drawings</li>
-                    <li>Perform cost estimation</li>
+                    <li>Identify the treatment needs by comparing the assumed wastewater characteristics with the
+                        cooling water objectives.</li>
+                    <li>Investigate candidate biological, chemical, physical, and desalination technologies through
+                        literature review.</li>
+                    <li>Develop alternative treatment configurations and select a preferred treatment train using
+                        qualitative technical, operational, economic, and sustainability criteria.</li>
+                    <li>Evaluate biological treatment performance in BioWin and undertake preliminary equipment sizing,
+                        chemical dosing, water balance, and hydraulic calculations.</li>
+                    <li>Develop process drawings and preliminary cost estimates, and identify verification requirements
+                        for subsequent design development.</li>
                 </ol>
-                <p>
-                    Throughout the whole design process, weekly meetings with the supervisor, Bas Heijman, were held to
-                    ensure
-                    the needs of the client are met.
-                </p>
 
                 <h2 id="sec3">3. Potential Treatment Technologies and Scenarios</h2>
                 <p>
-                    Based on the cooling water quality requirements of the Maputo Thermal Power Plant, potential
-                    treatment
-                    technologies were researched in literature and industry expert documents. A comparative analysis was
-                    done to
-                    identify the advantages and disadvantages of the treatment technologies. From these options,
-                    potential
-                    scenarios for the wastewater treatment were developed and assessed so that the optimal design could
-                    be
-                    selected.
+                    A literature review was conducted to identify potential treatment technologies capable of meeting
+                    cooling
+                    water quality standards, followed by a comparative analysis of their advantages and disadvantages.
+                    Based on
+                    these options, candidate wastewater treatment scenarios were developed and evaluated to select the
+                    optimal
+                    design.
                 </p>
 
                 <h4 id="sec3-1">3.1 Wastewater Treatment Needs</h4>
                 <p>
-                    Based on the data given, the wastewater treatment must address three areas of water quality issues:
-                    COD/BOD
-                    removal, TSS removal, and TDS/salinity removal. To ensure robustness and for a conservative
-                    calculation, the
-                    upper ranges of the influent data were considered in the design calculations. As shown in Figure 1,
-                    the COD
-                    and BOD levels of the wastewater effluents were around 70&ndash;246 mg O<sub>2</sub>/L and
-                    5&ndash;38 mg
-                    O<sub>2</sub>/L, respectively. Thus, the COD/BOD removal, called the basic treatment in this report,
-                    must
-                    significantly reduce the levels of organic matter to around 2.24 mg/L (see Figure 2). For the basic
-                    treatment, primary treatment was not included, as there were no indications of inorganic suspended
-                    solids
-                    in the influent (Jasim, 2020). The TSS and salinity needed to be reduced by a factor of 5 and 3.5,
-                    respectively.
+                    Based on the given case data, the proposed wastewater treatment system must address three principal
+                    water quality issues: residual organic matter, suspended solids, and dissolved salts.
+
+
+                    pH adjustment is also required to target the cooling water chemistry specified in the case.
+
                 </p>
+                <p>Biological treatment was considered for reducing residual COD and BOD in the municipal wastewater
+                    effluent. Under the selected design scenario, the influent COD and BOD concentrations are 24.6 mg/L
+                    and 3.8 mg/L, respectively. The case identifies an organic matter target of 2.24 mg/L; however, the
+                    analytical definition of this parameter is not supplied, and it cannot be assumed to be equivalent
+                    to either COD or BOD. Both indicators are therefore assessed independently without claiming
+                    compliance with the organic matter target.
+
+                </p>
+                <p>The assumed TSS concentration of 50 mg/L would need to be reduced to the case target of 10 mg/L,
+                    corresponding to an 80% concentration reduction. Secondary clarification and subsequent rapid sand
+                    filtration were selected to address suspended solids and protect downstream electrodialysis
+                    equipment. No separate primary treatment step was included in the original concept because the
+                    proposed feed is municipal wastewater effluent, rather than untreated sewage. This decision should
+                    be revisited if further characterization identifies substantial settleable solids or other
+                    pretreatment needs.
+
+                </p>
+                <p>The assumed TDS concentration of 875 mg/L requires a substantial reduction to meet the case water
+                    quality objectives. The selected product water target of 250 mg/L corresponds to a 71.4%
+                    concentration reduction. Dissolved salt removal is addressed using electrodialysis. Neither TDS nor
+                    conductivity alone establishes the concentrations of individual ions, hardness, alkalinity, or
+                    silica; these must be assessed separately in further design development.
+
+                </p>
+                <!-- To ensure robustness and for a conservative
+                calculation, the
+                upper ranges of the influent data were considered in the design calculations. As shown in Figure 1,
+                the COD
+                and BOD levels of the wastewater effluents were around 70&ndash;246 mg O<sub>2</sub>/L and
+                5&ndash;38 mg
+                O<sub>2</sub>/L, respectively. Thus, the COD/BOD removal, called the basic treatment in this report,
+                must
+                significantly reduce the levels of organic matter to around 2.24 mg/L (see Figure 2). For the basic
+                treatment, primary treatment was not included, as there were no indications of inorganic suspended
+                solids
+                in the influent (Jasim, 2020). The TSS and salinity needed to be reduced by a factor of 5 and 3.5,
+                respectively. -->
 
                 <h4 id="sec3-2">3.2 Possible Treatment Technologies</h4>
                 <p>
@@ -633,53 +652,55 @@
                     <em>Figure 3. Block scheme indicating possible scenarios. The highlighted scenario shows the design
                         that was chosen.</em>
                 </div>
+
                 <p>
-                    Of the basic treatment options, the activated sludge treatment was chosen over the Nereda system.
-                    According
-                    to Eckenfelder (1998) and Janssen et al. (2002), activated sludge systems address organic carbon
-                    removal,
-                    biological removal of phosphorus, and removal of different forms of nitrogen which are needed to
-                    meet
-                    Maputo&rsquo;s cooling water requirements. Also, the space occupied by activated sludge systems is
-                    considerably less than Nereda, which is quite appropriate for the design as a smaller size would
-                    mean less
-                    costs (Islam et al., 2013). Aerobic granular sludge (Nereda) was not chosen as it is a comparatively
-                    more
-                    complex and larger system which is not suitable for establishing a small-scale plant in Maputo.
+                    Conventional activated sludge treatment with an aerobic tank and secondary clarifier was selected
+                    for the
+                    biological treatment stage because of its established design methodology and ability to meet the
+                    cooling water quality standards (Eckenfelder, 1998; Janssen et al., 2002).
+                    While aerobic granular sludge (Nereda) remains a
+                    technically viable alternative, it introduces greater operational complexity for a small-scale plant
+                    in
+                    Maputo (Islam et al., 2013). No site-specific comparative sizing or cost analysis were conducted to
+                    rule it
+                    out on footprint or cost grounds. Dedicated anoxic or enhanced biological phosphorus removal stages
+                    were not included
+                    because no nitrogen or phosphorus limits were specified for the cooling water.
                 </p>
+
                 <p>
-                    Of the pH regulation treatments, lime dosing was selected as it requires less dosing than caustic
-                    soda;
-                    the lower chemical dosage means less interference to the system (Nurul Hanira et al., 2015). Also,
-                    caustic
-                    soda may be corrosive to pumps, making operations and maintenance more complex.
-                </p>
+    Calcium hydroxide was selected for pH adjustment because it raises both pH and alkalinity while requiring
+    a lower dose than caustic soda, limiting system interference (Nurul Hanira et al., 2015). Caustic soda can
+    also be corrosive to pumps, adding operations and maintenance complexity. Chemical dosing requirements are
+    estimated using carbonate equilibrium in Appendix A.2. Sodium hydroxide remains a viable alternative, and final
+    selection should weigh local chemical availability, dosing equipment, alkalinity needs, added ions,
+    precipitation potential, and downstream membrane compatibility.
+</p>
                 <p>
-                    For TSS removal, a rapid sand filter was chosen. The TSS removal efficiency of a rapid sand filter
-                    can be
-                    more than 80%, which is sufficient for this case (Emis Vito, 2020c). Moreover, the rapid sand filter
-                    requires much less operator knowledge than the other options and can more or less run on its own
-                    with
-                    periodic backwashing required. Ultrafiltration is harder to implement in the context of Maputo, and
-                    it is
-                    more expensive and complex. Moreover, the rapid sand filter will help to reduce clogging before the
-                    TDS
-                    and salinity removal treatment.
-                </p>
-                <p>
-                    To remove TDS and salinity, electrodialysis was chosen as the best technology as it has high removal
-                    efficiency for ionized components, including salts (Separations Processes, n.d.). Though ion
-                    exchange could
-                    be feasible, it might have removed too few ions to meet cooling water requirements; to reach the
-                    level of
-                    removal needed, a very large reactor would be needed which is undesirable for Maputo. A mixed bed
-                    ion
-                    exchange would have been needed, which is a much more complex system. Additionally, electrodialysis
-                    has
-                    low fouling and a longer membrane life. Reverse osmosis was not considered as it is a highly
-                    vulnerable
-                    system with high costs and a high potential for bio-fouling (Shams et al., 2010).
-                </p>
+    Rapid sand filtration, preceded by coagulation, was selected for suspended solids control and clogging
+    reduction ahead of electrodialysis (ED). Typical TSS removal efficiencies above 80% are sufficient to reach target effluent standards (Emis Vito, 2020c), 
+    and the process requires relatively little operator intervention
+    beyond periodic backwashing. Ultrafiltration remains a potential alternative, but it is more expensive
+    and complex, poses greater implementation challenges in Maputo, and requires further evaluation of membrane
+    operation and cleaning needs. Rapid sand filtration is not assumed to capture all particulates or guarantee
+    membrane protection; pretreatment effluent quality should be verified against the selected ED equipment
+    specifications.
+
+</p>
+
+<p>
+    Electrodialysis was selected to reduce total dissolved solids (TDS), salinity, and dissolved ion
+    concentrations in the relatively low-salinity design feed. It offers high removal efficiency for ionized
+    components, relatively low fouling tendency, and long membrane life (Separations Processes, n.d.). Ion
+    exchange, nanofiltration, and reverse osmosis remain alternatives, each with a different ion removal
+    profile, operating demands, and residual streams. For Maputo, conventional ion exchange may provide
+    insufficient ion removal or require an undesirably large reactor, while mixed-bed ion exchange adds
+    complexity. Reverse osmosis carries higher costs and greater vulnerability to biofouling (Shams et al.,
+    2010). Although the qualitative assessment favored electrodialysis, no comparative life-cycle cost analysis
+    or pilot study has confirmed its economic superiority. The two-stage configuration is therefore retained
+    as the preferred conceptual alternative, subject to verification.
+</p>
+             
 
                 <table style="margin: 0 auto; border-collapse: collapse;">
                     <caption style="text-align: center; caption-side: top; margin-bottom: 8px;">
@@ -843,8 +864,8 @@
                         </tr>
                     </tbody>
                 </table>
-
-                <h2 id="sec4">4. Detailed Design</h2>
+<!-- EDIT -->
+                <h2 id="sec4">4. Conceptual Process Design and Equipment Sizing</h2>
                 <p>
                     Based on the chosen scenario outlined in the aforementioned section, the detailed design (Figures
                     4&ndash;7)
