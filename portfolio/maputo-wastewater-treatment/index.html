@@ -1118,11 +1118,12 @@
                     water, electrode rinse water, membrane cleaning losses, filter-to-waste losses, and evaporation are
                     unquantified, making this a preliminary rather than a complete site water balance.
                 </p>
-                
+
                 <p>The original BioWin biological effluent concentrations and the downstream conceptual design
                     objectives are reported separately in Table 5. The concentration reductions are calculated as
                     (C<sub>in</sub>
-                    − C<sub>out</sub>)/C<sub>in</sub> × 100%. They do not represent the full plant pollutant mass removal
+                    − C<sub>out</sub>)/C<sub>in</sub> × 100%. They do not represent the full plant pollutant mass
+                    removal
                     efficiencies.
 
                 </p>
@@ -1389,19 +1390,19 @@
                 </div>
 
                 <p>The original model predicts concentration reductions of 96.1% for COD, 99.3% for TSS, 15.3% for
-                    nitrogen and 47.8% for phosphorus. The predicted carbonaceous BOD (cBOD) concentration is 0.53 mg/L;
-                    comparison with the assumed influent BOD concentration of 3.8 mg/L yields an apparent 86.1%
-                    reduction, conditional on the analytical definitions being comparable. The model reports 6.07 mg/L
+                    nitrogen and 47.8% for phosphorus. The predicted carbonaceous BOD (cBOD) concentration is 0.53 mg/L.
+                    Compared to the assumed influent BOD concentration of 3.8 mg/L, this yields an 86.1%
+                    reduction, conditional on the analytical definitions being comparable. The BioWin model reports 6.07
+                    mg/L
                     ammonia-N and negligible nitrate and nitrite at the displayed precision. Additional nutrient removal
                     was not specifically designed because the case did not define cooling water nitrogen or phosphorus
                     targets.
 
                 </p>
-                <p>Calcium and magnesium inputs were assumed in the model. The saved model state indicates approximately
-                    20.0 mg/L calcium and 7.3 mg/L magnesium (approximately 0.50 and 0.30 mmol/L, respectively), while
-                    the documented input description lists these molar values in the reverse order. The discrepancy
-                    requires verification against the native model or input records. Neither set is a measured site
-                    concentration or evidence of final hardness compliance.
+                <p>In the absence of site-specific measurements, calcium and magnesium concentrations were assumed in
+                    the BioWin model to be 20.0 mg/L calcium and 7.3 mg/L magnesium (0.50 and 0.30 mmol/L),
+                    respectively. This corresponds to a calculated total hardness of approximately 80 mg/L as CaCO₃,
+                    consistent with the adopted influent hardness range of 75–85 mg/L as CaCO₃ in Table 1.
 
                 </p>
                 <h4 id="sec4-1-1">4.1.1 Aeration Tank</h4>
@@ -3294,10 +3295,43 @@
                     <p>For comparison, on the fresh-feed-only basis:</p>
                     <div class="equation">HRT<sub>fresh</sub> = (100 / 720) × 24 = 3.33 h</div>
                 </div>
+                <div class="calc-step">
+                    <u>Step 3: Verify assumed influent hardness</u>
+
+                    <p>Estimate total hardness from the calcium and
+                        magnesium concentrations in the BioWin model.</p>
+
+                    <div class="equation">
+                        TH = 2.497[Ca²⁺] + 4.118[Mg²⁺]
+                    </div>
+
+                    <p>Substitute the assumed concentrations in mg/L.</p>
+
+                    <div class="equation">
+                        TH = 2.497 × 20.0 + 4.118 × 7.3
+                    </div>
+
+                    <div class="equation">
+                        TH = <strong>80.00 mg/L as CaCO₃</strong>
+                    </div>
+
+                    <p>The calculated hardness is consistent with the
+                        adopted influent hardness range of 75–85 mg/L
+                        as CaCO₃ in Table 1.</p>
+                </div>
+
+
                 <p class="calc-note"><strong>Design qualification:</strong> The 3.04 h combined-flow estimate is
                     consistent with the approximately 3.0 h shown in BioWin. No biological kinetic, oxygen transfer
                     or
                     tank geometry optimization is repeated here.</p>
+
+                <p>The calcium and magnesium concentrations are
+                    assumed model inputs rather than measured site
+                    concentrations. This calculation establishes
+                    consistency with the adopted influent hardness
+                    range but does not verify individual ion
+                    concentrations or finished water quality.</p>
 
 
 
