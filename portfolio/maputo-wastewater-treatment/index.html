@@ -4063,9 +4063,11 @@
                     <p>Assuming equal flow division, calculate the mean velocity at the collecting end of each lateral
                         and at the manifold outlet, where the combined filtrate flow is carried.</p>
                     <div class="equation">v<sub>lateral,filtration</sub> = 0.00809861/(20 × 0.001858252) = 0.21791 m/s ≈
-                        <strong>0.22 m/s</strong></div>
+                        <strong>0.22 m/s</strong>
+                    </div>
                     <div class="equation">v<sub>manifold,filtration</sub> = 0.00809861/0.07547676 = 0.10730 m/s ≈
-                        <strong>0.11 m/s</strong></div>
+                        <strong>0.11 m/s</strong>
+                    </div>
                     <p>For comparison, the corresponding calculated backwash velocities are 2.08 m/s and 1.02 m/s,
                         respectively. These are cross-sectional mean velocities at the stated locations, not uniform
                         velocities along the entire underdrain.</p>
@@ -4310,9 +4312,11 @@
                     <div class="equation">M<sub>feed</sub> = 656.67064 × 875/1,000 = 574.58681 kg/day ≈ <strong>574.59
                             kg/day</strong></div>
                     <div class="equation">M<sub>product</sub> = 525.33651 × 250/1,000 = 131.33413 kg/day ≈
-                        <strong>131.33 kg/day</strong></div>
+                        <strong>131.33 kg/day</strong>
+                    </div>
                     <div class="equation">M<sub>purge</sub> = 131.33413 × 3,375/1,000 ≈ 443.25269 kg/day ≈
-                        <strong>443.25 kg/day</strong></div>
+                        <strong>443.25 kg/day</strong>
+                    </div>
                     <p>Verify the external dissolved solids balance using unrounded values.</p>
                     <div class="equation">M<sub>feed</sub> ≈ M<sub>product</sub> + M<sub>purge</sub></div>
                     <div class="equation">574.58681 ≈ 131.33413 + 443.25269 kg/day</div>
@@ -4346,11 +4350,13 @@
                     <div class="equation">Q<sub>demand</sub> = 18 × 24 = 432.00 m³/day</div>
                     <div class="equation">Q<sub>surplus</sub> = 525.33651 − 432 = 93.33651 m³/day ≈ 3.89 m³/h</div>
                     <div class="equation">Capacity margin = (525.33651 − 432)/432 × 100 = 21.61% ≈
-                        <strong>21.6%</strong></div>
+                        <strong>21.6%</strong>
+                    </div>
                     <p>For completeness, calculate the ratio of product water to nominal municipal wastewater influent
                         (including the effect of the added lime slurry in the product balance).</p>
                     <div class="equation">Product-to-wastewater flow ratio = 525.33651/720 × 100 =
-                        <strong>72.96%</strong></div>
+                        <strong>72.96%</strong>
+                    </div>
                     <p>On a total external inflow basis, including lime slurry:</p>
                     <div class="equation">R<sub>external</sub> = 525.33651/720.81225 × 100 = <strong>72.88%</strong>
                     </div>
@@ -4547,6 +4553,29 @@
                     <div class="equation">I<sub>avg</sub> = 7.64320 × 21.88902/24 = 6.97 A per
                         stack<br>P<sub>DC,avg</sub> ≈ 0.837 kW</div>
                 </div>
+                <div class="calc-step">
+                    <u>Step 2: Calculate annual ED stack direct-current energy consumption</u>
+                    <p>Retain the illustrative voltage of 60 V per stack and calculate the average stack current from
+                        the nominal current and average product flow. Use unrounded values for the energy calculation.
+                    </p>
+                    <div class="equation">I<sub>avg</sub> = 7.64320 × 21.88902/24 = 6.97092 A per stack</div>
+                    <div class="equation">P<sub>DC,avg</sub> = 2 × 60 × 6.97092/1,000 ≈ 0.83651 kW</div>
+                    <p>Assume continuous operation over 365 days per year.</p>
+                    <div class="equation">t<sub>annual</sub> = 24 × 365 = 8,760 h/year</div>
+                    <div class="equation">E<sub>DC,annual</sub> = 0.83651 × 8,760 ≈ <strong>7,328 kWh/year</strong>
+                    </div>
+                </div>
+                <div class="calc-step">
+                    <u>Step 3: Determine illustrative ED stack specific energy consumption</u>
+                    <p>Express direct-current energy consumption relative to the finished product water volume.</p>
+                    <div class="equation">SEC<sub>DC</sub> = P<sub>DC,avg</sub>/Q<sub>product,avg</sub></div>
+                    <div class="equation">SEC<sub>DC</sub> = 0.83651/21.88902 = 0.038216 kWh/m³ ≈ <strong>0.038
+                            kWh/m³</strong></div>
+                    <p>This is ED stack DC energy per unit of product water only. Pump electricity is calculated
+                        separately in Appendix A.5; rectifier losses, electrode rinse, cleaning, instrumentation and
+                        other ancillary loads are excluded.</p>
+                </div>
+
                 <p class="calc-note"><strong>Design qualification:</strong> The voltage and power are illustrative
                     and
                     do not establish actual electrical duty or the total energy cost. The required voltage must be
