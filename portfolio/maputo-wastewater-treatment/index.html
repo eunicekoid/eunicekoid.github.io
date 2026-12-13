@@ -2441,7 +2441,7 @@
                     </table>
                 </div>
                 <div class="calc-step">
-                    <h5>Step 1 — Calculate waste dry solids loading</h5>
+                    <u>Step 1: Calculate waste dry solids loading</u>
                     <p>Convert TSS concentration to kg/m³.</p>
                     <div class="equation">X<sub>TSS</sub> = 1,212.54 / 1,000 = 1.21254 kg/m³</div>
                     <p>Multiply by the waste sludge flow.</p>
@@ -2450,12 +2450,12 @@
                     <div class="equation">M<sub>annual</sub> = 35.86693 × 365 = 13,091.43 kg/year</div>
                 </div>
                 <div class="calc-step">
-                    <h5>Step 2 — Calculate the solids-based area</h5>
+                    <u>Step 2: Calculate the solids-based area</u>
                     <p>Divide annual solids mass by allowable loading and apply the design margin once.</p>
                     <div class="equation">A<sub>solids</sub> = (35.86693 × 365 / 100) × 1.5 = 196.37 m²</div>
                 </div>
                 <div class="calc-step">
-                    <h5>Step 3 — Calculate the hydraulic-based area</h5>
+                    <u>Step 3: Calculate the hydraulic-based area</u>
                     <p>Determine the sludge volume generated in one 15-day batch cycle.</p>
                     <div class="equation">V<sub>cycle</sub> = 29.58 × 15 = 443.70 m³</div>
                     <p>Divide by the maximum sludge application depth.</p>
@@ -2466,7 +2466,7 @@
                     <div class="equation">A = max(196.37, 2,662.20) = <strong>2,662.20 m²</strong></div>
                 </div>
                 <div class="calc-step">
-                    <h5>Step 4 — Determine the application volume and equivalent footprint</h5>
+                    <u>Step 4: Determine the application volume and equivalent footprint</u>
                     <p>The adopted sludge application depth is 25.00 cm.</p>
                     <div class="equation">H<sub>application</sub> = 0.25 m = <strong>25.00 cm</strong></div>
                     <p>Calculate total sludge application volume across the beds.</p>
@@ -2481,57 +2481,81 @@
                     number of beds, drainage layers, cake handling, local rainfall and drying rates remain to be
                     established. Sludge application depth is not filter-media depth. The solids-loading approach retains
                     the original Al-Malack et al. (2002) design basis; see also Eawag &amp; Spuhler (2019).</p>
-                <h3 id="a-2-lime-dosing-calculations">A.2 Lime Dosing Calculations</h3>
+
+                <h4 id="app-a2">A.2 Lime Dosage Calculations</h4>
+                <!-- <p>
+                    <strong>Equations (6)&ndash;(12):</strong><br>
+                    Ca(OH)<sub>2</sub> + H<sub>2</sub>O &rarr; Ca<sup>2+</sup> + 2OH<sup>&minus;</sup><br>
+                    pH + pOH = 14; &nbsp; pOH = &minus;log[OH<sup>&minus;</sup>]<br>
+                    6 mg/L CaCO<sub>3</sub> = 0.081 mmol/L CaCO<sub>3</sub> = 0.16 mmol/L OH<sup>&minus;</sup>
+                    produced<br>
+                    pOH = &minus;log(1.62 &times; 10<sup>&minus;4</sup> mol/L) = 3.79 &rarr; pH of lime dosage =
+                    10.21<br>
+                    CaCO<sub>3</sub> added = 12 m<sup>3</sup>/hr &times; 6 mg/L = 72 g/hr<br>
+                    Blended pH (with Q<sub>basic</sub> = 28.77 m<sup>3</sup>/hr) = (29.4% &times; 10.21) + (70.6%
+                    &times; 6.7) = 7.73
+                </p> -->
+
                 <p>The theoretical calcium hydroxide requirement is estimated from carbonate equilibrium using the
-                    original modeled secondary effluent pH, rather than averaging pH values. The inorganic carbon
-                    concentration is the value previously recovered from the saved Activated Sludge.bwc state; it has
-                    not been independently confirmed through the BioWin interface.</p>
+                    original modeled secondary effluent pH, rather than averaging pH values. </p>
                 <div class="table-scroll">
-                    <table>
+                    <table style="margin: 0 auto; border-collapse: collapse;">
                         <thead>
                             <tr>
-                                <th scope="col">Input</th>
-                                <th scope="col">Value</th>
+                                <th scope="col" style="text-align: left; padding: 6px 14px; border: 1px solid #e5e7eb;">
+                                    Input</th>
+                                <th scope="col"
+                                    style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">Value</th>
                             </tr>
                         </thead>
                         <tbody>
                             <tr>
-                                <td>Secondary effluent flow</td>
-                                <td>690.42 m³/day</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Secondary effluent flow</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">690.42
+                                    m<sup>3</sup>/day</td>
                             </tr>
                             <tr>
-                                <td>Initial pH</td>
-                                <td>6.70</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Initial pH</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">6.70</td>
                             </tr>
                             <tr>
-                                <td>Target pH</td>
-                                <td>7.73</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Target pH</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">7.73</td>
                             </tr>
                             <tr>
-                                <td>Total inorganic carbon, C<sub>T</sub></td>
-                                <td>1.16920591 mmol/L</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Total inorganic carbon,
+                                    C<sub>T</sub> (BioWin model)</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">1.16920591
+                                    mmol/L</td>
                             </tr>
                             <tr>
-                                <td>Assumed temperature</td>
-                                <td>25 °C</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Assumed temperature</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">25 &deg;C
+                                </td>
                             </tr>
                             <tr>
-                                <td>pK<sub>1</sub>, pK<sub>2</sub>, pK<sub>w</sub></td>
-                                <td>6.35, 10.33, 14</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">pK<sub>1</sub>,
+                                    pK<sub>2</sub>, pK<sub>w</sub></td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">6.35,
+                                    10.33, 14</td>
                             </tr>
                             <tr>
-                                <td>Molecular weight, Ca(OH)<sub>2</sub></td>
-                                <td>74.093 g/mol</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Molecular weight,
+                                    Ca(OH)<sub>2</sub></td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">74.093
+                                    g/mol</td>
                             </tr>
                             <tr>
-                                <td>Selected lime slurry concentration</td>
-                                <td>10.00 g/L (1% w/v)</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Selected lime slurry
+                                    concentration</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">10.00 g/L
+                                    (1% w/v)</td>
                             </tr>
                         </tbody>
                     </table>
                 </div>
                 <div class="calc-step">
-                    <h5>Step 1 — Convert carbon concentration and equilibrium constants</h5>
+                    <u>Step 1: Convert carbon concentration and equilibrium constants</u>
                     <p>Convert mmol/L to mol/L.</p>
                     <div class="equation">C<sub>T</sub> = 1.16920591 / 1,000 = 0.00116920591 mol/L</div>
                     <p>Convert pK values to equilibrium constants at the assumed temperature.</p>
@@ -2540,7 +2564,7 @@
                         10<sup>−11</sup><br>K<sub>w</sub> = 10<sup>−14</sup></div>
                 </div>
                 <div class="calc-step">
-                    <h5>Step 2 — Calculate hydrogen and hydroxide ion concentrations</h5>
+                    <u>Step 2: Calculate hydrogen and hydroxide ion concentrations</u>
                     <p>At initial pH = 6.70:</p>
                     <div class="equation">[H<sup>+</sup>]<sub>i</sub> = 10<sup>−6.70</sup> = 1.99526 × 10<sup>−7</sup>
                         mol/L<br>[OH<sup>−</sup>]<sub>i</sub> = 10<sup>−14</sup> / (1.99526 × 10<sup>−7</sup>) = 5.01187
@@ -2551,7 +2575,7 @@
                         × 10<sup>−7</sup> mol/L</div>
                 </div>
                 <div class="calc-step">
-                    <h5>Step 3 — Calculate the carbonate alkalinity factor</h5>
+                    <u>Step 3: Calculate the carbonate alkalinity factor</u>
                     <p>For carbonate-dominated buffering, the average carbonate alkalinity contribution per mole of
                         inorganic carbon is (U.S. Geological Survey, n.d.):</p>
                     <div class="equation">α = (K<sub>1</sub>[H<sup>+</sup>] + 2K<sub>1</sub>K<sub>2</sub>) /
@@ -2568,7 +2592,7 @@
                         (4.46684×10<sup>−7</sup>)(4.67735×10<sup>−11</sup>)] = 0.962483</div>
                 </div>
                 <div class="calc-step">
-                    <h5>Step 4 — Determine initial and target carbonate-based alkalinity</h5>
+                    <u>Step 4: Determine initial and target carbonate-based alkalinity</u>
                     <p>Alkalinity in equivalents per liter is estimated as:</p>
                     <div class="equation">Alk = C<sub>T</sub>α + [OH<sup>−</sup>] − [H<sup>+</sup>]</div>
                     <p>Initial alkalinity:</p>
@@ -2584,7 +2608,7 @@
                     <div class="equation">ΔAlk = 0.001125859 − 0.000808296 = 0.000317563 eq/L</div>
                 </div>
                 <div class="calc-step">
-                    <h5>Step 5 — Calculate calcium hydroxide dose</h5>
+                    <u>Step 5: Calculate calcium hydroxide dose</u>
                     <p>One mole of calcium hydroxide supplies two equivalents of hydroxide.</p>
                     <div class="equation">Ca(OH)<sub>2</sub>(s) ⇌ Ca<sup>2+</sup> + 2OH<sup>−</sup><br>EW = 74.093/2 =
                         37.0465 g/eq</div>
@@ -2594,7 +2618,7 @@
                     </div>
                 </div>
                 <div class="calc-step">
-                    <h5>Step 6 — Calculate hourly lime consumption</h5>
+                    <u>Step 6: Calculate hourly lime consumption</u>
                     <p>Convert the secondary effluent flow to an hourly flow and then to liters.</p>
                     <div class="equation">Q = 690.42 / 24 = 28.7675 m³/h = 28,767.5 L/h</div>
                     <p>Multiply by the dose.</p>
@@ -2606,7 +2630,7 @@
                         0.3384386 × 8,760 = 2,964.72 kg/year</div>
                 </div>
                 <div class="calc-step">
-                    <h5>Step 7 — Calculate lime slurry dosing flow</h5>
+                    <u>Step 7: Calculate lime slurry dosing flow</u>
                     <p>Select a preliminary 1% weight/volume slurry concentration. This is a design assumption, not a
                         calculated solubility.</p>
                     <div class="equation">C<sub>slurry</sub> = 1 g/100 mL = <strong>10.00 g/L</strong></div>
@@ -2621,8 +2645,8 @@
                     no CO₂ exchange. Coagulation may consume alkalinity. The estimated 56.29 mg/L alkalinity does not
                     meet the case target of 142 mg/L, and final pH after ED is not established. Verify by titration and
                     account for purity and slurry handling before selecting the dosing system.</p>
-                <h3 id="a-3-rapid-sand-filter-calculations">A.3 Rapid Sand Filter Calculations</h3>
-                <h4 id="a-3-1-filter-bed-and-daily-water-balance">A.3.1 Filter bed sizing</h4>
+                <h4 id="app-a3">A.3 Rapid Sand Filter Calculations</h4>
+                <strong>Filter bed sizing</strong>
                 <div class="table-scroll">
                     <table>
                         <thead>
@@ -3531,40 +3555,7 @@
 
                 </p>
 
-                <h4 id="app-a2">A.2 Lime Dosage Calculations</h4>
-                <p>
-                    <strong>Equations (6)&ndash;(12):</strong><br>
-                    Ca(OH)<sub>2</sub> + H<sub>2</sub>O &rarr; Ca<sup>2+</sup> + 2OH<sup>&minus;</sup><br>
-                    pH + pOH = 14; &nbsp; pOH = &minus;log[OH<sup>&minus;</sup>]<br>
-                    6 mg/L CaCO<sub>3</sub> = 0.081 mmol/L CaCO<sub>3</sub> = 0.16 mmol/L OH<sup>&minus;</sup>
-                    produced<br>
-                    pOH = &minus;log(1.62 &times; 10<sup>&minus;4</sup> mol/L) = 3.79 &rarr; pH of lime dosage =
-                    10.21<br>
-                    CaCO<sub>3</sub> added = 12 m<sup>3</sup>/hr &times; 6 mg/L = 72 g/hr<br>
-                    Blended pH (with Q<sub>basic</sub> = 28.77 m<sup>3</sup>/hr) = (29.4% &times; 10.21) + (70.6%
-                    &times; 6.7) = 7.73
-                </p>
 
-                <h4 id="app-a3">A.3 Rapid Sand Filter Calculations</h4>
-                <p>
-                    <strong>Filter Bed Equations :</strong><br>
-
-                </p>
-                <p>
-                    <strong>Underdrainage System Equations </strong><br>
-
-                </p>
-                <p>
-                    <strong>Washwater Gutter Equations</strong><br>
-
-                </p>
-                <p>
-                    <strong>Clear Water Storage Tank Equations</strong><br>
-
-                </p>
-                <p>
-                    <strong>Air Compressor Unit Equation <br>
-                </p>
 
                 <h4 id="app-a4">A.4 Electrodialysis</h4>
                 <p>
