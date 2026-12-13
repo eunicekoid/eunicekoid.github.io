@@ -1155,7 +1155,7 @@
                         </tbody>
                     </table>
                 </div>
-            </br></br>
+                </br></br>
                 <p>Although the original simulation predicts a low secondary effluent TSS concentration, and the
                     selected TDS and conductivity targets are lower than the corresponding case values, full compliance
                     with the cooling water requirements cannot be established. Individual ion concentrations, hardness,
@@ -1423,22 +1423,41 @@
                         </tbody>
                     </table>
                 </div>
+                </br> </br>
+                <p>The revised loading rates are calculated using the original modeled flows and incoming solids mass,
+                    held constant for the independent assessment. The enlarged clarifier has not been rerun in BioWin.
+                    The original effluent concentrations and sludge production remain the downstream design basis, but
+                    equivalent performance cannot be assumed to have been demonstrated. Peak flows, settleability,
+                    sludge blanket behavior, solids flux, weir loading, hopper geometry and operational reliability must
+                    be evaluated in detailed design (Washington State Department of Ecology, 2008).
 
-                <p>To design the sludge drying bed, it was assumed that the depth would be 25.00 cm with a drying period
-                    of 15 days according to best practice as there needs to be sufficient time and shallowness for
-                    drying (Bhagwat,
-                    Rohit, n.d.). The size design of the drying bed is based on the dry solids loading per square meter.
-                    The sludge
-                    loading rate was assumed to be 100.00 kg dry solids/m2/year for uncovered beds, as suggested by
-                    Al-Malack
-                    et al. (2002). Additionally, a factor of 1.5 was included in the sizing for added redundancy, and
-                    the length-to-width
-                    ratio was assumed to be 1.5. With this, the dimensions of the sludge drying bed is 2.36 m x 1.58 m x
-                    25.00 cm,
-                    with a total volume of 0.93 m3. This yields a surface loading rate of 7.95 m/day. Figure 9 shows the
-                    illustrative
-                    cross section of the activated sludge units.</p>
-
+                </p>
+                <strong>Sludge Drying Beds</strong>
+                <p>
+                    The original clarifier underflow TSS concentration is 1,212.54 mg/L. Assuming the waste and return
+                    streams have equal concentrations at the split, the waste sludge flow of 29.58 m³/day corresponds to
+                    35.87 kg/day of suspended dry solids. Total suspended solids, rather than volatile suspended solids,
+                    are used for drying bed sizing.
+                </p>
+                <p>
+                    The original design assumptions of a 0.25 m sludge application depth, 15-day drying cycle, 100 kg
+                    dry solids/m²/year loading rate, length-to-width ratio of 1.5, and design margin factor of 1.5 are
+                    retained. Both solids loading and hydraulic application volume were evaluated (Al-Malack et al.,
+                    2002; Bhagwat, n.d.; Eawag & Spuhler, 2019). The required solids-based area is 196.37 m²; the
+                    conservative batch hydraulic calculation yields 2,662.20 m² and governs the conceptual sizing. The
+                    corresponding equivalent footprint is 63.19 m × 42.13 m, with a total sludge application volume of
+                    665.55 m³.
+                </p>
+                <p>
+                    The application depth is not the total bed structure depth or sand media thickness. The required
+                    area would be divided among multiple beds to permit loading, drainage, drying and sludge removal.
+                    The large footprint reflects the dilute waste sludge (approximately 0.12% TSS by mass assuming
+                    water-like density) and the conservative assumption that beds are not reloaded during the 15-day
+                    cycle. Actual drainage, evaporation, rainfall and loading schedules require local evaluation. Sludge
+                    thickening could reduce the hydraulic area substantially; for example, thickening to 2% solids with
+                    complete solids capture would yield an illustrative governing area of about 196 m². Thickening is
+                    not incorporated into the selected baseline design or its water balance.
+                </p>
 
                 <img class="img-fluid z-dept-1" src="images/activated-sludge.png" alt="activated-sludge.png" />
                 <div class="caption">
@@ -1448,146 +1467,122 @@
                 </div>
 
                 <h4 id="sec4-2">4.2 Rapid Sand Filter</h4>
-                <p>
-                    The effluent of the Biowin simulation was considered as the input water quality into the rapid sand
-                    filter. The
-                    rapid sand filter is needed before electrodialysis to prevent clogging within electrodialysis; the
-                    rapid sand filter is
-                    relatively low maintenance and effective which makes it preferable to cartridge filters as
-                    pretreatment before the
-                    electrodialysis. It is also a more reliable way to ensure all solids are removed before
-                    electrodialysis.
 
+                <strong>Pretreatment and chemical dosing</strong>
+                <p>
+                    The original BioWin secondary effluent is retained as the design feed to coagulation and rapid sand
+                    filtration. The filter is intended to remove residual suspended solids and flocs before ED. The
+                    original coagulant dosage of 1 mg/L as Fe is retained as a preliminary assumption, equivalent to
+                    about 2.90 mg/L of pure anhydrous ferric chloride if FeCl₃ is selected. The coagulant formulation,
+                    dosing sequence, mixing conditions, pH effects and optimum dosage require jar testing. No additional
+                    TSS reduction is quantified for the filter, since its performance has not been modeled or
+                    experimentally established (International Water Association, 2021).
                 </p>
                 <p>
-                    Before the rapid sand filter, a coagulant of 1 mg/L of Fe is recommended to ensure solids develop
-                    adequate flocs.
-                    This will help to increase the effectiveness of the rapid sand filter. It is recommended that this
-                    dosage is tested
-                    with a pilot and then adjusted if needed. The 1 mg/L Fe recommendation is based on best practice to
-                    start. In
-                    addition, lime dosage is recommended to increase the pH to what is required for cooling water. It
-                    was determined
-                    that a lime dosage of 6 mg/L concentration at 12 m3/hr. is needed to increase the pH from 6.70 to
-                    7.73.
+                    Calcium hydroxide dosing is proposed to increase the secondary effluent pH from 6.70 to a target of
+                    7.73 prior to filtration. A simplified carbonate equilibrium calculation uses the inorganic carbon
+                    concentration of 1.16921 mmol/L previously identified in the saved BioWin effluent state, with an
+                    assumed temperature of 25 °C. The theoretical pure calcium hydroxide dose is 11.76 mg/L,
+                    corresponding to 0.338 kg/h (approximately 2,965 kg/year) at the original secondary effluent flow. A
+                    10 g/L lime slurry is assumed for preliminary feed sizing, yielding 33.84 L/h (0.03384 m³/h). The
+                    slurry contributes approximately 0.81 m³/day to the filtration water balance.
                 </p>
                 <p>
+                    The calculation estimates carbonate-based alkalinity of 40.41 mg/L as CaCO₃ before dosing and 56.29
+                    mg/L after dosing. The case alkalinity target is 142 mg/L as CaCO₃ and has not been demonstrated.
+                    The simplified model neglects other acid-base species, coagulant acidity, CO₂ exchange,
+                    precipitation and dilution effects. Laboratory titration is required to establish the actual
+                    chemical requirement and to assess the effects of added calcium, hardness and alkalinity on
+                    filtration and ED. Final product water pH is not verified.
+                </p>
 
-                    It was assumed that 2.00% of the inflow rate into the rapid sand filter is the flow rate of the
-                    backwash (NPTEL,
-                    2013). Backwash was assumed to occur for 30 minutes per day at a velocity of 30 m/hr. (NPTEL, 2013).
-                    This was
-                    also confirmed with the supervisor. Additional assumptions for the design came from standard design
-                    practice
-                    (NPTEL, 2013; Angadi, Srinivas, 2000), as shown below:
+                <strong>Filter bed and backwashing</strong>
+                <p>
+                    The filter bed is sized for a nominal design flow of 720 m³/day at a filtration rate of 5 m/h, with
+                    40 minutes/day reserved as an independent conservative equipment sizing allowance for downtime. A
+                    design margin of 1.5 is applied once to the required surface area, not to each linear dimension. The
+                    resulting bed area is 9.26 m², with a length-to-width ratio of 1.3, length of 3.47 m, width of 2.67
+                    m, and sand media depth of 0.60 m. The calculated sand media volume is 5.55 m³. The full structural
+                    depth must additionally accommodate support media, underdrains, water depth, bed expansion,
+                    washwater collection and freeboard (NPTEL, 2013; Angadi, n.d.).
+                </p>
+                <p>
+                    An average backwash water allowance of 5% of gross filtered water is adopted for conceptual design.
+                    At a gross flow of 691.23 m³/day, this yields 34.56 m³/day of spent washwater. The original backwash
+                    application rate of 30 m/h is retained, corresponding to an instantaneous flow of 277.71 m³/h. With
+                    one wash per day, the calculated water wash duration is 7.47 minutes. A separate 10-minute air scour
+                    is assumed sequentially, giving 23.71 h/day available for filtration. The average gross flow during
+                    filtration is 29.15 m³/h, corresponding to approximately 3.15 m/h across the selected bed area
+                    (Evaluation of Municipal Sewage Treatment Alternatives, 1974; NPTEL, 2013).
+                </p>
+                <p>
+                    The resulting net filtered water flow is 656.67 m³/day (27.36 m³/h averaged over 24 h). The 5%
+                    allowance and daily wash cycle are preliminary operating assumptions, not experimentally established
+                    requirements. Actual backwash frequency, duration, air application rate and bed expansion should be
+                    determined using the selected media, head loss, filtrate turbidity and solids accumulation. The
+                    design assumes spent washwater is discharged for appropriate management rather than recycled.
+                    Filter-to-waste and other auxiliary losses have not been quantified.
+                </p>
 
+                <strong>Underdrain and washwater collection</strong>
+                <p>
+                    The underdrain is provisionally configured as a central manifold with opposing laterals. The
+                    original 0.20% total orifice area ratio, 13 mm hole diameter and 0.35 m lateral spacing are
+                    retained. The revised filter area requires 140 holes distributed among 20 laterals, with seven holes
+                    per lateral. The individual lateral length is approximately 1.18 m and the nominal hole spacing is
+                    0.168 m. Applying the original area ratios gives a preliminary lateral internal diameter of 48.6 mm
+                    and a selected manifold internal diameter of 310 mm (NPTEL, 2013).
+                </p>
+                <p>
+                    Calculated mean entrance velocities during filtration are 0.22 m/s in the laterals and 0.11 m/s in
+                    the manifold; during water backwashing they increase to 2.08 and 1.02 m/s, respectively. These
+                    estimates assume equal flow distribution. Detailed underdrain head losses, orifice discharge,
+                    distribution uniformity and the acceptability of lateral velocities must be assessed before
+                    equipment selection. The geometry is an illustrative calculation, not a manufacturer specification.
+                </p>
+                <p>
+                    The washwater collection trough is sized using the total filter backwash flow, rather than the
+                    gutter surface area. A preliminary 0.30 m width, 2.67 m length, rectangular free-discharge outlet
+                    and 0.05 m freeboard give an estimated outlet head of 0.283 m and total depth of 0.333 m. The
+                    calculated geometric gutter volume is approximately 0.266 m³. The outlet equation does not
+                    constitute a complete open-channel design; gutter slope, longitudinal depth, collection distribution
+                    and media expansion clearance require verification (NPTEL, 2013; Angadi, n.d.).
+                </p>
 
-                <ul>
-                    <li>Rate of filtration = 5,000 L/hr/m2, which equals 5.00 m/hr.</li>
-                    <li>Depth of sand = 60.00 cm</li>
-                    <li>Length-to-width ratio of the bed = 1.3</li>
-                    <li>Percent area of holes (in underdrainage) to the bed = 0.20%</li>
-                    <li>Diameter of holes in underdrainage = 1.30 cm</li>
-                    <li>Center-to-center distance between laterals = 35.00 cm</li>
-                    <li>Redundancy factor = 1.5</li>
-                </ul>
+                <strong>Storage and air scour</strong>
+                <p>
+                    The clear water storage tank provides water for one routine backwash and continuous ED feed during
+                    the assumed 17.47-minute filter outage. The calculated minimum usable storage volume is 42.53 m³,
+                    equivalent to a footprint of 4.12 m × 2.06 m at 5.00 m usable depth. This excludes dead storage,
+                    structural freeboard, emergency reserve and longer maintenance washes. A minimum upstream
+                    equalization volume of 8.38 m³ is also required to accommodate uninterrupted secondary effluent
+                    production during routine filter downtime. A single filter does not provide operational redundancy,
+                    and a longer outage would require additional storage, a parallel treatment unit, or reduced
+                    production (NPTEL, 2013).
+                </p>
+                <p>
+                    Preliminary internal pipe diameters of 140 mm for the clear water tank inlet and 260 mm for the
+                    backwash supply were calculated using selected design velocities of 0.60 and 1.50 m/s, respectively.
+                    Pump head and commercial pipe size selection remain subject to detailed hydraulic checks.
+                </p>
+                <p>
+                    The original air scour application rate of 1,000 L/min/m² is retained provisionally. Over the
+                    selected bed area, the required air delivery rate is 9,257 L/min (555 m³/h), with 92.57 m³ of air
+                    per 10-minute cycle at the unspecified reference conditions of the assumed application rate. A
+                    blower should be selected based on flow and operating pressure, not receiver volume. The required
+                    pressure depends on submergence, pipe losses and underdrain resistance; the application rate and
+                    reference conditions must be verified against the media and equipment supplier's requirements.
+                </p>
 
-                </p>
                 <p>
-                    The bed area was determined by the inflow of water and the rate of filtration; this totaled 5.74 m2.
-                    Using the
-                    assumed length-to-width ratio, the length of the bed was determined to be 2.74 m and the width 2.10
-                    m. Therefore,
-                    the total volume of the bed is 5.18 m3. The discharge from the bed with these sizing dimensions
-                    totaled 690.42
-                    m3/day or 28.77 m3/hr.
-                </p>
-                <p>
-                    To design the underdrainage system, the total area of holes was determined based on the assumed
-                    percent-
-                    age are of holes to bed; the total area of holes was determined to be 0.012 m2. Based on the assumed
-                    diameter of
-                    the holes, the total number of holes needed is 87. The manifold area was assumed to be four times
-                    the area of
-                    holes which is 0.046 m2 (NPTEL, 2013). Thus, the manifold diameter was determined to be 25.00 cm.
-                    The number
-                    of laterals were then calculated based on the center-to-center distance assumed, which yielded a
-                    required number
-                    of eight laterals. This means that the total number of holes per lateral is between 10 to 11. The
-                    surface area of
-                    the holes was determined based on the assumed diameter of the holes and total number of holes per
-                    lateral; this
-                    totaled 14.60 cm2 of holes per lateral with a spacing of 24.86 cm between holes. The cross sectional
-                    area of the
-                    laterals is twice the total hole area per lateral, totaling 29.20 cm2 (NPTEL, 2013). With this cross
-                    sectional area, the
-                    diameter of the lateral could be calculated at 6.10 cm. To check the design, the criteria that the
-                    length of the lateral
-                    must be less than 60 times the diameter of the lateral (NPTEL, 2013). The total length of the
-                    lateral is 1.85 m which
-                    is less than 60 times the lateral diameter, so the design is adequate.
-                </p>
-                <p>
-                    Using the discharge from the bed and the sizing dimensions, the velocity through the lateral was
-                    determined to be
-                    0.34 m/s. The velocity of water through the manifold is 0.27 m/s; this is less than the design
-                    criteria of 1.80 m/s
-                    which means the design is sufficient (NPTEL, 2013).
-                </p>
-                <p>
-                    To design the washwater gutter which collects the backwash water, the following were assumed:
-                <ul>
-                    <li>Width of gutter = 30.00 cm</li>
-                    <li>Length-to-width ratio = 1.3</li>
-                    <li>Freeboard height = 5.00 cm (NPTEL, 2013)</li>
-                </ul>
-                </p>
-                <p>
-                    With these dimensions and the assumed backwash velocity of 30.00 m/hr., the discharge during
-                    backwash was
-                    determined to be 3.51 m3/hr. The height of the gutter was determined by standard design practice
-                    based on the
-                    discharge and size; this totaled 1.53 cm (NPTEL, 2013; Angadi, Srinivas, 2000). The freeboard height
-                    and height of
-                    the gutter were summed to yield the total height of 6.53 cm. Therefore, the total volume of the
-                    gutter is 7.65 L.
-                </p>
-                <p>
-                    The clear water storage tank design must hold clear water needed for backwashing. The following
-                    dimen-
-                    sions were first assumed (NPTEL, 2013):
-                <ul>
-                    <li>Depth of storage tank = 5.00 m</li>
-                    <li>Length-to-width ratio = 2</li>
-                    <li>Diameter of the inlet pipe = 50.00 cm</li>
-                    <li>Velocity through the pipe = 0.60 m/s</li>
-                    <li>Diameter of washwater pipe to tank = 67.50 cm</li>
-                </ul>
-                </p>
-                <p>
-
-                    The volume of the clear water tank was then determined to be 86.30 m3, based on the dimensions of
-                    the bed and the
-                    backwash velocity. The surface area is thus 17.26 m2, yielding a length and width of 5.88 m and 2.94
-                    m, respectively.
-                </p>
-                <p>
-                    Assuming an air compressor unit flow of 1000 L of air per minute per square meter, there needs to be
-                    57.54 mL
-                    of air per day. This assumes that air is needed for about 10 min per day after backwashing for 30
-                    min. It is
-                    recommended that a 10L unit air compressor is installed. Again, this would need to be tested with a
-                    pilot to see if
-                    a smaller unit would be sufficient.
-
-                </p>
-                <p>
-                    The final sizing of the rapid sand filter includes a redundancy of 1.5 for a total of 4.10 m x 3.16
-                    m x 1.28
-                    m, where the depth includes the depth of the filter bed and the manifold diameter.
-                    <img class="img-fluid z-dept-1" src="images/fig10.png" alt="fig10.png" />
+                    The final sizing of the rapid sand filter is a 3.47 × 2.67 m bed, with 0.60 m sand depth, 20
+                    laterals, 140
+                    holes, 310 mm manifold ID, 49 mm lateral ID, washwater trough and 42.53 m³ clear water storage.
+                    It includes a 555 m³/h air scour blower duty, not a receiver volume. Overall structural depth is
+                    undetermined.
+                    <img class="img-fluid z-dept-1" src="images/rsf.png" alt="rsf.png" />
                 <div class="caption">
-                    <em>Figure 10. Illustrative cross section of the rapid sand filter unit. Note that this is not drawn
+                    <em>Figure 5. Illustrative cross section of the rapid sand filter unit. Note that this is not drawn
                         to scale and is purely for illustrative purposes.</em>
                 </div>
 
