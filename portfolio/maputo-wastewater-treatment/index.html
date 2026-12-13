@@ -218,7 +218,7 @@
                 <a href="#app-a4-3">A.4.3 Active Membrane Dimensions and Channel Thickness</a><br>
                 <a href="#app-a4-4">A.4.4 Illustrative Electrical Duty</a><br>
             </div>
-            <a href="#app-a5">A.5 Hydraulic Line Profile</a><br>
+            <a href="#app-a5">A.5 Hydraulic and Pump Sizing</a><br>
             <div class="submenu">
                 <a href="#app-a5-1">A.5.1 ED Feed Pump</a><br>
                 <a href="#app-a5-2">A.5.2 Backwash Pump</a><br>
@@ -4225,13 +4225,24 @@
                     included.</p>
 
 
-                <h4 id="app-a5">A.5 Hydraulic Calculations</h4>
-                <p>
-                    <!-- <img class="img-fluid z-dept-1" src="images/fig18.png" alt="fig18.png" />
-                <div class="caption">
-                    <em>Figure 18. Pump head calculator used from BBA Pumps (n.d.).</em>
-                </div> -->
+                <h4 id="app-a5">A.5 Hydraulic and Pump Sizing</h4>
+                <p>The following calculations assess the principal pumping duties associated with ED fresh-feed
+                    transfer, rapid sand filter backwashing, and ED concentrate circulation. The water density and
+                    gravitational acceleration are taken as 1,000 kg/m³ and 9.81 m/s², respectively. Hydraulic internal
+                    diameters are preliminary and are not commercial pipe size selections. Pipe routes and operating
+                    elevations are not established. The total dynamic heads used in the power sensitivity analysis are
+                    illustrative assumptions and are not derived equipment duties.
+
                 </p>
+
+
+                <h6 id="app-a5-1">A.5.1 ED Feed Pump </h6>
+                <p>The nominal fresh-feed pump is assumed to transfer 30 m³/h through the common supply pipe before the
+                    fresh feed is divided into diluate feed and concentrate makeup. The original transfer-line
+                    calculation is retained below.
+
+                </p>
+
                 <div class="table-scroll">
                     <table style="margin: 0 auto; border-collapse: collapse;">
                         <thead>
@@ -4261,10 +4272,10 @@
                                 <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Selected criterion</td>
                             </tr>
                             <tr>
-                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Assumed pipe length</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Pipe length</td>
                                 <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">10 m
                                 </td>
-                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Illustrative route</td>
+                                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Assumed</td>
                             </tr>
                             <tr>
                                 <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Static elevation head</td>
@@ -4342,10 +4353,433 @@
                     <div class="equation">H<sub>transfer</sub> = Δz + h<sub>f</sub> + h<sub>m</sub> = 0.50 + 0.11476
                         +
                         0.17213 = 0.78689 m ≈ <strong>0.787 m</strong></div>
-                    <p>Convert to an equivalent pressure.</p>
+                    <p>Convert the total transfer head to an equivalent pressure (not the frictional pressure drop
+                        alone).
+
+                    </p>
                     <div class="equation">Δp = ρgH = 1,000 × 9.81 × 0.78689 = 7,719 Pa ≈ 0.077 bar</div>
                 </div>
-                <figure class="table-figure" id="figure-18">
+                <div class="calc-step">
+                    <u>Step 6: Calculate hydraulic, shaft and electrical input power for the transfer line</u>
+                    <p>Use the calculated transfer head of 0.78689 m, an illustrative pump efficiency of 60% and motor
+                        efficiency of 90%.</p>
+                    <div class="equation">P<sub>h</sub> = ρgQH / 1,000 = 1,000 × 9.81 × (30/3,600) × 0.78689/1,000 =
+                        0.06433 kW </div>
+                    <div class="equation">P<sub>shaft</sub> = P<sub>h</sub>/η<sub></sub>p</sub> = 0.06433/0.60 =
+                        <strong>0.107 kW</strong>
+                    </div>
+                    <div class="equation">P<sub>el</sub> = P<sub>shaft</sub>/η<sub></sub>m</sub> = 0.10721/0.90 =
+                        <strong>0.119 kW</strong>
+                    </div>
+                    <p>The factor 1,000 in the hydraulic power expression converts watts to kilowatts. Efficiencies are
+                        dimensionless fractions.
+                    </p>
+                </div>
+
+                <div class="calc-step">
+                    <u>Step 7: Define the remaining head requirements</u>
+                    <p>The total dynamic head for the actual pump must be established along the governing flow path
+                        using the extended energy equation. Additional losses and endpoint conditions must be included
+                        without duplicating terms already represented in the transfer-line calculation.</p>
+                    <div class="equation">H<sub>TDH</sub> = &Delta;z + &Delta;p<sub>endpoint</sub>/(&rho;g) +
+                        &Delta;(v<sup>2</sup>/2g) + &Sigma;h<sub>f</sub> + &Sigma;h<sub>m</sub> +
+                        &Sigma;h<sub>equipment</sub></div>
+                    <p>Here, &Delta;p<sub>endpoint</sub> is the required endpoint static pressure difference, and
+                        &Delta;(v<sup>2</sup>/2g) is the difference in endpoint velocity heads. Equipment losses include
+                        ED diluate-side stack resistance and other equipment on the relevant flow path. The common
+                        supply pipe carries the total fresh-feed flow; branch-specific losses must be calculated at
+                        their respective flows.</p>
+                </div>
+                <p class="calc-note"><strong>Design qualification:</strong> The 0.787 m head and associated power values
+                    describe the illustrative transfer line only. The actual ED feed pump duty remains unestablished.
+                    Stack pressure losses, branch piping, actual geometry and endpoint requirements must be determined
+                    before pump selection. Commercial HDPE internal diameter depends on wall thickness.</p>
+
+
+
+                <h6 id="app-a5-2">A.5.2 RSF Backwash Pump</h6>
+                <p>The pump transfers water from the clear water storage tank to the filter underdrain at the calculated
+                    instantaneous water wash flow. A single daily water wash is assumed, separate from the 10-minute air
+                    scour cycle.
+
+                </p>
+
+                <div class="table-scroll">
+    <table style="margin: 0 auto; border-collapse: collapse;">
+        <thead>
+            <tr>
+                <th scope="col" style="text-align: left; padding: 6px 14px; border: 1px solid #e5e7eb;">Input</th>
+                <th scope="col" style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">Value</th>
+                <th scope="col" style="text-align: left; padding: 6px 14px; border: 1px solid #e5e7eb;">Basis</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Filter bed area</td>
+                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">9.25714 m<sup>2</sup></td>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Appendix A.3</td>
+            </tr>
+            <tr>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Backwash application rate</td>
+                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">30 m/h</td>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Adopted design assumption</td>
+            </tr>
+            <tr>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Daily backwash water volume</td>
+                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">34.56161 m<sup>3</sup>/day</td>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Appendix A.3</td>
+            </tr>
+            <tr>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Selected supply pipe internal diameter</td>
+                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">260 mm</td>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Appendix A.3</td>
+            </tr>
+            <tr>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Illustrative pipe length</td>
+                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">10 m</td>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Assumed; not surveyed</td>
+            </tr>
+            <tr>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Darcy friction factor</td>
+                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">0.02</td>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Assumed</td>
+            </tr>
+            <tr>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Total fitting loss coefficient</td>
+                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">3</td>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Assumed</td>
+            </tr>
+            <tr>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Pump / motor efficiencies</td>
+                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">70% / 90%</td>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Illustrative assumptions</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<div class="calc-step">
+    <u>Step 1: Determine instantaneous backwash flow and duration</u>
+    <div class="equation">Q<sub>BW</sub> = 30 &times; 9.25714 = 277.71 m<sup>3</sup>/h</div>
+    <div class="equation">Q<sub>BW</sub> = 277.71429/3,600 = 0.07714286 m<sup>3</sup>/s</div>
+    <div class="equation">t<sub>BW</sub> = 34.56161/277.71429 = 0.12445 h/day = 7.47 min/day</div>
+</div>
+<div class="calc-step">
+    <u>Step 2: Check supply pipe diameter and flow velocity</u>
+    <p>Retain the selected maximum design velocity of 1.50 m/s from Appendix A.3.</p>
+    <div class="equation">D<sub>min</sub> = &radic;[4 &times; 0.07714286/(&pi; &times; 1.50)] = 0.25589 m = 255.89 mm</div>
+    <div class="equation">D<sub>selected</sub> = 260 mm</div>
+    <div class="equation">A = &pi; &times; 0.260<sup>2</sup>/4 = 0.05309 m<sup>2</sup></div>
+    <div class="equation">v = 0.07714286/0.05309 = 1.453 m/s</div>
+    <div class="equation">h<sub>v</sub> = v<sup>2</sup>/(2g) = 0.10760 m</div>
+</div>
+<div class="calc-step">
+    <u>Step 3: Estimate illustrative supply pipe losses</u>
+    <p>For consistency with the transfer-line example, assume a 10 m pipe run, Darcy friction factor of 0.02 and combined fitting loss coefficient of 3. These are new illustrative inputs, not actual backwash pipe data.</p>
+    <div class="equation">h<sub>f</sub> = 0.02 &times; (10/0.260) &times; 0.10760 = 0.08277 m</div>
+    <div class="equation">h<sub>m</sub> = 3 &times; 0.10760 = 0.32281 m</div>
+    <div class="equation">h<sub>pipe</sub> = h<sub>f</sub> + h<sub>m</sub> = <strong>0.406 m</strong></div>
+</div>
+<div class="calc-step">
+    <u>Step 4: Establish the complete backwash head requirements</u>
+    <p>For an illustrative open-tank to open-filter arrangement with negligible endpoint velocity heads, the total dynamic head is:</p>
+    <div class="equation">H<sub>BW</sub> = &Delta;z<sub>BW</sub> + h<sub>pipe</sub> + h<sub>underdrain</sub> + h<sub>media</sub> + h<sub>other</sub></div>
+    <p>The static head is based on the clear water tank and filter operating water levels. The underdrain term includes manifold, lateral and orifice losses not already included in the supply pipe calculation. The media term represents resistance during backwashing and must account for the selected media and required bed expansion. These additional head requirements are not established.</p>
+</div>
+<div class="calc-step">
+    <u>Step 5: Calculate illustrative pump power</u>
+    <p>Use a scenario of 10 m total dynamic head, including all applicable losses, with a pump efficiency of 70% and motor efficiency of 90%.</p>
+    <div class="equation">P<sub>h</sub> = 1,000 &times; 9.81 &times; 0.07714286 &times; 10/1,000 = 7.568 kW</div>
+    <div class="equation">P<sub>shaft</sub> = 7.568/0.70 = <strong>10.81 kW</strong></div>
+    <div class="equation">P<sub>el</sub> = 10.811/0.90 = <strong>12.01 kW</strong></div>
+</div>
+<p class="calc-note"><strong>Design qualification:</strong> The 0.406 m pipe loss is based on an illustrative pipe route. The 10 m total head is an independent sensitivity scenario, not the sum of established system losses. The pump rating cannot be confirmed until backwash water levels, underdrain pressure loss, media resistance, and actual piping are determined.</p>
+
+
+
+                <h6 id="app-a5-3">A.5.3 ED Concentrate Circulation Pump </h6>
+
+                <p>The circulation pump is assumed to be located downstream of the concentrate makeup and recycle mixing point. The simplified water balance in Appendix A.4 assumes negligible net water transfer between ED compartments. For this arrangement, the pump carries the combined recycle and makeup flow through the concentrate side of the ED system.
+
+</p>
+<div class="table-scroll">
+    <table style="margin: 0 auto; border-collapse: collapse;">
+        <thead>
+            <tr>
+                <th scope="col" style="text-align: left; padding: 6px 14px; border: 1px solid #e5e7eb;">Input</th>
+                <th scope="col" style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">Value</th>
+                <th scope="col" style="text-align: left; padding: 6px 14px; border: 1px solid #e5e7eb;">Basis</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Nominal fresh ED feed</td>
+                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">30 m<sup>3</sup>/h</td>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Appendix A.4</td>
+            </tr>
+            <tr>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Average fresh ED feed</td>
+                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">656.67064 m<sup>3</sup>/day</td>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Appendix A.4</td>
+            </tr>
+            <tr>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">ED water recovery</td>
+                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">80%</td>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Assumed</td>
+            </tr>
+            <tr>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Concentrate recycle fraction</td>
+                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">80%</td>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Assumed</td>
+            </tr>
+            <tr>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Maximum design pipe velocity</td>
+                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">1.50 m/s</td>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Selected criterion</td>
+            </tr>
+            <tr>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Illustrative pipe length</td>
+                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">10 m</td>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Assumed; not surveyed</td>
+            </tr>
+            <tr>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Darcy friction factor</td>
+                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">0.02</td>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Assumed</td>
+            </tr>
+            <tr>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Total fitting loss coefficient</td>
+                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">3</td>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Assumed</td>
+            </tr>
+            <tr>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Pump / motor efficiencies</td>
+                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">60% / 90%</td>
+                <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Illustrative assumptions</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<div class="calc-step">
+    <u>Step 1: Determine the nominal circulation flow</u>
+    <p>Calculate the nominal concentrate purge, equal to fresh concentrate makeup under the simplified steady-state water balance.</p>
+    <div class="equation">Q<sub>purge</sub> = 30 &times; (1 &minus; 0.80) = 6.00 m<sup>3</sup>/h</div>
+    <p>With an 80% recycle fraction of concentrate leaving the stacks:</p>
+    <div class="equation">Q<sub>recycle</sub> = 6.00 &times; 0.80/(1 &minus; 0.80) = 24.00 m<sup>3</sup>/h</div>
+    <div class="equation">Q<sub>circulation</sub> = Q<sub>recycle</sub> + Q<sub>makeup</sub> = 24.00 + 6.00 = 30.00 m<sup>3</sup>/h</div>
+    <p>At the estimated average ED operating flow:</p>
+    <div class="equation">Q<sub>makeup,avg</sub> = 131.33413/24 = 5.47226 m<sup>3</sup>/h</div>
+    <div class="equation">Q<sub>recycle,avg</sub> = 525.33651/24 = 21.88902 m<sup>3</sup>/h</div>
+    <div class="equation">Q<sub>circulation,avg</sub> = 5.47226 + 21.88902 = 27.36 m<sup>3</sup>/h</div>
+</div>
+<div class="calc-step">
+    <u>Step 2: Determine the preliminary pipe internal diameter</u>
+    <div class="equation">Q<sub>circulation</sub> = 30/3,600 = 0.00833333 m<sup>3</sup>/s</div>
+    <div class="equation">D<sub>min</sub> = &radic;[4 &times; 0.00833333/(&pi; &times; 1.50)] = 0.08410 m = 84.10 mm</div>
+    <div class="equation">D<sub>selected</sub> = 100 mm</div>
+    <div class="equation">v = 0.00833333/(&pi; &times; 0.100<sup>2</sup>/4) = 1.061 m/s</div>
+    <div class="equation">h<sub>v</sub> = v<sup>2</sup>/(2g) = 0.05738 m</div>
+</div>
+<div class="calc-step">
+    <u>Step 3: Estimate illustrative circulation pipe losses</u>
+    <p>Assume a 10 m straight-pipe run, a Darcy friction factor of 0.02 and a combined fitting loss coefficient of 3. Actual pipe lengths, fittings and concentrate properties require verification.</p>
+    <div class="equation">h<sub>f</sub> = 0.02 &times; (10/0.100) &times; 0.05738 = 0.11476 m</div>
+    <div class="equation">h<sub>m</sub> = 3 &times; 0.05738 = 0.17214 m</div>
+    <div class="equation">h<sub>pipe</sub> = 0.11476 + 0.17214 = 0.287 m</div>
+</div>
+<div class="calc-step">
+    <u>Step 4: Establish the complete circulation head requirements</u>
+    <p>For an idealized circulation loop returning to the same hydraulic boundary, the net static elevation and endpoint pressure differences cancel. The pump must overcome pipe, concentrate-side ED stack and ancillary equipment losses.</p>
+    <div class="equation">H<sub>circ</sub> = h<sub>pipe</sub> + h<sub>ED,concentrate</sub> + h<sub>other</sub></div>
+    <p>For a different arrangement, such as transfer between tanks at different elevations or pressures, the appropriate endpoint head terms must be added. The final circuit must also maintain acceptable pressure differences between the diluate and concentrate compartments.</p>
+</div>
+<div class="calc-step">
+    <u>Step 5: Calculate illustrative pump power</u>
+    <p>Use a 10 m total dynamic head scenario, pump efficiency of 60%, and motor efficiency of 90%.</p>
+    <div class="equation">P<sub>h</sub> = 1,000 &times; 9.81 &times; (30/3,600) &times; 10/1,000 = 0.8175 kW</div>
+    <div class="equation">P<sub>shaft</sub> = 0.8175/0.60 = 1.36 kW</div>
+    <div class="equation">P<sub>el</sub> = 1.3625/0.90 = 1.51 kW</div>
+</div>
+<p class="calc-note"><strong>Design qualification:</strong> The combined circulation flow applies to the assumed pump location after makeup addition. A recycle-only pump would have a nominal duty of 24 m<sup>3</sup>/h. The 0.287 m pipe loss and 10 m total head scenario do not establish actual system resistance. The final loop, makeup and purge controls, stack pressure drops, and allowable differential pressures require manufacturer and site-specific verification.</p>
+
+
+                <h6 id="app-a5-4">A.5.4 Pump Power Sensitivity and Annual Energy Consumption </h6>
+
+<p>The following comparison adopts independently assumed total dynamic heads of 5, 10 and 20 m for each pump. The 10 m scenario is a common reference for illustrating the power and energy calculation methodology; none of these head values has been validated for the actual system.
+
+</p>
+
+<div class="calc-step">
+    <u>Step 1: Establish the power equations</u>
+    <div class="equation">P<sub>h</sub> = &rho;gQH<sub>TDH</sub>/1,000</div>
+    <div class="equation">P<sub>shaft</sub> = P<sub>h</sub>/&eta;<sub>p</sub></div>
+    <div class="equation">P<sub>el</sub> = P<sub>shaft</sub>/&eta;<sub>m</sub> = &rho;gQH<sub>TDH</sub>/(1,000 &times; &eta;<sub>p</sub> &times; &eta;<sub>m</sub>)</div>
+    <p>Power is expressed in kW, flow in m<sup>3</sup>/s, head in m, and efficiencies as decimal fractions. Drive losses are excluded.</p>
+    <div class="table-scroll">
+        <table style="margin: 0 auto; border-collapse: collapse;">
+            <thead>
+                <tr>
+                    <th scope="col" style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">Assumed TDH (m)</th>
+                    <th scope="col" style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">P-01 shaft (kW)</th>
+                    <th scope="col" style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">P-01 electrical (kW)</th>
+                    <th scope="col" style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">P-02 shaft (kW)</th>
+                    <th scope="col" style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">P-02 electrical (kW)</th>
+                    <th scope="col" style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">P-03 shaft (kW)</th>
+                    <th scope="col" style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">P-03 electrical (kW)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">5</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">0.68</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">0.76</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">5.41</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">6.01</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">0.68</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">0.76</td>
+                </tr>
+                <tr>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">10</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">1.36</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">1.51</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">10.81</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">12.01</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">1.36</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">1.51</td>
+                </tr>
+                <tr>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">20</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">2.73</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">3.03</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">21.62</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">24.02</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">2.73</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">3.03</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <p>Illustrative power sensitivity at nominal pump flow. Pump and motor efficiencies are held constant.</p>
+</div>
+<div class="calc-step">
+    <u>Step 2: Calculate annual operating hours</u>
+    <p>Assume 365 operating days per year. The ED feed and concentrate pumps operate continuously at the average design flow; the backwash pump operates for the calculated daily water wash duration only.</p>
+    <div class="equation">t<sub>ED</sub> = 24 &times; 365 = 8,760 h/year</div>
+    <div class="equation">t<sub>BW,annual</sub> = (34.56161/277.71429) &times; 365 = 45.42 h/year</div>
+</div>
+<div class="calc-step">
+    <u>Step 3: Calculate average electrical input for continuous ED pumping</u>
+    <p>For the 10 m head scenario, use the average fresh ED feed and combined concentrate circulation flow of 27.36128 m<sup>3</sup>/h, or 0.00760036 m<sup>3</sup>/s. Head and efficiencies are held constant between nominal and average operating conditions solely for this illustrative energy calculation.</p>
+    <div class="equation">P<sub>el,ED,avg</sub> = 1,000 &times; 9.81 &times; (27.36128/3,600) &times; 10/(1,000 &times; 0.60 &times; 0.90) = 1.38073 kW per pump</div>
+    <p>The backwash pump retains the full instantaneous flow and the calculated illustrative electrical input of 12.01225 kW while running.</p>
+</div>
+<div class="calc-step">
+    <u>Step 4: Estimate annual electrical energy consumption</u>
+    <div class="equation">E<sub>annual</sub> = P<sub>el</sub> &times; t<sub>annual</sub></div>
+    <div class="equation">E<sub>P-01</sub> = 1.38073 &times; 8,760 &approx; 12,095 kWh/year</div>
+    <div class="equation">E<sub>P-02</sub> = 12.01225 &times; 45.42434 &approx; 546 kWh/year</div>
+    <div class="equation">E<sub>P-03</sub> = 1.38073 &times; 8,760 &approx; 12,095 kWh/year</div>
+    <div class="equation">E<sub>pumps,total</sub> &approx; 12,095 + 546 + 12,095 = 24,736 kWh/year</div>
+    <div class="table-scroll">
+        <table style="margin: 0 auto; border-collapse: collapse;">
+            <thead>
+                <tr>
+                    <th scope="col" style="text-align: left; padding: 6px 14px; border: 1px solid #e5e7eb;">Parameter</th>
+                    <th scope="col" style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">P-01: ED feed</th>
+                    <th scope="col" style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">P-02: Backwash</th>
+                    <th scope="col" style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">P-03: Concentrate</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Nominal flow (m<sup>3</sup>/h)</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">30.00</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">277.71</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">30.00</td>
+                </tr>
+                <tr>
+                    <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Average operating flow (m<sup>3</sup>/h)</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">27.36</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">277.71</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">27.36</td>
+                </tr>
+                <tr>
+                    <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Selected pipe internal diameter (mm)</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">100</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">260</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">100</td>
+                </tr>
+                <tr>
+                    <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Illustrative straight-pipe and fitting losses (m)</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">0.287</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">0.406</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">0.287</td>
+                </tr>
+                <tr>
+                    <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Static head (m)</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">0.50 (assumed)</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">Not established</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">Zero for idealized closed loop only</td>
+                </tr>
+                <tr>
+                    <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Actual equipment and other head requirements</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">Not established</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">Not established</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">Not established</td>
+                </tr>
+                <tr>
+                    <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Illustrative TDH scenario (m)</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">10</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">10</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">10</td>
+                </tr>
+                <tr>
+                    <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Assumed pump efficiency</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">60%</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">70%</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">60%</td>
+                </tr>
+                <tr>
+                    <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Assumed motor efficiency</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">90%</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">90%</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">90%</td>
+                </tr>
+                <tr>
+                    <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Illustrative nominal shaft power (kW)</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">1.36</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">10.81</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">1.36</td>
+                </tr>
+                <tr>
+                    <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Illustrative nominal electrical input (kW)</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">1.51</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">12.01</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">1.51</td>
+                </tr>
+                <tr>
+                    <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Annual operating hours</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">8,760</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">45.42</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">8,760</td>
+                </tr>
+                <tr>
+                    <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Illustrative annual electrical energy (kWh/year)</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">12,095</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">546</td>
+                    <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">12,095</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <p>Summary of preliminary pump flows, pipe calculations and illustrative power and energy assessment.</p>
+</div>
+<p class="calc-note"><strong>Design qualification:</strong> The pump power and annual energy estimates are conditional on the illustrative total heads, constant efficiencies, operating flows and schedules. The 10 m scenarios include all assumed head contributions; the calculated pipe losses must not be added again. The ED fresh-feed and concentrate circulation duties represent separate hydraulic circuits and must be reconciled with the final makeup arrangement to avoid double counting shared pumping duties. Actual pump and system curves, NPSH, materials compatibility, operating water levels, and manufacturer pressure-drop data are required for equipment selection. The estimates do not establish motor ratings, complete ED electrical demand, total plant energy use, or operating expenditure. Other pumps and ancillary equipment are excluded.</p>
+
+
+
+                <!-- <figure class="table-figure" id="figure-18">
                     <div class="table-scroll">
                         <table style="margin: 0 auto; border-collapse: collapse;">
                             <thead>
@@ -4374,7 +4808,7 @@
                                     </td>
                                 </tr>
                                 <tr>
-                                    <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Illustrative pipe
+                                    <td style="padding: 6px 14px; border: 1px solid #e5e7eb;">Assumed pipe
                                         length
                                     </td>
                                     <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">10
@@ -4456,8 +4890,11 @@
                     must
                     include stack pressure losses, other ancillary losses, actual piping geometry and required
                     endpoint
-                    pressure. Commercial HDPE internal diameter depends on wall thickness.</p>
-                <!-- <h3 id="appendix-calculation-coverage">Appendix calculation coverage and design status</h3>
+                    pressure. Commercial HDPE internal diameter depends on wall thickness.</p> -->
+               
+               
+               
+                    <!-- <h3 id="appendix-calculation-coverage">Appendix calculation coverage and design status</h3>
                 <div class="table-scroll">
                     <table>
                         <thead>
