@@ -202,7 +202,7 @@
                 <a href="#app-a1-2">A.1.2 Secondary Clarifier</a><br>
                 <a href="#app-a1-3">A.1.3 Sludge Drying Beds</a><br>
             </div> -->
-            <a href="#app-a2">A.2 Lime Dosage Calculations</a><br>
+            <a href="#app-a2">A.2 Chemical Dosing Calculations</a><br>
             <a href="#app-a3">A.3 Rapid Sand Filter Calculations</a><br>
             <!-- <div class="submenu">
                 <a href="#app-a3-1">A.3.1 Filter Bed Sizing</a><br>
@@ -3538,7 +3538,33 @@
                     <div class="equation">W = √(2,662.20/1.5) = 42.1284 m ≈ <strong>42.13 m</strong><br>L = 1.5 ×
                         42.1284 = 63.1926 m ≈ <strong>63.19 m</strong></div>
                 </div>
-                <p class="calc-note"><strong>Design qualification:</strong> The equivalent footprint represents
+                <div class="calc-step">
+                    <u>Step 5: Evaluate the illustrative sludge thickening alternative</u>
+                    <p>Assume thickening to 2% dry solids by mass, complete solids capture, and an approximate thickened
+                        sludge density of 1,000 kg/m³. Retain the original 15-day batch cycle, 0.25 m application depth,
+                        solids loading criterion and design margin of 1.5.</p>
+                    <div class="equation">X<sub>thickened</sub> = 0.02 × 1,000 = 20.00 kg/m³</div>
+                    <p>Calculate the thickened sludge flow from the waste dry solids loading established in Step 1.</p>
+                    <div class="equation">Q<sub>thickened</sub> = 35.86693/20 = 1.79335 m³/day</div>
+                    <p>Determine the hydraulic area, including the design margin.</p>
+                    <div class="equation">A<sub>hydraulic,thickened</sub> = (1.79335 × 15/0.25) × 1.5 = 161.40 m²</div>
+                    <p>The solids-based area remains unchanged because complete solids capture is assumed.</p>
+                    <div class="equation">A<sub>thickened</sub> = max(161.40, 196.37) = <strong>196.37 m²</strong></div>
+                    <p>Calculate the reduction in total sludge application area relative to the baseline design.</p>
+                    <div class="equation">Area reduction = (2,662.20 − 196.37)/2,662.20 × 100 = <strong>92.6%</strong>
+                    </div>
+                </div>
+
+
+                <p class="calc-note"><strong>Design qualification:</strong>
+
+                    The thickening scenario is
+                    illustrative and is not included in the selected baseline design or water balance. Thickener sizing,
+                    achievable solids concentration and capture, drainage or supernatant management, and equipment costs
+                    require separate assessment. The calculated reduction concerns sludge application area, not total
+                    site footprint.</p>
+                <p>
+                    The equivalent footprint represents
                     total
                     application area, not one continuously loaded drying bed. The calculation assumes no reloading
                     during a 15-day batch cycle, continuous sludge production and a conservative margin. The actual
@@ -3546,20 +3572,32 @@
                     established. Sludge application depth is not filter-media depth. The solids-loading approach
                     retains
                     the original Al-Malack et al. (2002) design basis; see also Eawag &amp; Spuhler (2019).</p>
+                <h5 id="app-a1-4">A.1.4 Biological Treatment Concentration Reductions</h5>
+                <p>The original BioWin secondary effluent concentrations and adopted influent concentrations in Table 5
+                    are used to calculate concentration reductions. These values are simulation-based and do not
+                    represent verified treatment performance.</p>
+                <div class="calc-step">
+                    <u>Step 1: Establish the concentration reduction equation</u>
+                    <div class="equation">Reduction (%) = (C<sub>in</sub> − C<sub>out</sub>)/C<sub>in</sub> × 100</div>
+                    <p>Both concentrations must be expressed on a comparable analytical basis.</p>
+                </div>
+                <div class="calc-step">
+                    <u>Step 2: Calculate reductions for the reported water quality parameters</u>
+                    <div class="equation">TSS = (50.00 − 0.35)/50.00 × 100 = <strong>99.30%</strong></div>
+                    <div class="equation">COD = (24.60 − 0.95)/24.60 × 100 = <strong>96.14%</strong></div>
+                    <div class="equation">BOD (conditional) = (3.80 − 0.53)/3.80 × 100 = <strong>86.05%</strong></div>
+                    <div class="equation">Total nitrogen = (9.20 − 7.79)/9.20 × 100 = <strong>15.33%</strong></div>
+                    <div class="equation">Total phosphorus = (3.20 − 1.67)/3.20 × 100 = <strong>47.81%</strong></div>
+                </div>
+                <p class="calc-note"><strong>Design qualification:</strong> The BOD comparison is conditional because
+                    the simulated effluent is reported as carbonaceous BOD (cBOD), while the analytical definition of
+                    the adopted influent BOD is not established. The calculated reductions describe concentration
+                    changes, not whole-plant pollutant mass removal efficiencies. They relate to the original BioWin
+                    configuration and do not establish the performance of the independently resized clarifier.</p>
 
-                <h4 id="app-a2">A.2 Lime Dosage Calculations</h4>
-                <!-- <p>
-                    <strong>Equations (6)&ndash;(12):</strong><br>
-                    Ca(OH)<sub>2</sub> + H<sub>2</sub>O &rarr; Ca<sup>2+</sup> + 2OH<sup>&minus;</sup><br>
-                    pH + pOH = 14; &nbsp; pOH = &minus;log[OH<sup>&minus;</sup>]<br>
-                    6 mg/L CaCO<sub>3</sub> = 0.081 mmol/L CaCO<sub>3</sub> = 0.16 mmol/L OH<sup>&minus;</sup>
-                    produced<br>
-                    pOH = &minus;log(1.62 &times; 10<sup>&minus;4</sup> mol/L) = 3.79 &rarr; pH of lime dosage =
-                    10.21<br>
-                    CaCO<sub>3</sub> added = 12 m<sup>3</sup>/hr &times; 6 mg/L = 72 g/hr<br>
-                    Blended pH (with Q<sub>basic</sub> = 28.77 m<sup>3</sup>/hr) = (29.4% &times; 10.21) + (70.6%
-                    &times; 6.7) = 7.73
-                </p> -->
+                <h4 id="app-a2">A.2 Chemical Dosing Calculations</h4>
+                <h5 id="app-a2-1">A.2.1 Lime Dosing</h5>
+
 
                 <p>The theoretical calcium hydroxide requirement is estimated from carbonate equilibrium using the
                     original modeled secondary effluent pH, rather than averaging pH values. </p>
@@ -3730,6 +3768,38 @@
                     meet the case target of 142 mg/L, and final pH after ED is not established. Verify by titration
                     and
                     account for purity and slurry handling before selecting the dosing system.</p>
+
+
+                <h5 id="app-a2-2">A.2.2 Ferric Chloride Dosage and Consumption</h5>
+
+                <p>The original coagulant dose of 1.00 mg/L as Fe is retained for preliminary design. Pure anhydrous
+                    ferric chloride (FeCl₃) is used as the chemical mass basis. For consistency with Table 9, the gross
+                    filtration flow of 691.23225 m³/day, including the lime slurry flow, is adopted for the annual
+                    consumption estimate.</p>
+                <div class="calc-step">
+                    <u>Step 1: Convert the iron dose to an equivalent ferric chloride dose</u>
+                    <p>Use molecular weights of 55.845 g/mol for Fe and 162.20 g/mol for FeCl₃. Each mole of FeCl₃
+                        contains one mole of Fe.</p>
+                    <div class="equation">D<sub>FeCl₃</sub> = D<sub>Fe</sub> × MW<sub>FeCl₃</sub>/MW<sub>Fe</sub></div>
+                    <div class="equation">D<sub>FeCl₃</sub> = 1.00 × 162.20/55.845 = 2.90447 mg/L ≈ <strong>2.90
+                            mg/L</strong></div>
+                </div>
+                <div class="calc-step">
+                    <u>Step 2: Determine daily and average hourly chemical consumption</u>
+                    <p>For flow in m³/day and dose in mg/L, divide the product by 1,000 to obtain kg/day.</p>
+                    <div class="equation">M<sub>FeCl₃,day</sub> = 2.90447 × 691.23225/1,000 = 2.00766 kg/day</div>
+                    <div class="equation">ṁ<sub>FeCl₃,avg</sub> = 2.00766/24 = 0.08365 kg/h</div>
+                </div>
+                <div class="calc-step">
+                    <u>Step 3: Calculate annual chemical consumption</u>
+                    <div class="equation">M<sub>FeCl₃,annual</sub> = 2.00766 × 365 ≈ 732.80 kg/year ≈ <strong>733
+                            kg/year</strong></div>
+                </div>
+                <p class="calc-note"><strong>Design qualification:</strong> The dose is an assumed screening value, not
+                    a jar-test result. The gross filtration flow is an adopted consumption basis, not a confirmed dosing
+                    sequence. Final chemical formulation, solution concentration, purity, dosing schedule, dosing pump
+                    flow and peak duty, coagulant carrier water, alkalinity consumption and added chloride require
+                    verification. Annual chemical material costs are calculated in Appendix A.6.</p>
 
                 <h4 id="app-a3">A.3 Rapid Sand Filter Calculations</h4>
                 <h6 id="app-a3-1">A.3.1 Filter Bed Sizing</h6>
@@ -3982,6 +4052,24 @@
                     <div class="equation">v<sub>lateral,BW</sub> = (277.71429/3,600)/(20 × 0.001858252) = 2.08
                         m/s<br>v<sub>manifold,BW</sub> = (277.71429/3,600)/(π × 0.31²/4) = 1.02 m/s</div>
                 </div>
+
+                <div class="calc-step">
+                    <u>Step 6: Calculate underdrain velocities during filtration</u>
+                    <p>Use the gross flow during active filtration calculated in Appendix A.3.2, rather than the net
+                        daily ED feed. Retain the selected 20 laterals, individual lateral cross-sectional area and 310
+                        mm manifold internal diameter.</p>
+                    <div class="equation">Q<sub>filtration</sub> = 29.1550/3,600 = 0.00809861 m³/s</div>
+                    <div class="equation">A<sub>manifold</sub> = π × 0.310²/4 = 0.07547676 m²</div>
+                    <p>Assuming equal flow division, calculate the mean velocity at the collecting end of each lateral
+                        and at the manifold outlet, where the combined filtrate flow is carried.</p>
+                    <div class="equation">v<sub>lateral,filtration</sub> = 0.00809861/(20 × 0.001858252) = 0.21791 m/s ≈
+                        <strong>0.22 m/s</strong></div>
+                    <div class="equation">v<sub>manifold,filtration</sub> = 0.00809861/0.07547676 = 0.10730 m/s ≈
+                        <strong>0.11 m/s</strong></div>
+                    <p>For comparison, the corresponding calculated backwash velocities are 2.08 m/s and 1.02 m/s,
+                        respectively. These are cross-sectional mean velocities at the stated locations, not uniform
+                        velocities along the entire underdrain.</p>
+                </div>
                 <p class="calc-note"><strong>Design qualification:</strong> Area ratios and nominal spacing follow
                     the
                     original preliminary underdrain sizing approach (NPTEL, 2013). The computed diameters are
@@ -4215,7 +4303,74 @@
                         ×
                         250)/131.33413 ≈ 3,375 mg/L</div>
                 </div>
-                <p class="calc-note"><strong>Design qualification:</strong> The 80% recovery, recycle fraction and
+                <div class="calc-step">
+                    <u>Step 4: Calculate the ED dissolved solids mass flows</u>
+                    <p>For a stream with flow Q in m³/day and TDS concentration C in mg/L, the dissolved solids mass
+                        flow is QC/1,000 in kg/day. Use the external ED feed, product and concentrate purge flows.</p>
+                    <div class="equation">M<sub>feed</sub> = 656.67064 × 875/1,000 = 574.58681 kg/day ≈ <strong>574.59
+                            kg/day</strong></div>
+                    <div class="equation">M<sub>product</sub> = 525.33651 × 250/1,000 = 131.33413 kg/day ≈
+                        <strong>131.33 kg/day</strong></div>
+                    <div class="equation">M<sub>purge</sub> = 131.33413 × 3,375/1,000 ≈ 443.25269 kg/day ≈
+                        <strong>443.25 kg/day</strong></div>
+                    <p>Verify the external dissolved solids balance using unrounded values.</p>
+                    <div class="equation">M<sub>feed</sub> ≈ M<sub>product</sub> + M<sub>purge</sub></div>
+                    <div class="equation">574.58681 ≈ 131.33413 + 443.25269 kg/day</div>
+                    <p>Internal concentrate circulation is not counted as an additional external salt input or output.
+                        Small differences in displayed totals result from rounding.</p>
+                </div>
+                <div class="calc-step">
+                    <u>Step 5: Consolidate the overall plant water balance</u>
+                    <p>Combine the flow balance from Appendix A.1.2, the lime slurry contribution from Appendix A.2, the
+                        filtration balance from Appendix A.3.2, and the ED flow balance from Step 1 of this section. All
+                        flows represent average daily values.</p>
+                    <div class="equation">Q<sub>influent</sub> = 30 × 24 = 720.00 m³/day</div>
+                    <div class="equation">Q<sub>secondary</sub> = 720.00 − 29.58 = 690.42 m³/day</div>
+                    <div class="equation">Q<sub>gross filtration</sub> = 690.42 + 0.81225 = 691.23225 m³/day</div>
+                    <div class="equation">Q<sub>spent BW</sub> = 691.23225 × 0.05 = 34.56161 m³/day</div>
+                    <div class="equation">Q<sub>ED feed</sub> = 691.23225 − 34.56161 = 656.67064 m³/day</div>
+                    <div class="equation">Q<sub>product</sub> = 656.67064 × 0.80 = 525.33651 m³/day</div>
+                    <div class="equation">Q<sub>purge</sub> = 656.67064 × 0.20 = 131.33413 m³/day</div>
+                    <p>Check the overall external flow balance using the same process boundary as Figure 2 and Section
+                        4. Treat wet waste sludge as an external residual stream at withdrawal from the liquid treatment
+                        train; the subsequent drying bed water balance is not resolved.</p>
+                    <div class="equation">Q<sub>external,in</sub> = 720.00 + 0.81225 = 720.81225 m³/day</div>
+                    <div class="equation">Q<sub>external,out</sub> = 29.58 + 34.56161 + 131.33413 + 525.33651 =
+                        720.81225 m³/day</div>
+                    <div class="equation">Q<sub>external,in</sub> ≈ Q<sub>external,out</sub> ≈ <strong>720.81
+                            m³/day</strong></div>
+                </div>
+                <div class="calc-step">
+                    <u>Step 6: Calculate product water capacity margin and overall recovery</u>
+                    <p>The nominal cooling water demand is 18 m³/h.</p>
+                    <div class="equation">Q<sub>demand</sub> = 18 × 24 = 432.00 m³/day</div>
+                    <div class="equation">Q<sub>surplus</sub> = 525.33651 − 432 = 93.33651 m³/day ≈ 3.89 m³/h</div>
+                    <div class="equation">Capacity margin = (525.33651 − 432)/432 × 100 = 21.61% ≈
+                        <strong>21.6%</strong></div>
+                    <p>For completeness, calculate the ratio of product water to nominal municipal wastewater influent
+                        (including the effect of the added lime slurry in the product balance).</p>
+                    <div class="equation">Product-to-wastewater flow ratio = 525.33651/720 × 100 =
+                        <strong>72.96%</strong></div>
+                    <p>On a total external inflow basis, including lime slurry:</p>
+                    <div class="equation">R<sub>external</sub> = 525.33651/720.81225 × 100 = <strong>72.88%</strong>
+                    </div>
+                </div>
+                <div class="calc-step">
+                    <u>Step 7: Determine the minimum required ED water recovery</u>
+                    <p>At the estimated available ED feed, determine the water recovery needed to meet the cooling water
+                        demand, excluding additional unquantified losses.</p>
+                    <div class="equation">R<sub>ED,min</sub> = Q<sub>demand</sub>/Q<sub>ED feed</sub> × 100</div>
+                    <div class="equation">R<sub>ED,min</sub> = 432/656.67064 × 100 = <strong>65.79%</strong></div>
+                    <p>The adopted 80% recovery exceeds this quantity-based minimum by approximately 14.21 percentage
+                        points.</p>
+                </div>
+                <p class="calc-note"><strong>Design qualification:</strong> These balances are conditional on
+                    the retained BioWin flows, lime slurry addition, assumed filter losses and ED recovery. Coagulant
+                    carrier water, electrode rinse, membrane cleaning, filter-to-waste, evaporation, sludge drying bed
+                    drainage and other unquantified streams are excluded or not resolved separately. The balance does
+                    not establish actual plant availability, achievable ED recovery, operational redundancy or
+                    compliance with the cooling water quality objectives.</p>
+                <p> The 80% recovery, recycle fraction and
                     concentration targets are design assumptions, not measured electrodialysis performance. The
                     empirical conductivity conversion is water-specific. The simplified mass balance assumes
                     negligible
