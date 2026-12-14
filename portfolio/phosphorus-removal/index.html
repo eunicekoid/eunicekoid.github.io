@@ -73,6 +73,41 @@
             font-size: 11px;
         }
 
+
+        .equation {
+            position: relative;
+            text-align: center;
+            margin: 1.5rem 0;
+            padding: 0.75rem 2.5rem;
+            font-family: "Cambria Math", "Times New Roman", serif;
+            font-size: 1.1rem;
+            overflow-x: auto;
+        }
+
+        .equation-number {
+            position: absolute;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+
+        .fraction {
+            display: inline-flex;
+            flex-direction: column;
+            vertical-align: middle;
+            text-align: center;
+        }
+
+        .numerator {
+            border-bottom: 1px solid currentColor;
+            padding: 0.2rem 0.5rem;
+        }
+
+        .denominator {
+            padding: 0.2rem 0.5rem;
+        }
+
+
         /* @media only screen and (max-width: 275px) {
         .fixedNavigation {
             display: none !important;
@@ -360,6 +395,60 @@
                     the form of potentially reusable mineral products
                     (Siciliano et al., 2020; Wang et al., 2019).
                 </p>
+
+
+                <p>
+                    Chemical phosphorus and ammonium removal can be achieved through
+                    struvite (MgNH<sub>4</sub>PO<sub>4</sub>&middot;6H<sub>2</sub>O)
+                    precipitation by introducing magnesium chloride
+                    (MgCl<sub>2</sub>) to promote supersaturation with respect
+                    to struvite (Bhuiyan et al., 2007).
+                    The generalized chemical reaction for struvite precipitation
+                    is expressed as:
+                </p>
+
+                <div class="equation" id="eq1">
+                    Mg<sup>2+</sup> + NH<sub>4</sub><sup>+</sup>
+                    + H<sub>n</sub>PO<sub>4</sub><sup>(n−3)</sup>
+                    + 6H<sub>2</sub>O
+                    &rarr;
+                    MgNH<sub>4</sub>PO<sub>4</sub>&middot;6H<sub>2</sub>O
+                    + nH<sup>+</sup>
+                    <span class="equation-number">(1)</span>
+                </div>
+
+                <p>
+                    The thermodynamic driving force for precipitation can be
+                    characterized using the saturation index (SI), defined as:
+                </p>
+
+                <div class="equation" id="eq2">
+                    SI = log<sub>10</sub>
+                    <span class="fraction">
+                        <span class="numerator">
+                            a<sub>Mg<sup>2+</sup></sub>
+                            &middot;
+                            a<sub>NH<sub>4</sub><sup>+</sup></sub>
+                            &middot;
+                            a<sub>PO<sub>4</sub><sup>3−</sup></sub>
+                        </span>
+                        <span class="denominator">K<sub>sp</sub></span>
+                    </span>
+                    <span class="equation-number">(2)</span>
+                </div>
+
+                <p>
+                    where K<sub>sp</sub> is the solubility product constant and
+                    a<sub>i</sub> is the activity of ionic species i.
+                    Ionic activity accounts for non-ideal solution behavior
+                    through the activity coefficient
+                    (&gamma;<sub>i</sub>).
+                    A saturation index greater than zero indicates
+                    supersaturation, a saturation index of zero indicates
+                    equilibrium, and a saturation index below zero indicates
+                    undersaturation with respect to the mineral phase.
+                </p>
+
                 <h2 id="sec2">2. Materials and Methods</h2>
 
                 <h4 id="sec2-1">2.1 Preparation of Reject Water Sample</h4>
