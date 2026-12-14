@@ -107,6 +107,13 @@
             padding: 0.2rem 0.5rem;
         }
 
+        .references p {
+            padding-left: 1.5em;
+            text-indent: -1.5em;
+            margin-bottom: 0.75rem;
+            line-height: 1.6;
+            overflow-wrap: anywhere;
+        }
 
         /* @media only screen and (max-width: 275px) {
         .fixedNavigation {
@@ -1413,16 +1420,852 @@ and 9. Refer to Table 4 for details." style="width: 100%; height: auto;" loading
                     applied to the pH 9 dataset.
                 </p>
 
+                <p>
+                    Figures <a href="#fig13">13</a> and
+                    <a href="#fig14">14</a> present the distributions of
+                    maximum and minimum particle diameters, respectively.
+                    Relative frequencies were used to facilitate comparison
+                    between datasets containing different numbers of
+                    particle observations.
+                </p>
+
+                <p>
+                    The particle size distributions indicate that crystals
+                    formed at pH 9 were generally smaller than those formed
+                    at pH 7 and 8, although differences in particle
+                    identification and exclusion procedures should be
+                    considered when interpreting these results.
+                </p>
                 <h2 id="sec4">4. Discussion</h2>
 
 
+
+                <p>
+                    Among the investigated conditions, pH 9 yielded the
+                    highest aqueous removal efficiencies for orthophosphate,
+                    ammonium, and magnesium, which is consistent with
+                    the initial hypothesis.
+                </p>
+
+                <p>
+                    Solution pH influences the speciation and activity
+                    of dissolved constituents, thereby affecting the
+                    thermodynamic driving force for struvite precipitation
+                    (Ohlinger et al., 1998). Ariyanto et al. (2011)
+                    reported that struvite solubility decreased as the
+                    solution pH approached 9 under the conditions
+                    investigated in their study.
+                </p>
+
+                <p>
+                    The addition of MgCl<sub>2</sub> increased the
+                    availability of magnesium, promoting supersaturation
+                    with respect to struvite. In combination with
+                    increasing pH, this facilitated precipitation
+                    and improved aqueous nutrient removal.
+                </p>
+
+                <p>
+                    However, struvite precipitation is influenced by
+                    additional factors, including temperature, reactant
+                    molar ratios, ionic composition, and the presence
+                    of competing mineral phases (Kim et al., 2017).
+                    Further investigation of these parameters, supported
+                    by geochemical modeling, would provide a more
+                    comprehensive understanding of the processes
+                    governing nutrient recovery from reject water.
+                </p>
+
+
+                <p>
+                    The pH condition yielding the highest aqueous
+                    nutrient removal efficiencies did not yield the
+                    greatest mean mass of recovered precipitate.
+                    The highest mean precipitate yield was observed
+                    at pH 8 rather than pH 9, which differs from
+                    the PHREEQC model predictions and the initial
+                    hypothesis.
+                </p>
+
+                <p>
+                    However, the measurements obtained at pH 9
+                    exhibited substantially greater variability
+                    than those obtained at pH 8. The coefficients
+                    of variation for precipitate yield at pH 8
+                    and 9 were approximately 0.5% and 16.5%,
+                    respectively.
+                </p>
+
+                <p>
+                    These results suggest that differences in
+                    experimental variability should be considered
+                    when evaluating the relative precipitate
+                    yields obtained under different pH conditions.
+                </p>
+
+
+                <p>
+                    An exploratory one-way analysis of variance (ANOVA)
+                    was performed to evaluate differences in precipitate
+                    yield among the investigated pH conditions.
+                    The results are summarized in
+                    <a href="#table5">Table 5</a>.
+                </p>
+
+                <div class="table-responsive">
+                    <table id="table5" class="table table-bordered text-center">
+                        <caption>
+                            Table 5. Exploratory one-way ANOVA of recovered
+                            precipitate mass at pH 7, 8, and 9.
+                        </caption>
+
+                        <thead>
+                            <tr>
+                                <th scope="col">Condition</th>
+                                <th scope="col">Subsamples</th>
+                                <th scope="col">Mean (mg)</th>
+                                <th scope="col">Variance (mg<sup>2</sup>)</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">pH 7</th>
+                                <td>4</td>
+                                <td>1,533</td>
+                                <td>78,333</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">pH 8</th>
+                                <td>4</td>
+                                <td>1,771</td>
+                                <td>69.4</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">pH 9</th>
+                                <td>4</td>
+                                <td>1,754</td>
+                                <td>83,588</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <table class="table table-bordered text-center">
+                        <thead>
+                            <tr>
+                                <th scope="col">Source of variation</th>
+                                <th scope="col">SS</th>
+                                <th scope="col">df</th>
+                                <th scope="col">MS</th>
+                                <th scope="col">F</th>
+                                <th scope="col">p-value</th>
+                                <th scope="col">F-critical</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <th scope="row">Between groups</th>
+                                <td>1.406 &times; 10<sup>5</sup></td>
+                                <td>2</td>
+                                <td>7.030 &times; 10<sup>4</sup></td>
+                                <td>1.30</td>
+                                <td>0.32</td>
+                                <td>4.26</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Within groups</th>
+                                <td>4.860 &times; 10<sup>5</sup></td>
+                                <td>9</td>
+                                <td>5.400 &times; 10<sup>4</sup></td>
+                                <td>—</td>
+                                <td>—</td>
+                                <td>—</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Total</th>
+                                <td>6.266 &times; 10<sup>5</sup></td>
+                                <td>11</td>
+                                <td>—</td>
+                                <td>—</td>
+                                <td>—</td>
+                                <td>—</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <p class="table-note">
+                        Note: The significance level was set at
+                        &alpha; = 0.05. Four subsamples per condition
+                        were obtained from two independent jar tests.
+                        The analysis does not account for the
+                        potential dependence of subsamples collected
+                        from the same jar.
+                    </p>
+                </div>
+
+                <p>
+                    The calculated p-value of 0.32 exceeded the
+                    selected significance level (&alpha; = 0.05).
+                    Consequently, the null hypothesis was not
+                    rejected, and the analysis did not detect a
+                    statistically significant difference in
+                    precipitate yield among the investigated
+                    pH conditions.
+                </p>
+
+                <p>
+                    However, the analysis was based on four subsample
+                    measurements per pH condition obtained from only
+                    two independent jar tests. Subsamples collected
+                    from the same jar are not necessarily statistically
+                    independent, which limits the validity of the
+                    ANOVA assumptions.
+                </p>
+
+                <p>
+                    Therefore, the statistical results should be
+                    interpreted as exploratory rather than conclusive.
+                    Future studies should incorporate a greater number
+                    of independent experimental replicates and
+                    account for the hierarchical sampling structure
+                    when evaluating differences in precipitate yield.
+                </p>
+
+
+                <p>
+                    Microscopic analysis indicated that crystals formed
+                    at pH 7 and 8 were substantially larger on average
+                    than those formed at pH 9. However, larger particles
+                    identified as potential agglomerates were excluded
+                    only from the pH 9 dataset. Consequently, the
+                    possible inclusion of agglomerated particles in
+                    the pH 7 and 8 datasets may have influenced the
+                    observed differences in particle size.
+                </p>
+
+                <p>
+                    Furthermore, impurities and potential co-precipitates
+                    were not separated from the recovered crystals
+                    prior to microscopic examination. Nevertheless,
+                    visual observations indicated a greater degree of
+                    particle agglomeration at pH 9 than at the lower
+                    pH conditions.
+                </p>
+
+                <p>
+                    One potential explanation for the observed
+                    agglomeration is the influence of solution pH
+                    on particle surface charge and zeta potential.
+                    Zeta potential is the electrokinetic potential
+                    at the slipping plane of a particle suspended
+                    in a liquid and is an indicator of colloidal
+                    stability (Tanvir et al., 2015).
+                </p>
+
+                <p>
+                    A reduction in the magnitude of the zeta potential
+                    may decrease electrostatic repulsion between
+                    particles, thereby facilitating agglomeration.
+                    However, zeta potential was not measured in
+                    this study, and its relationship with pH and
+                    particle agglomeration remains unverified under
+                    the investigated experimental conditions.
+                </p>
+
+                <p>
+                    Additional interactions between dissolved organic
+                    matter, metal ions, and precipitated mineral phases
+                    may also influence particle aggregation. Increasing
+                    pH can affect the complexation of metal ions with
+                    humic substances and the solubility of proteins
+                    (Boggs Jr. et al., 1985; Bio-Rad Laboratories, 2021).
+                </p>
+
+                <p>
+                    Future studies should investigate the relationship
+                    between pH, zeta potential, ionic composition,
+                    and dissolved organic matter to better understand
+                    the observed agglomeration behavior. Investigating
+                    nucleation and crystal growth kinetics may also
+                    provide further insight into the development of
+                    particle size and morphology during struvite
+                    precipitation.
+                </p>
+
+
+                <p>
+                    An exploratory one-way ANOVA was performed on the
+                    measured crystal aspect ratios to evaluate
+                    differences among the investigated pH conditions.
+                    The results are presented in
+                    <a href="#table6">Table 6</a>.
+                </p>
+
+                <p>
+                    The calculated F-statistic exceeded the critical
+                    F-value, and the p-value was below the selected
+                    significance level of 0.05. Under the assumptions
+                    of the ANOVA, these results indicate that at least
+                    one group mean differs from the others.
+                </p>
+
+                <p>
+                    However, individual particle measurements were
+                    obtained from a limited number of experimental
+                    jars and are therefore not necessarily statistically
+                    independent. The unequal sample sizes and the
+                    particle exclusion procedure applied to the
+                    pH 9 dataset should also be considered when
+                    interpreting the results.
+                </p>
+
+                <p>
+                    Consequently, the statistical findings are
+                    considered exploratory. Future studies should
+                    incorporate additional independent jar tests
+                    and statistical methods that account for the
+                    hierarchical structure of particle measurements.
+                </p>
+
+                <div class="table-scroll">
+                    <table style="margin: 0 auto; border-collapse: collapse; margin-bottom: 14px;">
+                        <caption style="text-align: center; caption-side: top; margin-bottom: 8px;">
+                            <em>Table 6. Anova single factor results of aspect ratios of struvite crystals formed at pH
+                                7, 8, and 9. Note that the alpha was set to 0.05.</em><br />
+                            <strong>Anova Single Factor Results: Aspect Ratio</strong>
+                        </caption>
+                        <thead>
+                            <tr>
+                                <th scope="col"
+                                    style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;"></th>
+                                <th scope="col"
+                                    style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">Count</th>
+                                <th scope="col"
+                                    style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">Average
+                                </th>
+                                <th scope="col"
+                                    style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">Variance
+                                </th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row"
+                                    style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">pH 7</th>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">2706</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">0.625</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">0.017</td>
+                            </tr>
+                            <tr>
+                                <th scope="row"
+                                    style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">pH 8</th>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">2671</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">0.609</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">0.018</td>
+                            </tr>
+                            <tr>
+                                <th scope="row"
+                                    style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">pH 9</th>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">30856</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">0.503</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">0.020</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <table style="margin: 0 auto; border-collapse: collapse;">
+                        <thead>
+                            <tr>
+                                <th scope="col"
+                                    style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">Source of
+                                    Variation</th>
+                                <th scope="col"
+                                    style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">SS</th>
+                                <th scope="col"
+                                    style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">df</th>
+                                <th scope="col"
+                                    style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">MS</th>
+                                <th scope="col"
+                                    style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">F-value
+                                </th>
+                                <th scope="col"
+                                    style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">P-value
+                                </th>
+                                <th scope="col"
+                                    style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">F-crit
+                                </th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">Between
+                                    Groups</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">59.72</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">2</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">29.86</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">1544</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">0</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">3.00</td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">Within
+                                    Groups</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">700.7</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">36230</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">0.019</td>
+                                <td style="border: none;"></td>
+                                <td style="border: none;"></td>
+                                <td style="border: none;"></td>
+                            </tr>
+                            <tr>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">Total</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">760.4</td>
+                                <td style="text-align: center; padding: 6px 14px; border: 1px solid #e5e7eb;">36232</td>
+                                <td style="border: none;"></td>
+                                <td style="border: none;"></td>
+                                <td style="border: none;"></td>
+                                <td style="border: none;"></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+
+                <p>
+                    Complete mass balance closure for magnesium,
+                    ammonium, and orthophosphate was not achieved
+                    in this study. Several factors may have
+                    contributed to the discrepancies between
+                    experimental measurements and theoretical
+                    predictions.
+                </p>
+
+                <p>
+                    First, the background magnesium concentration
+                    in the reject water was not measured.
+                    The magnesium chloride dosage and initial
+                    magnesium mass were therefore calculated
+                    without accounting for magnesium already
+                    present in the reject water.
+                </p>
+
+                <p>
+                    The elevated magnesium proportions measured
+                    in the recovered solids, together with the
+                    residual magnesium concentrations in the
+                    filtrate, suggest that the initial magnesium
+                    mass may have been underestimated. Consequently,
+                    the actual Mg:P molar ratio may have exceeded
+                    the intended stoichiometric ratio. This
+                    uncertainty also affects the interpretation
+                    of the estimated magnesium removal efficiencies.
+                </p>
+
+                <p>
+                    Second, potential ammonia stripping during
+                    jar testing was not quantified. As solution
+                    pH increases, the aqueous ammonium–ammonia
+                    equilibrium shifts toward un-ionized ammonia
+                    (NH<sub>3</sub>), which may volatilize from
+                    the solution during mixing.
+                </p>
+
+                <p>
+                    Ammonia stripping could therefore have contributed
+                    to the unaccounted nitrogen fraction and the
+                    higher experimental ammonium removal efficiencies
+                    relative to PHREEQC model predictions. However,
+                    the extent of ammonia volatilization was not
+                    measured in this study.
+                </p>
+
+                <p>
+                    Third, the chemical characterization of reject
+                    water was limited primarily to magnesium,
+                    ammonium, and orthophosphate. Other constituents,
+                    including potassium, chloride, calcium, sulfate,
+                    carbonate, and dissolved organic matter, may
+                    influence struvite precipitation through
+                    complexation, competing precipitation reactions,
+                    and changes in ionic activity (Li et al., 2019).
+                </p>
+
+                <p>
+                    Potential competing mineral phases include
+                    magnesium- and calcium-bearing precipitates,
+                    such as dolomite
+                    (CaMg(CO<sub>3</sub>)<sub>2</sub>),
+                    hydroxyapatite
+                    (Ca<sub>10</sub>(PO<sub>4</sub>)<sub>6</sub>(OH)<sub>2</sub>),
+                    and potassium struvite
+                    (KMgPO<sub>4</sub>&middot;6H<sub>2</sub>O).
+                </p>
+
+                <p>
+                    Although the formation of these mineral phases
+                    was not confirmed experimentally, co-precipitation
+                    could potentially explain some of the discrepancies
+                    in precipitate composition and theoretical
+                    struvite yield.
+                </p>
+
+                <p>
+                    Future studies should incorporate comprehensive
+                    characterization of the initial reject water,
+                    measurement of potential gaseous nitrogen losses,
+                    and mineralogical characterization of the
+                    recovered solids. These additional measurements
+                    would support improved mass balance closure,
+                    geochemical model development, and identification
+                    of the physicochemical mechanisms governing
+                    nutrient removal and recovery.
+                </p>
+                <p>
+                    Mineralogical characterization techniques, such
+                    as X-ray diffraction (XRD), could be incorporated
+                    into future studies to identify the crystalline
+                    phases present in the recovered precipitate and
+                    evaluate the purity of the struvite product.
+                </p>
+
                 <h2 id="sec5">5. Conclusion</h2>
+
+
+
+                <p>
+                    This study investigated the effect of pH on
+                    nutrient removal, precipitate yield, and crystal
+                    morphology during struvite precipitation from
+                    anaerobic digestion reject water. Laboratory-scale
+                    jar tests were conducted at pH 7, 8, and 9, and
+                    experimental results were compared with predictions
+                    from a PHREEQC geochemical model.
+                </p>
+
+                <p>
+                    Among the investigated conditions, pH 9 yielded
+                    the highest orthophosphate and ammonium removal
+                    efficiencies of 99.9% and 36.0%, respectively,
+                    together with an estimated magnesium removal
+                    efficiency of 78.1%.
+                </p>
+
+                <p>
+                    However, the highest mean mass of recovered
+                    precipitate was observed at pH 8, reaching
+                    1,771 mg compared with 1,754 mg at pH 9.
+                    The exploratory statistical analysis did not
+                    detect a statistically significant difference
+                    in precipitate yield among the investigated
+                    pH conditions, although the limited number
+                    of independent experimental replicates restricts
+                    the strength of this conclusion.
+                </p>
+
+                <p>
+                    Microscopic analysis indicated that crystals
+                    formed at pH 9 were substantially smaller
+                    and more elongated on average than those
+                    formed at pH 7 and 8. Differences in particle
+                    agglomeration and the exclusion procedure
+                    applied to the pH 9 dataset represent
+                    additional considerations when interpreting
+                    the observed crystal size distributions.
+                </p>
+
+                <p>
+                    These findings highlight the importance of
+                    considering both aqueous nutrient removal and
+                    crystal characteristics when optimizing
+                    struvite precipitation processes. While pH 9
+                    provided the highest nutrient removal
+                    efficiencies within the investigated range,
+                    maximizing nutrient removal does not necessarily
+                    maximize the yield or quality of the recovered
+                    mineral product.
+                </p>
+
+                <p>
+                    Discrepancies between experimental measurements
+                    and theoretical predictions suggest that
+                    additional physicochemical processes, including
+                    ammonia stripping, co-precipitation, and
+                    interactions with unmeasured constituents,
+                    may influence nutrient removal and recovery.
+                </p>
+
+                <p>
+                    Future studies should incorporate additional
+                    independent experimental replicates, comprehensive
+                    characterization of the initial reject water,
+                    quantification of gaseous nitrogen losses,
+                    and mineralogical identification of the
+                    recovered solids to improve mass balance
+                    closure and geochemical model accuracy.
+                </p>
+
+                <p>
+                    Further investigation of nucleation, crystal
+                    growth, and particle agglomeration could
+                    support the optimization of struvite-based
+                    phosphorus recovery systems for municipal
+                    wastewater treatment applications.
+                </p>
+
 
                 <h2 id="references">References</h2>
 
-                <p style="margin-left: 1.5em; text-indent: -1.5em;">
-                    xxxx
-                </p>
+
+
+                <div class="references">
+
+                    <p id="ref-ariyanto2011">
+                        Ariyanto, E., Ang, H. M., and Sen, T. (2011).
+                        Effect of initial solution pH on solubility
+                        and morphology of struvite crystals.
+                        In <em>Proceedings of the CHEMECA Conference</em>,
+                        Sydney, Australia, pp. 18&ndash;21.
+                    </p>
+
+                    <p id="ref-ariyanto2014">
+                        Ariyanto, E., Sen, T. K., and Ang, H. M. (2014).
+                        The influence of various physico-chemical
+                        process parameters on kinetics and growth
+                        mechanism of struvite crystallisation.
+                        <em>Advanced Powder Technology</em>,
+                        25(2), 682&ndash;694.
+                    </p>
+
+                    <p id="ref-barber2016">
+                        Barber, W. (2016).
+                        Thermal hydrolysis for sewage treatment:
+                        A critical review.
+                        <em>Water Research</em>,
+                        104, 53&ndash;71.
+                    </p>
+
+                    <p id="ref-baroutian2013">
+                        Baroutian, S., Eshtiaghi, N., and Gapes, D. J. (2013).
+                        Rheology of a primary and secondary sewage
+                        sludge mixture: Dependency on temperature
+                        and solid concentration.
+                        <em>Bioresource Technology</em>,
+                        140, 227&ndash;233.
+                    </p>
+
+                    <p id="ref-battistoni2001">
+                        Battistoni, P., De Angelis, A., Pavan, P., Prisciandaro, M., and Cecchi, F. (2001).
+                        Phosphorus removal from a real anaerobic supernatant by struvite crystallization.
+                        <em>Water Research</em>,
+                        35(9), 2167&ndash;2178.
+                    </p>
+
+                    <p id="ref-bhuiyan2007">
+                        Bhuiyan, M., Mavinic, D., and Beckie, R. (2007).
+                        A solubility and thermodynamic study of struvite.
+                        <em>Environmental Technology</em>,
+                        28(9), 1015&ndash;1026.
+                    </p>
+
+                    <p id="ref-biorad2021">
+                        Bio-rad Laboratories (2021).
+                        Protein solubilization.
+                    </p>
+
+                    <p id="ref-boggs1985">
+                        Boggs Jr, S., Livermore, D., and Seitz, M. G. (1985).
+                        Humic substances in natural waters and their complexation
+                        with trace metals and radionuclides: A review.
+                        [129 references].
+                    </p>
+
+                    <p id="ref-delfluent2021">
+                        Delfluent Services BV (2021).
+                        AWZI Harnaschpolder.
+                    </p>
+
+                    <p id="ref-elbestawy2005">
+                        El-Bestawy, E., Hussein, H., Baghdadi, H. H., and El-Saka, M. F. (2005).
+                        Comparison between biological and chemical treatment of wastewater
+                        containing nitrogen and phosphorus.
+                        <em>Journal of Industrial Microbiology and Biotechnology</em>,
+                        32(5), 195&ndash;203.
+                    </p>
+
+                    <p id="ref-gujer1983">
+                        Gujer, W. and Zehnder, A. J. (1983).
+                        Conversion processes in anaerobic digestion.
+                        <em>Water Science and Technology</em>,
+                        15(8-9), 127&ndash;167.
+                    </p>
+
+                    <p id="ref-huang2011">
+                        Huang, H., Xu, C., and Zhang, W. (2011).
+                        Removal of nutrients from piggery wastewater using struvite
+                        precipitation and pyrogenation technology.
+                        <em>Bioresource Technology</em>,
+                        102(3), 2523&ndash;2528.
+                    </p>
+
+                    <p id="ref-ivanov2009">
+                        Ivanov, V., Kuang, S., Stabnikov, V., and Guo, C. (2009).
+                        The removal of phosphorus from reject water in a municipal
+                        wastewater treatment plant using iron ore.
+                        <em>Journal of Chemical Technology &amp; Biotechnology: International Research in Process,
+                            Environmental &amp; Clean Technology</em>,
+                        84(1), 78&ndash;82.
+                    </p>
+
+                    <p id="ref-jaeger2002">
+                        J&auml;ger, Y., Clark, T., Pearce, P., and Parsons, S. (2002).
+                        Potential phosphorus recovery by struvite formation.
+                        <em>Water Research</em>,
+                        36(7), 1834&ndash;1842.
+                    </p>
+
+                    <p id="ref-jara2021">
+                        Jara, J. P. (2021).
+                        Topic presentation JPJ.
+                        University Course.
+                    </p>
+
+                    <p id="ref-kim2017">
+                        Kim, D., Min, K. J., Lee, K., Yu, M. S., and Park, K. Y. (2017).
+                        Effects of pH, molar ratios and pre-treatment on phosphorus recovery
+                        through struvite crystallization from effluent of anaerobically digested
+                        swine wastewater.
+                        <em>Environmental Engineering Research</em>,
+                        22(1), 12&ndash;18.
+                    </p>
+
+                    <p id="ref-kortan2006">
+                        Kortan, D. (2006).
+                        Phosphorus treatment and removal technologies.
+                        <em>Minnesota Pollution Control Agency Municipal Division Wastewater Program</em>,
+                        9(02), 1&ndash;5.
+                    </p>
+
+                    <p id="ref-li2019">
+                        Li, B., Boiarkina, I., Yu, W., Huang, H. M., Munir, T., Wang, G. Q., and Young, B. R. (2019).
+                        Phosphorous recovery through struvite crystallization: Challenges for future design.
+                        <em>Science of the Total Environment</em>,
+                        648, 1244&ndash;1256.
+                    </p>
+
+                    <p id="ref-malczewska2017">
+                        Malczewska, B. and Biczyski, A. (2017).
+                        Comparison between different models for rheological characterization
+                        of sludge from settling tank.
+                        <em>Journal of Water and Land Development</em>.
+                    </p>
+
+                    <p id="ref-munch2001">
+                        M&uuml;nch, E. V. and Barr, K. (2001).
+                        Controlled struvite crystallisation for removing phosphorus
+                        from anaerobic digester sidestreams.
+                        <em>Water Research</em>,
+                        35(1), 151&ndash;159.
+                    </p>
+
+                    <p id="ref-nongqwenga2017">
+                        Nongqwenga, N., Muchaonyerwa, P., Hughes, J., Odindo, A., and Bame, I. (2017).
+                        Possible use of struvite as an alternative phosphate fertilizer.
+                        <em>Journal of Soil Science and Plant Nutrition</em>,
+                        17(3), 581&ndash;593.
+                    </p>
+
+                    <p id="ref-ohlinger1998">
+                        Ohlinger, K., Young, T., and Schroeder, E. (1998).
+                        Predicting struvite formation in digestion.
+                        <em>Water Research</em>,
+                        32(12), 3607&ndash;3614.
+                    </p>
+
+                    <p id="ref-ramasahayam2014">
+                        Ramasahayam, S. K., Guzman, L., Gunawan, G., and Viswanathan, T. (2014).
+                        A comprehensive review of phosphorus removal technologies and processes.
+                        <em>Journal of Macromolecular Science, Part A</em>,
+                        51(6), 538&ndash;545.
+                    </p>
+
+                    <p id="ref-ren2016">
+                        Ren, W., Zhou, Z., Wan, L., Hu, D., Jiang, L.-M., and Wang, L. (2016).
+                        Optimization of phosphorus removal from reject water of sludge thickening
+                        and dewatering process through struvite precipitation.
+                        <em>Desalination and Water Treatment</em>,
+                        57(33), 15515&ndash;15523.
+                    </p>
+
+                    <p id="ref-shaddel2019">
+                        Shaddel, S., Ucar, S., Andreassen, J.-P., and &Oslash;sterhus, S. W. (2019).
+                        Engineering of struvite crystals by regulating supersaturation&mdash;correlation
+                        with phosphorus recovery, crystal morphology and process efficiency.
+                        <em>Journal of Environmental Chemical Engineering</em>,
+                        7(1), 102918.
+                    </p>
+
+                    <p id="ref-siciliano2020">
+                        Siciliano, A., Limonti, C., Curcio, G. M., and Molinari, R. (2020).
+                        Advances in struvite precipitation technologies for nutrients removal
+                        and recovery from aqueous waste and wastewater.
+                        <em>Sustainability</em>,
+                        12(18), 7538.
+                    </p>
+
+                    <p id="ref-sonune2004">
+                        Sonune, A. and Ghate, R. (2004).
+                        Developments in wastewater treatment methods.
+                        <em>Desalination</em>,
+                        167, 55&ndash;63.
+                    </p>
+
+                    <p id="ref-szymanska2019">
+                        Szyma&#324;ska, M., Szara, E., W&#261;s, A., Sosulski, T., van Pruissen, G. W., and Cornelissen,
+                        R. L. (2019).
+                        Struvite&mdash;an innovative fertilizer from anaerobic digestate produced in a bio-refinery.
+                        <em>Energies</em>,
+                        12(2), 296.
+                    </p>
+
+                    <p id="ref-talboys2016">
+                        Talboys, P. J., Heppell, J., Roose, T., Healey, J. R., Jones, D. L., and Withers, P. J. (2016).
+                        Struvite: A slow-release fertiliser for sustainable phosphorus management?
+                        <em>Plant and Soil</em>,
+                        401(1-2), 109&ndash;123.
+                    </p>
+
+                    <p id="ref-tanvir2015">
+                        Tanvir, S., Pulvin, S., and Anderson, W. (2015).
+                        Toxicity associated with the photo catalytic and photo stable forms
+                        of titanium dioxide nanoparticles used in sunscreen.
+                        <em>MOJ Toxicol</em>,
+                        1(00011).
+                    </p>
+
+                    <p id="ref-wang2019">
+                        Wang, F., Fu, R., Lv, H., Zhu, G., Lu, B., Zhou, Z., Wu, X., and Chen, H. (2019).
+                        Phosphate recovery from swine wastewater by a struvite precipitation electrolyzer.
+                        <em>Scientific Reports</em>,
+                        9(1), 1&ndash;10.
+                    </p>
+
+                    <p id="ref-wang2005">
+                        Wang, J., Burken, J. G., Zhang, X., and Surampalli, R. (2005).
+                        Engineered struvite precipitation: Impacts of component-ion molar ratios and pH.
+                        <em>Journal of Environmental Engineering</em>,
+                        131(10), 1433&ndash;1440.
+                    </p>
+
+                    <p id="ref-yeoman1988">
+                        Yeoman, S., Stephenson, T., Lester, J., and Perry, R. (1988).
+                        The removal of phosphorus during wastewater treatment: A review.
+                        <em>Environmental Pollution</em>,
+                        49(3), 183&ndash;233.
+                    </p>
+
+
+
+                </div>
 
 
 
