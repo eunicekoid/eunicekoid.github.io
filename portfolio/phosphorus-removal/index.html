@@ -2699,11 +2699,11 @@
                     </div>
 
                 </details>
-                <figure id="fig10">
+                <figure id="fig10" style="text-align: center;">
                     <img alt="Figure 10. Comparison of experimental precipitate
         yield and PHREEQC-modeled struvite yield at pH 7,
         8, and 9." class="img-fluid z-depth-1" loading="lazy" src="images/fig10.png"
-                        style="width: 60%; height: auto;" />
+                        style="width: 60%; height: auto; display: block; margin: 0 auto;" />
                     <figcaption class="caption">
                         <em>
                             Figure 10. Comparison of PHREEQC-modeled struvite
@@ -3049,7 +3049,7 @@
                     <img alt="Microscopic comparison of crystal morphology
               at pH 7, 8, and 9, showing differences in
               particle size and agglomeration." class="img-fluid z-depth-1" loading="lazy" src="images/fig11.png"
-                        style="width: 100%; height: auto;" />
+                        style="width: 80%; height: auto;" />
                     <figcaption class="caption">
                         <em>
                             Figure 11. Micrographs of recovered crystals
@@ -3453,11 +3453,16 @@
                 </p>
                 <details class="worked-calculation">
                     <summary>Supplementary Pooled Particle Boxplots</summary>
-                    <figure><img alt="Pooled boxplots of maximum diameter, minimum diameter and aspect ratio"
-                            loading="lazy" src="images/fig12.png" />
-                        <figcaption>Supplementary figure. Pooled retained-particle distributions (not equal-weighted jar
-                            summaries).
-                            Outlier markers are omitted for readability.</figcaption>
+                    <figure style="text-align: center;">
+                        <img alt="Pooled boxplots of maximum diameter, minimum diameter and aspect ratio"
+                            class="img-fluid z-depth-1" loading="lazy" src="images/fig12.png"
+                            style="width: 80%; height: auto; display: block; margin: 0 auto;" />
+                        <figcaption class="caption">
+                            <em>
+                                Supplementary figure. Pooled retained-particle distributions (not equal-weighted jar
+                                summaries). Outlier markers are omitted for readability.
+                            </em>
+                        </figcaption>
                     </figure>
                 </details>
                 <figure id="fig13">
@@ -4024,36 +4029,32 @@
                                 </tr>
                             </tbody>
                         </table>
+                        <br>
+                        <p><b>Calculations: Aspect Ratio ANOVA and Reconciliation</b></p>
+                        <p>
+                            The original pooled aspect-ratio columns AV:AX reproduce the original counts (2,706;
+                            2,671;
+                            30,856), means (0.625291; 0.608882; 0.503281), and ANOVA. The revised paired-diameter
+                            dataset
+                            excludes zero minimum diameters consistently and has counts (2,700; 2,660; 30,856).
+                        </p>
+                        <p>
+                            Original: grand mean = 0.52017748; SS between = 59.724289; SS within = 700.665960; df =
+                            2,
+                            36230; F = (59.724289/2)/(700.665960/36230) = 1544.110263; p &lt; 0.001 (numerical
+                            underflow).
+                        </p>
+                        <p>
+                            Revised retained-particle descriptive comparison: SS between = 61.565089; SS within =
+                            694.225866; df = 2, 36213; nominal F = 1605.714133; nominal p &lt; 0.001.
+                        </p>
+                        <p>
+                            These particle-level calculations do not account for clustering within jars; neither
+                            provides a
+                            valid independent-replicate significance test.
+                        </p>
                     </div>
-                    <details class="worked-calculation">
-                        <summary>
-                            Calculations: Aspect Ratio ANOVA and Reconciliation
-                        </summary>
-                        <div class="calculation-steps">
-                            <p>
-                                The original pooled aspect-ratio columns AV:AX reproduce the original counts (2,706;
-                                2,671;
-                                30,856), means (0.625291; 0.608882; 0.503281), and ANOVA. The revised paired-diameter
-                                dataset
-                                excludes zero minimum diameters consistently and has counts (2,700; 2,660; 30,856).
-                            </p>
-                            <p>
-                                Original: grand mean = 0.52017748; SS between = 59.724289; SS within = 700.665960; df =
-                                2,
-                                36230; F = (59.724289/2)/(700.665960/36230) = 1544.110263; p &lt; 0.001 (numerical
-                                underflow).
-                            </p>
-                            <p>
-                                Revised retained-particle descriptive comparison: SS between = 61.565089; SS within =
-                                694.225866; df = 2, 36213; nominal F = 1605.714133; nominal p &lt; 0.001.
-                            </p>
-                            <p>
-                                These particle-level calculations do not account for clustering within jars; neither
-                                provides a
-                                valid independent-replicate significance test.
-                            </p>
-                        </div>
-                    </details>
+
                 </details>
 
                 <p>
