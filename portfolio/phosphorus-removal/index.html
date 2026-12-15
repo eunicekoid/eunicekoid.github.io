@@ -115,21 +115,77 @@
             overflow-wrap: anywhere;
         }
 
+
+        /* Worked calculation containers */
         .research-article .worked-calculation {
-            margin: 1.2rem 0;
-            padding: .9rem 1rem;
-            border: 1px solid #cbd5e1;
+            margin: 1.5rem 0;
+            padding: 1.25rem;
+            color: #17365D;
+            background-color: #F5F8FC;
+            border: 1px solid #D6E0EC;
+            border-left: 4px solid #17365D;
             border-radius: .5rem;
         }
 
+        /* Apply dark blue text to all calculation contents */
+        .research-article .worked-calculation * {
+            color: #17365D;
+        }
+
+        /* Expandable calculation heading */
         .research-article .worked-calculation summary {
             cursor: pointer;
             font-weight: 600;
         }
 
+        /* Separator beneath the heading when expanded */
         .research-article .worked-calculation[open] summary {
-            margin-bottom: .8rem;
+            margin-bottom: 1rem;
+            padding-bottom: .8rem;
+            border-bottom: 1px solid #D6E0EC;
         }
+
+        /* Calculation headings */
+        .research-article .worked-calculation h4,
+        .research-article .worked-calculation h5,
+        .research-article .worked-calculation h6 {
+            color: #17365D;
+            font-weight: 600;
+            margin-top: 1.25rem;
+            margin-bottom: .75rem;
+        }
+
+        /* Mathematical equations */
+        .research-article .worked-calculation .equation {
+            color: #17365D;
+            font-family: "Cambria Math", "Times New Roman", serif;
+        }
+
+        /* Calculation tables */
+        .research-article .worked-calculation th {
+            background-color: #E4EDF7;
+            border-color: #D6E0EC;
+        }
+
+        .research-article .worked-calculation td {
+            background-color: transparent;
+            border-color: #D6E0EC;
+        }
+
+        /* Calculation source and notes */
+        .research-article .worked-calculation .calculation-source,
+        .research-article .worked-calculation .table-note {
+            color: #496580;
+            font-size: .85rem;
+            font-style: italic;
+        }
+
+        /* Keyboard accessibility */
+        .research-article .worked-calculation summary:focus-visible {
+            outline: 2px solid #17365D;
+            outline-offset: 4px;
+        }
+
 
         .research-article .calculation-steps {
             overflow-wrap: anywhere;
@@ -2972,7 +3028,7 @@
                     <img alt="Three panels showing two independent jar means and the equal-weighted condition mean for maximum diameter, minimum diameter and aspect ratio."
                         class="img-fluid z-depth-1" loading="lazy" src="images/fig12.png"
                         style="width: 100%; height: auto;" />
-                    <figcaption class="caption">Figure 12. Independent jar-level particle morphology summaries. 
+                    <figcaption class="caption">Figure 12. Independent jar-level particle morphology summaries.
                         <!-- Each dot represents the mean of two subsample means; the horizontal line represents the equally weighted mean of the two jars. -->
                     </figcaption>
                 </figure>
