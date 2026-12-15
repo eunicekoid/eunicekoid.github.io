@@ -1118,44 +1118,89 @@
                     <summary>
                         Calculations: Dose, Molar Ratio, and Recorded Test Conditions
                     </summary>
+
                     <div class="calculation-steps">
+
                         <p>
-                            C
-                            <sub>
-                                P
-                            </sub>
-                            = 529.2 mg P/L / 30.9738 mg/mmol = 17.0854 mmol/L (rounded to 17.1 mmol/L.
+                            Initial phosphorus molarity:
+                            C<sub>P</sub> = 529.2 mg P/L / 30.9738 mg/mmol
+                            = 17.085408 mmol/L
+                            (rounded to 17.1 mmol/L for the original dosing calculation).
                         </p>
+
                         <p>
-                            Let x be stock volume in L. Equimolar condition: 2.0392x = 0.0171(0.500 − x).
+                            Nominal MgCl<sub>2</sub> stock concentration
+                            = 2.039265 mol/L.
                         </p>
+
                         <p>
-                            x = (0.0171 × 0.500)/(2.0392 + 0.0171) = 0.004157 L = 4.158 mL.
+                            Let x be the stock solution volume in liters.
+                            The equimolar condition is:
+                            2.039265x = 0.0171(0.500 − x).
                         </p>
+
                         <p>
-                            Actual dose: 2.039265 mol/L × 0.0043 L = 0.008768 mol Mg.
+                            x = (0.0171 × 0.500) / (2.039265 + 0.0171)
+                            = 0.004157822 L = 4.158 mL.
                         </p>
+
                         <p>
-                            Nominal Mg concentration = 0.008768/0.500 = 0.017537 M = 17.537 mmol/L.
+                            Actual magnesium dose:
+                            2.039265 mol/L × 0.0043 L
+                            = 0.008768841 mol Mg.
                         </p>
+
                         <p>
-                            Dosed Mg:P = 17.537 / (17.1 × 0.4957/0.500) = 17.537/16.952 = 1.034:1 using rounded
-                            P
-                            molarity; using unrounded P molarity (529.2/30.97) gives 1.03537:1, reported as 1.035:1.
+                            Nominal magnesium concentration:
+                            0.008768841 / 0.500
+                            = 0.017537681 mol/L
+                            = 17.537681 mmol/L.
                         </p>
+
                         <p>
-                            Mg mass concentration = 17.537 mmol/L × 24.312 mg/mmol = 426.376 mg Mg/L.
+                            Phosphorus concentration after dosing:
+                            17.085408 × (495.7 / 500)
+                            = 16.938473 mmol P/L.
                         </p>
+
                         <p>
-                            pH means: (7.201 + 7.163)/2 = 7.182; (8.102 + 8.102)/2 = 8.102; (9.160 + 9.047)/2 = 9.1035.
+                            Nominal dosed Mg:P molar ratio:
+                            17.537681 / 16.938473
+                            = 1.035376:1
+                            (reported as 1.035:1).
                         </p>
+
                         <p>
-                            Temperature means: (19.7 + 20.2)/2 = 19.95; (10.9 + 11.6)/2 = 11.25; (19.5 + 19.1)/2 = 19.30
-                            °C.
+                            Magnesium mass concentration:
+                            17.537681 mmol/L × 24.312 mg/mmol
+                            = 426.3761 mg Mg/L.
+                        </p>
+
+                        <p>
+                            pH means:
+                            (7.201 + 7.163)/2 = 7.182;
+                            (8.102 + 8.102)/2 = 8.102;
+                            (9.160 + 9.047)/2 = 9.1035.
+                        </p>
+
+                        <p>
+                            Temperature means:
+                            (19.7 + 20.2)/2 = 19.95;
+                            (10.9 + 11.6)/2 = 11.25;
+                            (19.5 + 19.1)/2 = 19.30 &deg;C.
+                        </p>
+
+                        <p class="calculation-source">
+                            Calculations assume anhydrous magnesium chloride,
+                            the nominal stock solution volume, and exclude
+                            background magnesium in the reject water.
+                            Intermediate values are retained at additional
+                            precision for reproducibility.
                         </p>
                     </div>
-
                 </details>
+
+
                 <figure id="fig3">
                     <img alt="Laboratory-scale struvite precipitation jar
               tests with pH electrodes secured to glass beakers." class="img-fluid z-depth-1" loading="lazy"
