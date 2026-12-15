@@ -409,7 +409,7 @@
             <a href="#sec2-2">2.2 Measurement of Initial Orthophosphate and Ammonium Concentrations</a><br>
             <a href="#sec2-3">2.3 pH Calibration</a><br>
             <a href="#sec2-4">2.4 Preparation of MgCl<sub>2</sub> Solution</a><br>
-            <a href="#sec2-5">2.5 Struvite Precipitation in Jar Test</a><br>
+            <a href="#sec2-5">2.5 Struvite Precipitation by Jar Testing</a><br>
             <a href="#sec2-6">2.6 Filtration and Nutrient Measurement in Filtrate</a><br>
             <a href="#sec2-7">2.7 Characterization of Recovered Solids</a><br>
             <a href="#sec2-7">2.8 Geochemical Modeling with PHREEQC</a>
@@ -467,31 +467,25 @@
                 </p>
 
                 <p>
-                    Laboratory-scale precipitation experiments were conducted at
-                    pH 7, 8, and 9, and the experimental results were compared
-                    with predictions from a PHREEQC geochemical model. The highest
-                    nutrient removal efficiencies were observed at pH 9, consistent
-                    with model predictions. Orthophosphate and ammonium removal
-                    efficiencies reached 99.9% and 35.5%, respectively, while the
-                    estimated magnesium removal efficiency was 78.1%. The highest
-                    average mass of recovered precipitate was observed at pH 8,
-                    reaching 1,771 mg compared with 1,754 mg at pH 9. The statistical
-                    analysis did not detect a significant difference in precipitate
-                    yield among the investigated pH conditions, although the limited
-                    number of independent experimental replicates restricts this
-                    conclusion. Microscopic analysis indicated that crystals formed
-                    at pH 9 were substantially smaller and more elongated on average
-                    than those formed at pH 7 or 8.
+                    Laboratory-scale precipitation experiments were conducted at pH 7, 8, and 9, and the experimental
+                    results were compared with equilibrium predictions from a simplified PHREEQC geochemical model. The
+                    highest apparent nutrient removal efficiencies were observed at pH 9. Orthophosphate and ammonium
+                    removal efficiencies calculated from the recorded concentrations reached 99.9% and 35.5%,
+                    respectively, while the estimated magnesium removal efficiency was 78.1%. The highest mean estimated
+                    precipitate yield per nominal 500 mL jar was observed at pH 8, reaching 1,771 mg compared with 1,754
+                    mg at pH 9. An exploratory statistical analysis did not detect a significant difference in
+                    precipitate yield among the investigated conditions. Microscopic analysis indicated that retained
+                    particles at pH 9 were substantially smaller and more elongated on average than those at pH 7 or 8.
                 </p>
 
                 <p>
-                    These findings demonstrate the influence of pH on nutrient
-                    removal, precipitate yield, and crystal morphology, identifying
-                    pH 9 as the most effective condition for aqueous nutrient removal
-                    within the investigated range. Further research should evaluate
-                    the effects of temperature, reactant molar ratios, co-precipitation,
-                    ammonia stripping, ionic composition, and crystallization
-                    kinetics to improve nutrient recovery and process optimization.
+                    These findings highlight the potential influence of pH on nutrient removal, precipitate yield, and
+                    particle morphology, identifying pH 9 as the most effective condition for aqueous nutrient removal
+                    among the investigated conditions. Differences in experimental temperature, particle exclusion
+                    rates, and incomplete chemical characterization limit the attribution of these findings exclusively
+                    to pH. Further research should evaluate the effects of temperature, reactant molar ratios, competing
+                    precipitation reactions, ammonia volatilization, ionic composition, and crystallization kinetics to
+                    improve nutrient recovery and process optimization.
                 </p>
 
 
@@ -599,7 +593,7 @@
                     adequate supply of readily biodegradable organic matter,
                     including volatile fatty acids (VFAs), and appropriate
                     anaerobic and aerobic conditions for phosphorus-accumulating
-                    organisms (PAOs) to grow and take up phosphorus.
+                    organisms (PAOs) to accumulate phosphorus during the aerobic stage of EBPR.
                     A biochemical oxygen demand-to-phosphorus (BOD:P) ratio
                     of approximately 30–40:1 has been cited as a guideline
                     for effective biological phosphorus removal (Kortan, 2006).
@@ -746,7 +740,7 @@
                     undersaturation with respect to the mineral phase.
                 </p>
                 <p>
-                    Struvite has a crystalline structure with
+                    Struvite has a crystalline structure with an
                     equimolar composition of magnesium, ammonium, and phosphate
                     ions (Huang et al., 2011). As shown in
                     <a href="#eq1">
@@ -790,9 +784,10 @@
                     <strong>
                         Hypothesis:
                     </strong>
-                    Increasing the solution pH from 7 to 9 will increase struvite production and phosphorus removal
-                    efficiency, as higher pH reduces struvite solubility by shifting the reaction equilibrium toward
-                    supersaturation and precipitation (Shaddel et al., 2019).
+                    Increasing the solution pH from 7 to 9 will increase
+                    struvite yield and phosphorus removal efficiency by
+                    altering phosphate speciation and promoting supersaturation
+                    with respect to struvite (Shaddel et al., 2019).
                 </p>
                 <h2 id="sec2">
                     2. Materials and Methods
@@ -826,7 +821,7 @@
                     The reject water used in this study was obtained from the
                     Harnaschpolder wastewater treatment plant in Den Hoorn,
                     the Netherlands. The plant has a reported average wastewater
-                    treatment capacity of 255,000 m<sup></sup>/day
+                    treatment capacity of 255,000 m<sup>3</sup>/day
                     (Delfluent Services BV, 2021).
                 </p>
                 <p>
@@ -951,42 +946,50 @@
                     Lange LCK350 and
                     LCK303 cuvette test kits. Initial samples were diluted by a factor of 120.
                 </p>
-                <!-- <details class="worked-calculation">
+
+                <details class="worked-calculation">
                     <summary>
-                        Calculations: initial concentrations and descriptive statistics
+                        Calculations: Initial Nutrient Concentrations
                     </summary>
+
                     <div class="calculation-steps">
+                        <p>Dilution factor = 120.</p>
+
+                        <p><strong>Orthophosphate concentrations</strong></p>
+
+                        <p>Sample 1 = 4.40 × 120 = 528.0 mg P/L.</p>
+
+                        <p>Sample 2 = 4.42 × 120 = 530.4 mg P/L.</p>
+
+                        <p>Mean = (528.0 + 530.4) / 2 = 529.2 mg P/L.</p>
+
                         <p>
-                            C = C
-                            <sub>
-                                instrument
-                            </sub>
-                            × dilution factor.
+                            Sample SD = √[((528.0 − 529.2)² +
+                            (530.4 − 529.2)²) / (2 − 1)]
+                            = 1.70 mg P/L.
                         </p>
+
+                        <p><strong>Ammonium concentrations</strong></p>
+
+                        <p>Sample 1 = 12.5 × 120 = 1,500 mg N/L.</p>
+
+                        <p>Sample 2 = 12.7 × 120 = 1,524 mg N/L.</p>
+
+                        <p>Mean = (1500 + 1524) / 2 = 1512 mg N/L.</p>
+
                         <p>
-                            P: 4.40 × 120 = 528.0 mg P/L; 4.42 × 120 = 530.4 mg P/L.
+                            Sample SD = √[((1500 − 1512)² +
+                            (1524 − 1512)²) / (2 − 1)]
+                            = 16.97 mg N/L.
                         </p>
-                        <p>
-                            N: 12.5 × 120 = 1,500 mg N/L; 12.7 × 120 = 1,524 mg N/L.
-                        </p>
-                        <p>
-                            Mean = Σx/n; sample SD = √[Σ(x − mean)²/(n − 1)].
-                        </p>
-                        <p>
-                            P mean = (528.0 + 530.4)/2 = 529.2; SD = √[(−1.2)² + 1.2²] = 1.697 mg P/L.
-                        </p>
-                        <p>
-                            N mean = (1500 + 1524)/2 = 1512; SD = √[(−12)² + 12²] = 16.97 mg N/L.
-                        </p>
-                        <p>
-                            pH mean = (7.012 + 7.135)/2 = 7.0735; SD = 0.08697.
-                        </p>
-                        <p>
-                            Temperature mean = (18.3 + 19.4)/2 = 18.85 °C; SD = 0.7778 °C.
+
+                        <p class="calculation-source">
+                            Concentrations are expressed using the elemental
+                            reporting basis adopted in the original workbook.
                         </p>
                     </div>
+                </details>
 
-                </details> -->
                 <h3 id="sec2-3">
                     2.3 pH Calibration
                 </h3>
@@ -1011,8 +1014,8 @@
                 </p>
                 <p>
                     A stock solution was prepared using approximately 19.42 g of magnesium chloride and a nominal
-                    solution volume of
-                    100 mL, resulting in a 2.04 M dosing solution.
+                    solution volume of 100 mL. Assuming anhydrous MgCl<sub>2</sub> and the intended final solution volume, the
+                    calculated nominal stock solution concentration was approximately 2.04 M.
                 </p>
                 <p>
                     The concentrated stock solution allowed a relatively
@@ -1052,7 +1055,7 @@
 
                 </details>
                 <h3 id="sec2-5">
-                    2.5 Struvite Precipitation in Jar Test
+                    2.5 Struvite Precipitation by Jar Testing
                 </h3>
                 <p>
                     Laboratory-scale jar tests were conducted at pH 7, 8,
@@ -1123,13 +1126,13 @@
                             = 529.2 mg P/L / 30.9738 mg/mmol = 17.0854 mmol/L (rounded to 17.1 mmol/L.
                         </p>
                         <p>
-                            Let x be stock volume in L. Equimolar condition: 2.04x = 0.0171(0.500 − x).
+                            Let x be stock volume in L. Equimolar condition: 2.0392x = 0.0171(0.500 − x).
                         </p>
                         <p>
-                            x = (0.0171 × 0.500)/(2.04 + 0.0171) = 0.004157 L = 4.158 mL.
+                            x = (0.0171 × 0.500)/(2.0392 + 0.0171) = 0.004157 L = 4.158 mL.
                         </p>
                         <p>
-                            Actual dose: 2.04 mol/L × 0.0043 L = 0.008768 mol Mg.
+                            Actual dose: 2.039265 mol/L × 0.0043 L = 0.008768 mol Mg.
                         </p>
                         <p>
                             Nominal Mg concentration = 0.008768/0.500 = 0.017537 M = 17.537 mmol/L.
