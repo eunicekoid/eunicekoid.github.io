@@ -116,43 +116,84 @@
         }
 
 
+        /* Worked calculation box */
+        details.worked-calculation {
+            background-color: #F5F8FC !important;
+            color: #17365D !important;
+            border: 1px solid #D6E0EC;
+            border-left: 4px solid #17365D;
+            border-radius: 6px;
+            padding: 1.25rem;
+            margin: 1.5rem 0;
+        }
+
+        /* Dark blue text throughout the calculation box */
+        details.worked-calculation * {
+            color: #17365D !important;
+        }
+
+        /* Expandable heading */
+        details.worked-calculation summary {
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 1rem;
+            background-color: transparent !important;
+        }
+
+        /* Separator when the calculation box is expanded */
+        details.worked-calculation[open] summary {
+            padding-bottom: 0.8rem;
+            margin-bottom: 1rem;
+            border-bottom: 1px solid #D6E0EC;
+        }
+
+        /* Calculation steps */
+        details.worked-calculation .calculation-steps {
+            background-color: transparent !important;
+            line-height: 1.65;
+        }
+
+        details.worked-calculation p {
+            margin: 0.65rem 0;
+            background-color: transparent !important;
+            font-variant-numeric: tabular-nums;
+        }
+
         /* Calculation headings */
-        .research-article .worked-calculation h4,
-        .research-article .worked-calculation h5,
-        .research-article .worked-calculation h6 {
-            color: #17365D;
+        details.worked-calculation h4,
+        details.worked-calculation h5,
+        details.worked-calculation h6 {
             font-weight: 600;
             margin-top: 1.25rem;
-            margin-bottom: .75rem;
+            margin-bottom: 0.75rem;
         }
 
         /* Mathematical equations */
-        .research-article .worked-calculation .equation {
-            color: #17365D;
+        details.worked-calculation .equation {
             font-family: "Cambria Math", "Times New Roman", serif;
+            background-color: transparent !important;
         }
 
         /* Calculation tables */
-        .research-article .worked-calculation th {
-            background-color: #E4EDF7;
+        details.worked-calculation th {
+            background-color: #E4EDF7 !important;
             border-color: #D6E0EC;
         }
 
-        .research-article .worked-calculation td {
-            background-color: transparent;
+        details.worked-calculation td {
+            background-color: transparent !important;
             border-color: #D6E0EC;
         }
 
-        /* Calculation source and notes */
-        .research-article .worked-calculation .calculation-source,
-        .research-article .worked-calculation .table-note {
-            color: #496580;
-            font-size: .85rem;
+        /* Calculation sources and notes */
+        details.worked-calculation .calculation-source,
+        details.worked-calculation .table-note {
+            font-size: 0.85rem;
             font-style: italic;
         }
 
         /* Keyboard accessibility */
-        .research-article .worked-calculation summary:focus-visible {
+        details.worked-calculation summary:focus-visible {
             outline: 2px solid #17365D;
             outline-offset: 4px;
         }
