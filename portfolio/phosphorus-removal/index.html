@@ -753,7 +753,7 @@
                     morphology (Ariyanto et al., 2014; Jara, 2021).
                     Previous studies have reported favorable struvite
                     precipitation at pH values between 8 and 9
-                    (Jäger et al., 2002; Kim et al., 2017; Münch and Barr, 2001;
+                    (Jaffer et al., 2002; Kim et al., 2017; Münch and Barr, 2001;
                     Ren et al., 2016; Wang et al., 2005; Siciliano et al., 2020),
                     while Shaddel et al. (2019) reported favorable conditions
                     at pH values up to 9.5.
@@ -1034,9 +1034,16 @@
                     <div class="calculation-steps">
                         <p>
                             Assumed phosphorus concentration = 600 mg P/L.
-                            P molar mass =
-                            30.9 g/mol.
+                            P molar mass = 30.9 g/mol.
 
+                        </p>
+                        <p>
+                            The original laboratory stock solution design used
+                            approximate molar masses of 30.9 g/mol for phosphorus
+                            and 100 g/mol for anhydrous magnesium chloride.
+                            The nominal stock concentration was subsequently
+                            recalculated using a magnesium chloride molar mass
+                            of 95.218 g/mol.
                         </p>
                         <p>
                             600 / 30.9 = 19.417 mmol P/L = 0.019417 mol/L.
@@ -1453,14 +1460,13 @@
                     were not included in the extrapolation.
                 </p>
                 <p>
-                    For chemical characterization, recorded portions of recovered solids were associated with 5.0 mL of
-                    1.0 M nitric
-                    acid (HNO<sub>3</sub>). Magnesium, orthophosphate, and ammonium concentrations were measured using
-                    HACH cuvette test
-                    kits. The recorded
-                    digested mass differed from the gravimetric mass of the full subsample; whether the digested portion
-                    was
-                    representative of all recovered solids remains unverified.
+                    For chemical characterization, recovered solids
+                    were dissolved in 5.0 mL of 1.0 M nitric acid
+                    (HNO<sub>3</sub>). The recorded mass of solids
+                    associated with acid digestion differed from the
+                    gravimetrically measured mass of the full subsample.
+                    Whether the digested portion was representative of
+                    all recovered solids could not be verified.
                 </p>
                 <details class="worked-calculation">
                     <summary>
@@ -1548,9 +1554,15 @@
                 <p>
                     The model was used to estimate equilibrium aqueous
                     nutrient concentrations and theoretical struvite
-                    yield. Predicted solid-phase quantities were scaled
-                    by a factor of 0.5 to approximate the nominal
-                    500 mL experimental jar volume.
+                    yield.
+                <p>
+                    Each simulation was initialized with 1 kg of water.
+                    Modeled solid-phase masses were multiplied by 0.5
+                    to approximate the nominal 500 mL experimental
+                    jar volume.
+                    This scaling represents an approximation rather
+                    than an exact volumetric conversion.
+                </p>
                 </p>
                 <p>
                     The PHREEQC input configuration is presented in
@@ -2184,12 +2196,13 @@
 
                 <p>
                     Based on the original mass balance calculations,
-                    the aggregate absolute discrepancies were approximately
-                    38.7%, 36.7%, and 42.6% at pH 7, 8, and 9,
-                    respectively. These values represent the sum of
-                    the absolute unaccounted fractions for the three
-                    constituents and should not be interpreted as
-                    verified percentages of total nutrient mass lost.
+                    the sums of the absolute displayed percentage
+                    discrepancies were approximately 38.7, 36.7,
+                    and 42.6 percentage points at pH 7, 8, and 9,
+                    respectively. These values describe the magnitude
+                    of discrepancies in the historical calculation
+                    outputs and should not be interpreted as verified
+                    percentages of total nutrient mass lost.
                 </p>
 
                 <p>
@@ -2969,13 +2982,13 @@
                                         8
                                     </th>
                                     <td>
-                                        7.2 + 6.8 + 8.275 + 7.2 / 4 (mean 7.36875)
+                                        (7.2 + 6.8 + 8.275 + 7.2) / 4 = 7.36875 mg
                                     </td>
                                     <td>
-                                        1.2225 + 1.2325 + 1.585 + 1.3175 / 4 (mean 1.33937)
+                                        (1.2225 + 1.2325 + 1.585 + 1.3175) / 4 = 1.33937 mg
                                     </td>
                                     <td>
-                                        4.915 + 4.6225 + 5.7 + 5.05 / 4 (mean 5.07188)
+                                        (4.915 + 4.6225 + 5.7 + 5.05) / 4 = 5.07188 mg
                                     </td>
                                     <td>
                                         0.237903
@@ -2995,13 +3008,13 @@
                                         9
                                     </th>
                                     <td>
-                                        7.85 + 6.65 + 5.7 + 5.9 / 4 (mean 6.525)
+                                        (7.85 + 6.65 + 5.7 + 5.9) / 4 = 6.525 mg
                                     </td>
                                     <td>
-                                        1.44 + 1.23 + 1.09 + 1.15 / 4 (mean 1.2275)
+                                        (1.44 + 1.23 + 1.09 + 1.15) / 4 = 1.2275 mg
                                     </td>
                                     <td>
-                                        5.4 + 4.71 + 3.85 + 4.205 / 4 (mean 4.54125)
+                                        (5.4 + 4.71 + 3.85 + 4.205) / 4 = 4.54125 mg
                                     </td>
                                     <td>
                                         0.210662
@@ -3456,11 +3469,15 @@
                                 </tbody>
                             </table>
                         </div>
-                        <p>For normalized histograms only, pool all valid particles within each pH condition. Relative
-                            frequency =
-                            100 × count in bin / retained n. Example: pH 9 maximum diameter [0, 20) µm: 6,936 / 30,856 ×
-                            100 =
-                            22.4786%. The common 20 µm bin width is used for all groups.</p>
+                        <p>
+                            For the descriptive boxplots and normalized
+                            histograms, all valid individual particle
+                            measurements were pooled within each pH condition.
+                            Histogram relative frequency was calculated as
+                            100 times the number of observations within each
+                            bin divided by the total number of retained
+                            particles in the corresponding pH group.
+                        </p>
                         <p>The results in Table 4 are from averages of sample summaries.
                             <!-- and included many zero-diameter entries; its minimum diameter summaries at pH 7 and 8 were
                             not reproduced from the source columns. The revised statistics are not intended to recreate
@@ -3496,20 +3513,7 @@
                     identification and exclusion procedures should be
                     considered when interpreting these results.
                 </p>
-                <details class="worked-calculation">
-                    <summary>Supplementary Pooled Particle Boxplots</summary>
-                    <figure style="text-align: center;">
-                        <img alt="Pooled boxplots of maximum diameter, minimum diameter and aspect ratio"
-                            class="img-fluid z-depth-1" loading="lazy" src="images/fig12.png"
-                            style="width: 80%; height: auto; display: block; margin: 0 auto;" />
-                        <figcaption class="caption">
-                            <em>
-                                Supplementary figure. Pooled retained-particle distributions (not equal-weighted jar
-                                summaries). Outlier markers are omitted for readability.
-                            </em>
-                        </figcaption>
-                    </figure>
-                </details>
+
                 <figure id="fig13">
                     <img alt="Normalized histogram of maximum particle diameters by pH." class="img-fluid z-depth-1"
                         loading="lazy" src="images/fig13.png" />
@@ -3848,7 +3852,7 @@
                         <tbody>
                             <tr>
                                 <th scope="row">Between groups</th>
-                                <td>0.0169</td>
+                                <td>0.0168803</td>
                                 <td>2</td>
                                 <td>0.008440150</td>
                                 <td>309.251</td>
@@ -3888,7 +3892,7 @@
                     <p>SS within = (0.6280 − 0.6225)² + (0.6170 − 0.6225)² + (0.6092 − 0.6117)²
                         + (0.6142
                         − 0.6117)² + (0.5071 − 0.5050)² + (0.5029 − 0.5050)² = 0.000081877.</p>
-                    <p>df between = 3 − 1 = 2; df within = 6 − 3 = 3. F = (0.0169/2)/(0.000081877/3) = 309.251; p =
+                    <p>df between = 3 − 1 = 2; df within = 6 − 3 = 3. F = (0.0168803/2)/(0.000081877/3) = 309.251; p =
                         P(F<sub>2,3</sub> ≥ 309.251) = 0.000335.</p>
                     <p>This is exploratory: only two independent jars per condition, normality and equal variance cannot
                         be reliably
@@ -4089,10 +4093,7 @@
                             36230; F = (59.724289/2)/(700.665960/36230) = 1544.110263; p &lt; 0.001 (numerical
                             underflow).
                         </p>
-                        <p>
-                            Revised retained-particle descriptive comparison: SS between = 61.565089; SS within =
-                            694.225866; df = 2, 36213; nominal F = 1605.714133; nominal p &lt; 0.001.
-                        </p>
+
                         <p>
                             These particle-level calculations do not account for clustering within jars; neither
                             provides a
@@ -4127,8 +4128,8 @@
                     Temperature represented an additional potential confounding factor. The mean recorded temperature at
                     pH 8 was 11.25 °C, compared with 19.95 °C and 19.30 °C at pH 7 and 9, respectively. Struvite
                     precipitation is influenced not only by pH but also by temperature, reactant molar ratios, ionic
-                    composition, and competing mineral phases (Kim et al., 2017). Consequently, differences in
-                    precipitate yield and particle morphology cannot be attributed exclusively to pH.
+                    composition, and competing mineral phases (Kim et al., 2017). Consequently, differences in nutrient
+                    removal, precipitate yield, and particle morphology cannot be attributed exclusively to pH.
                 </p>
 
                 <p>
@@ -4139,7 +4140,12 @@
                     Ammonia stripping during mixing may also have contributed to the unaccounted nitrogen fraction and
                     the higher experimental ammonium removal efficiencies relative to PHREEQC predictions. As pH
                     increases, the ammonium–ammonia equilibrium shifts toward un-ionized ammonia (NH<sub>3</sub>), which
-                    may volatilize from solution. The extent of this loss was not quantified.
+                    may volatilize from solution. The extent of this loss was not quantified. In addition to potential
+                    physical and chemical
+                    nutrient losses, inconsistencies in the historical
+                    elemental reporting bases, volumetric conversions,
+                    and solid-phase mass estimates may have contributed
+                    to the apparent mass balance discrepancies.
                 </p>
 
                 <p>
@@ -4253,11 +4259,7 @@
                     <p id="ref-barber2016">
                         Barber, W. (2016).
                         Thermal hydrolysis for sewage treatment:
-                        A critical review.
-                        <em>
-                            Water Research
-                        </em>,
-                        104, 53–71.
+                        A critical review. <em>Water Research</em>, 104, 53–71.
                     </p>
                     <p id="ref-baroutian2013">
                         Baroutian, S., Eshtiaghi, N., and Gapes, D. J. (2013).
@@ -4272,10 +4274,7 @@
                     <p id="ref-battistoni2001">
                         Battistoni, P., De Angelis, A., Pavan, P., Prisciandaro, M., and Cecchi, F. (2001).
                         Phosphorus removal from a real anaerobic supernatant by struvite crystallization.
-                        <em>
-                            Water Research
-                        </em>,
-                        35(9), 2167–2178.
+                        <em>Water Research</em>, 35(9), 2167–2178.
                     </p>
                     <p id="ref-bhuiyan2007">
                         Bhuiyan, M., Mavinic, D., and Beckie, R. (2007).
@@ -4336,7 +4335,7 @@
                         84(1), 78–82.
                     </p>
                     <p id="ref-jaeger2002">
-                        Jäger, Y., Clark, T., Pearce, P., and Parsons, S. (2002).
+                        Jaffer, Y., Clark, T., Pearce, P., and Parsons, S. (2002).
                         Potential phosphorus recovery by struvite formation.
                         <em>
                             Water Research
@@ -4375,21 +4374,17 @@
                         648, 1244–1256.
                     </p>
                     <p id="ref-malczewska2017">
-                        Malczewska, B. and Biczyski, A. (2017).
+                        Malczewska, B. and Biczyński, A. (2017).
                         Comparison between different models for rheological characterization
                         of sludge from settling tank.
                         <em>
                             Journal of Water and Land Development
-                        </em>.
+                        </em>, 34. https://doi.org/10.1515/jwld-2017-0053
                     </p>
                     <p id="ref-munch2001">
                         Münch, E. V. and Barr, K. (2001).
                         Controlled struvite crystallisation for removing phosphorus
-                        from anaerobic digester sidestreams.
-                        <em>
-                            Water Research
-                        </em>,
-                        35(1), 151–159.
+                        from anaerobic digester sidestreams. <em>Water Research</em>, 35(1), 151–159.
                     </p>
                     <p id="ref-nongqwenga2017">
                         Nongqwenga, N., Muchaonyerwa, P., Hughes, J., Odindo, A., and Bame, I. (2017).
@@ -4401,11 +4396,7 @@
                     </p>
                     <p id="ref-ohlinger1998">
                         Ohlinger, K., Young, T., and Schroeder, E. (1998).
-                        Predicting struvite formation in digestion.
-                        <em>
-                            Water Research
-                        </em>,
-                        32(12), 3607–3614.
+                        Predicting struvite formation in digestion. <em>Water Research</em>, 32(12), 3607–3614.
                     </p>
                     <p id="ref-ramasahayam2014">
                         Ramasahayam, S. K., Guzman, L., Gunawan, G., and Viswanathan, T. (2014).
@@ -4479,10 +4470,7 @@
                     <p id="ref-wang2019">
                         Wang, F., Fu, R., Lv, H., Zhu, G., Lu, B., Zhou, Z., Wu, X., and Chen, H. (2019).
                         Phosphate recovery from swine wastewater by a struvite precipitation electrolyzer.
-                        <em>
-                            Scientific Reports
-                        </em>,
-                        9(1), 1–10.
+                         <em>Scientific Reports</em>, 9, 8893. https://doi.org/10.1038/s41598-019-45085-3
                     </p>
                     <p id="ref-wang2005">
                         Wang, J., Burken, J. G., Zhang, X., and Surampalli, R. (2005).
